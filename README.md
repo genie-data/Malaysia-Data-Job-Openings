@@ -25,7 +25,7 @@ python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-export SERPAPI_KEY=your_key      # Windows PowerShell: $env:SERPAPI_KEY="your_key"
+# Put your key in .env (gitignored):  SERPAPI_KEY=your_key
 python ingestion/fetch_jobs.py
 ```
 

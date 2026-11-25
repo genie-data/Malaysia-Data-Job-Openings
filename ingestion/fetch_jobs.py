@@ -23,6 +23,7 @@ from pathlib import Path
 
 import requests
 import yaml
+from dotenv import load_dotenv
 
 # --- Settings ---------------------------------------------------------------
 
@@ -87,6 +88,9 @@ def call_api(api_key, term, next_page_token=None):
 # --- Main -------------------------------------------------------------------
 
 def main():
+    # Load SERPAPI_KEY from a local .env file if one exists. In GitHub
+    # Actions there is no .env, so the key comes from the repo secret.
+    load_dotenv(REPO_ROOT / ".env")
     api_key = os.environ.get("SERPAPI_KEY")
     if not api_key:
         log.error("SERPAPI_KEY environment variable is not set.")

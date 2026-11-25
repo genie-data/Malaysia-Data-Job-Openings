@@ -1,0 +1,589 @@
+{
+  "search_metadata": {
+    "id": "6b06edebc8ef2656bf07acb5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/w1KMYUzdToiNZv1DHxXU3sO68J_NrC4SJFJxdPKN-48/6b06edebc8ef2656bf07acb5.json",
+    "markdown_endpoint": "https://serpapi.com/searches/w1KMYUzdToiNZv1DHxXU3sO68J_NrC4SJFJxdPKN-48/6b06edebc8ef2656bf07acb5.md",
+    "created_at": "2026-11-25 14:17:15 UTC",
+    "processed_at": "2026-11-25 14:17:15 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=data+analyst&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/w1KMYUzdToiNZv1DHxXU3sO68J_NrC4SJFJxdPKN-48/6b06edebc8ef2656bf07acb5.html",
+    "total_time_taken": 1.25
+  },
+  "search_parameters": {
+    "q": "data analyst",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXnlOdHl3GwSdkFdcGPiNQOpEtlRA85F4BzQxjG-WPBTn3-zGOPBKI2M68f3P4XKAsUk4rQb6CO4uY9YHjg0cQw54BXKpCEBifv6FAYxSaZY8vNCsgDI_zn09OUqGIuwd3X6DNWB8OHQZ8Tl3lHZynoAEbU1E",
+        "q": "data analyst remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXnlOdHl3GwSdkFdcGPiNQOpEtlRA85F4BzQxjG-WPBTn3-zGOPBKI2M68f3P4XKAsUk4rQb6CO4uY9YHjg0cQw54BXKpCEBifv6FAYxSaZY8vNCsgDI_zn09OUqGIuwd3X6DNWB8OHQZ8Tl3lHZynoAEbU1E&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQxKsJKAB6BAgZEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXnlOdHl3GwSdkFdcGPiNQOpEtlRA85F4BzQxjG-WPBTn3-zGOPBKI2M68f3P4XKAsUk4rQb6CO4uY9YHjg0cQw54BXKpCEBifv6FAYxSaZY8vNCsgDI_zn09OUqGIuwd3X6DNWB8OHQZ8Tl3lHZynoAEbU1E"
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A",
+            "q": "data analyst since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo",
+            "q": "data analyst in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo",
+            "q": "data analyst in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s",
+            "q": "data analyst in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A",
+            "q": "data analyst since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcZVBAGxOh8qISQ-udPSDTX787C8p-n-ronbiPQGFtTU7jwcvtVeB8eUL6VOd5xYJ7NDCx-WS8hAoZdLGm2PWrPF1Fwht9q4y6YV2VV9cjzRz1T2rqKINLvd0woVECT-dV6FCOPxF5u34jjjsuDtdu9_CIA41_BA2mCMFTaVQQpN5vsLVw2n5mKfKCWlfs-r4avA1mznfSF_bhO3POwYgeh55gw1HG3DRzD2Ywc1Mo3JKFiZGmmVnIWQCg33T_v2F-0gCC9o8lUXLben7ar_pmUjdcMPbu07GvfZmfE8J78NUhzmbvDbfsJGuGmh-eUdOeXkV2A"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo",
+            "q": "data analyst in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuB5u8HECO9neQgMQSZeA6OCkKiq69LGlVkaKid9Sqag_rhi9MQ2IeFk-3L-RfDgKzGuqs26r7zHD_roDoJAflfUDH0I1afQqcZQv_JStAYuM2aC9yJXjp0LqY35Bcdo0IypB7JPU14OTrTlSYKBCBgWBnluLlE_0ZiUlNTSuDRbtGfGqYsggdm0vRbxOhDM6p-RbZrcFjTt1O0hAbpGnnxDNCZVfKZVskCWp_qOFNuPWUtuPmBYns39SuLn4_1cFBSaj9l_pSn5Wbb8t2hQlwNJkRkEdJeFSH8hSgwZbf1q6yYqiD7P3UrXHePfpS3uljt6nZFtmG0w_4Kruy2hCqAs7aKo"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo",
+            "q": "data analyst in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXY9Hb6YkGwPDfg7ci_ecs0FIuUH5Kb58ZrbBUr7DRCE46Q15ztLW_PuuRJqUeNJCX9-gOSSLWEEvDC6Q2lfuJPg6kwvAgwo_pz8799qTArWNottvunAAPShgBXhBKWeYoJqXit_zq2MuQEIg05KLR1CxhPUmEc9qk5zswGFK7de9CzsOVYxhVYzLp3qi4j9qDD712ZErUF8PUsT2bd2cwWhSRz6I2-DJIXoUqRlfN_15XpINGV2MZRD36Lksic1EdEDYXLtBKUYaXWC3CelIdOggIusk5r5h2ug4zxznVYKIV3KJzneLVdF-22tmY2aQ6lU6F_-4GZnBq87ol9nm7NSd9Koo"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s",
+            "q": "data analyst in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX6IgtGShfvupeck78l728EDmySdALBCfLRMMgQF67VNHzQd2OI1l3XRdhEEkLEdSyhwuhZuA4EIuTLVZqc1t4JX-9ctoVIlN0N0GlC8rFzgFD_eqfsSouQcfSZI_fO90LtE5Mi4HnRiyNo7C0olbYnEBSVH-0xRS1HgwJfglIi8vhZ-Oebxex4Fvbj2WKEFLDN3hNMDuoog2UEeer9Xba3qhgyzhd6QjHe3yhE5BAYMXc_VR3Z0Ob_rcC4NGFfFjq_zFsmkw8vDqtPY9MmKWhn0-uIePJhZm5kO8ahrAaBIuA-9jTTNUI1gd-CTtR9LFq9a_lFRlsD4uB2jG75nYgXU3R97s"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw",
+            "q": "data analyst full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw",
+            "q": "data analyst part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd",
+            "q": "data analyst contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn",
+            "q": "data analyst internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw",
+            "q": "data analyst full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyV0fuWl7g2t-dnNJ6aA3-AA19TzzHi8rnSh2z0nV3_iQasY6R1qU6e21AS5uhJ_ZvuGVNDB1mc2OY6Z1tgLZ8nxlxug5W4-WqPJFPynUo80ak14c8u8QZdNUNn4v-hVuz26HYOM15eXJh6udb-gSKix9kvvpfM2Hrbl1bP341I7S5AObrJtr1_7bbkROMIwjGUmJ9b15sfdx2EoaYOTe-zBlGi3qEjKcxvZl0TYFeuf-AicgxE09nWx6HfZjEdtPQLEsqlOhSS61sFQGFLL31IyFMxCyw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw",
+            "q": "data analyst part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfHDoC1O0PNBZug4DkjU2P4sEg3tJBAj4XOkbsynXqyU3ixC5eceHo6xcjscG1_pr2sEbhwhIi8N13TkekcmxcN_VJeWeiN5EuQM0U-j0-VZ2CKFt1JpVEpbHnk7O75jkoywtFHAlx41eeqQYc2P9y_kCcMcu9jVzfiGGlMy2_jX3SBhwiqixullxxXoXuvJHlxUA8IAeRP6lZen6BdA3zongcgsF34YOTQMxOr_e_NtDahegAygEwU3Yh8FrHA7R7Ds3qTot4BjgzUmH667j-DWA_Aw1PrWIYw7cAmu8m-jammOLEb8kCkLxnVuaU2NOXENgyw"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd",
+            "q": "data analyst contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfi9oH3EdoDjREWQ0eG_cc5ebhrnsGkGG86wOOTOCAwmPOxIzEAYHgDctPKyt8Nzicj63z9QT9O7Ilm1mIRYWuJGD16WpVakl7zpWlJHprtHme33t2OAfRs--635hnPIIUHChoSeb-uQfyS8ipqzF-4nVKwX4H9iqePfaDClEXkDH5QSbeDq5yGEz1TMwNgOCAbwXvQMkgm2yA_2fb8kq1meiPRoCgxShrNDBW-KLcBQg1L2lYjzCESNPa197zPBX6WBNJeIrqIdpc1FWwMW_D4RLgkv8l9PMLCzM2yhoMhCy0osd"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn",
+            "q": "data analyst internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b76ec86e6562d03f&hl=en&gl=my&sxsrf=AKL5yDgXMSLYQ44EqAj_hdlnTy-Nl1ZpMQ:1795616235253&q=data+analyst+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn&udm=8&sa=X&ved=2ahUKEwirm-vep6OYAxVvD1kFHR1tL_sQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+analyst+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXKLoztEZIxEwP4dG9EJoATV01tu2sC_dcnQIBKxoFhP7OAR_gmIbCdP5wuY71u53Ms-DVv9L4IfBxg15Tic1rR7Cy5ErGfQtOJJRahKxihoM1enMG5hBEWZaxCYa_sE0dtm0VeyFGj9pdhgdnN5RxCN6hR3yrBA2AWzlJ60lS9IJX4bEd89BFhzxR092-IpXRhTdGzHWcuMPQSyQwq-VKZlZqfJK_1Z1NfSvg1EMgd-mUGwvOSIn0FpO5Nb0p-XLY4AaFpEY9nT3txRhWhYgutD9sLnG99jxMAjSAdaeclQ0iZQyn"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "Data Analyst",
+      "company_name": "UrbanMetry",
+      "location": "Petaling Jaya, Selangor",
+      "via": "UrbanMetry",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=SgTdiPtVP-biP5vUAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCQAwAUFz7CU4BcRHtieCikyAIBUEQ55Ir4e4kJuWSof0E_1p8w2u-i2Z1RUe4CPJsDjvoNIIR1iGDCtxUE9PynN1HO4Vgxm0yRy9DO-gnqFDUKbw12r_eMlYaGZ36w3E_taOkzfpVI8qdvM5QBB7kyEUSdDjjFp7EKEnrDzpTM_KMAAAA&shmds=v1_Ac3VAozUACjYt38t_w8mGLx6lj_bZl-OCHSNLpd7Vm9NrjELSA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=SgTdiPtVP-biP5vUAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAXVBMVEUAAACwsLCtra2ampqzs7MmJia9vb2fn5-WlpYTExNnZ2e3t7dxcXEYGBikpKSPj49RUVFbW1uJiYmCgoJGRkYtLS1sbGzw8PA1NTXKysp4eHjf398gICDDw8MLCwtLFlj4AAAAv0lEQVRIie2S2RLCIAxFw1KWttLKoq1a__8zrQmjL4wfYHN4yB3gQggBYBiGOQbJzzMKpXuMp0EWWlIdBq8gNYzCjyMKs483xbhLPUGR8dqLhjEsiW5aDe0r-uZQWH3H-Ahiaxi9sCQiTPUikVFMMJ9xIoH9_dy_xUCmp08yYuyGDWsCSdeaOHAN4xZlQCESNQIsVF0IIKkDlMkNoxSxGvNCM7me__2-tZXq3jbUKKOlVKFQptDD7fnZwzAMcwxeHtsF7Q-6r8cAAAAASUVORK5CYII.png",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.urbanmetry.com/careers/data-analyst",
+      "job_title": "Data Analyst",
+      "description": "About the roleWe solve business problems through tailored intelligence, grounded in a deep understanding of each client's problem statement. We specialise in geospatial data, where location matters. Our clients span property, public transport, banking, healthcare, pharmaceuticals and retail. From finding underserved areas to optimising service networks, our work helps shape smarter cities and more sustainable growth.\n\nWe're looking for a Data Analyst who is curious about the world and sees data as more than numbers. You'll work closely with the team to turn complex geospatial and business data into insights that help clients make better decisions.\n\nReal insight starts with asking the right questions before reaching for the tools. We're looking for fellow tribe members who share our curiosity for data and want to uncover the trends behind better city planning.\n\nWhat you'll doAnalyse spatial and non-spatial datasets to uncover patterns and opportunities.Work on customised analytics projects for clients across sectors.Work with business and tech teams to design problem-solving approaches.Translate complex data into clear insights, in charts, maps or reports.Learn, experiment, and maybe even lead the way for the rest of us.Who you areInquisitive, observant and able to connect dots others miss.A thoughtful communicator who listens well and speaks clearly.Interested in cities, business and how data shapes the real world.Comfortable working independently and in a team.Happy to ask questions, try new things and take a second look.RequirementsYou can count (intermediate statistics and analysis skills).You can spell (we care about grammar here).You can speak your mind professionally and constructively.You're comfortable using Python and Excel for analysis and automation.Bonus: SQL, QGIS or other GIS software, and experience with geospatial data.A completed case study is required before an interview.This position is open to Malaysian citizens only, and we do not offer Employment Pass sponsorship.Why join usYour analysis directly shapes how cities are built.No fluff, just meaningful problems.Learn fast across industries, datasets and use cases.A collaborative, mission-driven culture that values contribution over hierarchy.Apply for this role",
+      "apply_options": [
+        {
+          "title": "UrbanMetry",
+          "link": "https://www.urbanmetry.com/careers/data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Bright Prospect",
+          "link": "https://www.brightprospect.com.my/jobs/data-analyst-5/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=f72c0c46b501e6ba&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/data-analyst-vdart-malaysia-petaling-jaya-69869142?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-analyst-at-starhub-4452352500?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com.br/job-listing/data-analyst-impressive-communications-malaysia-JV_IC3002296_KO0,12_KE13,47.htm?jl=1009405266035&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/3796074845086327321?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-analyst--petaling-jaya--ebc918ea4d1bf004fcfa1fcb2ff728771?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3QiLCJjb21wYW55X25hbWUiOiJVcmJhbk1ldHJ5IiwiaHRpZG9jaWQiOiJTZ1RkaVB0VlAtYmlQNXZVQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZV3h0WVhJM05UVXpSMXB4WjBSRE1USktkWHAxYlVZemQxOWplSEV3T0VobFlqQkdkR2szWDBOR1FtWnFkVmszUWxjeVF6VkNOMmc0YTI5R1pFSlBSSFY1YldWdFRqWTBNV2MwVjI0MlpIVk5URWx2TlVwNFdHUk9kSGRTZFcxbVVteFpZVkl3V2pKVGJscDJjbkJ1YWtWck0weGtPSEYyUm1WeU9IbENVRE5xUjBGQ1Uza1NGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkSVgxOVhZbTFIUVZWb05HUklhbU50V1hCeU9EbG5kMFZHTUhoUiIsImZjdiI6IjMiLCJmY19pZCI6IlNnVGRpUHRWUC1iaVA1dlVBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Senior Predictive Data Analyst - Data Quality & Insights",
+      "company_name": "NielsenIQ",
+      "location": "Subang Jaya, Selangor",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=NKCx8dmJPC04X1CMAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_yXJMQrCQBBAUWxzBKvBwkI0EcFGK0EQLdSQA4RJHDYr60zYmUhyLU9oxObD4yefSXIriL1EuEd6-Nr8m-CIhnBgDIMarP7MOwzeBpjDmdW7xnQ8F6lACWPdgDCcRFyg6b4xa3WXZaohdWpovk5reWXCVEmfPaXSX0ptMFIb0KjcbNd92rJbzK6eghKfc_AMRVchO7jggEsoKIyQ-AVBLj07tQAAAA&shmds=v1_Ac3VAoxKUs61-nZCwcqdOAUm1me6aa2WF0o3_cqx7CGvpT4UGw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=NKCx8dmJPC04X1CMAAAAAA%3D%3D",
+      "extensions": [
+        "14 minutes ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "14 minutes ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/4949618336098593863",
+      "job_title": "Senior Predictive Data Analyst - Data Quality & Insights",
+      "description": "NielsenIQ in Subang Jaya, Malaysia, seeks a Senior Specialist, Predictive Data Analysis to join our Full-time Career Site Team: Data Science & BI. You will monitor data quality, drive project planning and execution, and coordinate cross-functional teams to deliver reliable analytics. \n\n Requirements include a Bachelor's degree or above, strong SQL and Excel skills, dataflow knowledge, and excellent English; Chinese is a plus. We offer a flexible working environment and volunteer time off. \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/4949618336098593863?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Subang Jaya Jobs Expertini",
+          "link": "https://subangjaya.my.expertini.com/job/senior-software-tester-quality-analyst-subang-jaya-accenture-plc-386-4843768/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgUHJlZGljdGl2ZSBEYXRhIEFuYWx5c3QgLSBEYXRhIFF1YWxpdHkgXHUwMDI2IEluc2lnaHRzIiwiY29tcGFueV9uYW1lIjoiTmllbHNlbklRIiwiaHRpZG9jaWQiOiJOS0N4OGRtSlBDMDRYMUNNQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXV3g0ZGpsZlozTnhiV0Z2Vm01UFNXVm1aVTlIWDJzMVQyZzBUM3BGVG1wRFYzaEtOVU10WWxGdWMycExWRnBwYVY5bWVUUm1ORkV6YTFwcGRYZE9lRkI2V2kxckxUbHdRWGhpY1ZadlZUSmhiV05ZV2xaVVlUaFFja1ptVkdoWGNYY3RVMTlMV1VoWk5tUjNkSGMxV0RoaVZXZGpjVmRsT1haWmMzWkRSemhQTTJWa1dWWVNGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkRk56VTRhRnBWTUY5WGJYVTFiVzlwZVVwdmJXSnllVlpOVGs5UiIsImZjdiI6IjMiLCJmY19pZCI6Ik5LQ3g4ZG1KUEMwNFgxQ01BQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Master Data Analyst",
+      "company_name": "Schneider Electric",
+      "location": "Petaling Jaya, Selangor",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=kxVnNHlAKlkbGvnBAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBAAUFz7CU43F9uI4KKToAgFQegHlGs8kpR4V3I3tH_i56rLW1_12VT1A9WowBUN4cKYVzVooJMRlLD4CMJwFwmZtudoNuvJOdXcBjW05FsvbydMoyxuklH_DBqx0JzRaDgc90s7c6ib3kem9Ppdt0zeSvKQGJ5kmBMH6HDFHfSUkYOUL6lumNqbAAAA&shmds=v1_Ac3VAow_58ghGmZ2oa7LIwc-Dn0ANI_oUDQkKRerzzMLXblTLA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=kxVnNHlAKlkbGvnBAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b06edebc8ef2656bf07acb5/images/C_1f7QyBenW69LgW4tAJdfVco56mzBZW7cPCCUIj7aU.jpg",
+      "extensions": [
+        "2 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/master-data-analyst-at-schneider-electric-4493707198",
+      "job_title": "Master Data Analyst",
+      "description": "The Master Data Analyst is to ensure that all Schneider Electric master data are maintained in a timely and accurate manner with clear accountability for data integrity and to have a good understanding of how to utilize the existing Data\n\nThis position is accountable for the achievement of key operational goals and for the successful deployment of MD-related projects and initiatives and to ensure that the data reports are correctly deployed.\n\nThis position is to support the Pacific region but can be based in PH, MY, AU and NZ\n\n\n\nAssist in ensuring all present master data and processes are aligned and standardize throughout the different SAP systems Participate in Supply Chain projects as the Subject Matter Expert for Master DataEnsure that all Data are properly utilized and that proper strategies are in place to maximize and forecast future business needsTo work with Data Domain owners to define and implement data strategy, policies, controls, and programs to ensure the enterprise data is accurate, complete, secure, and reliable.\n\nWhat will you do?\n\nDesign and implement metadata models that enable clear understanding of data across the enterpriseMonitor and validate critical data attributes to maintain high standards of data quality and integrityExecute data correction programs and track performance indicators to ensure consistency across systemsCollaborate with cross-functional stakeholders to align data governance with business objectives and regulatory standards\n\nWhat are the key skills we are looking for:\n\nHeavy involvement in the Unify and Manhattan projectsEnsure the timeliness and accuracy of all data entry and data maintenanceParticipate in all SE activities that require Master Data input (i.e. SOX, ISO, etc).Measure results and publish performance metrics.Work closely with the Businesses and Stakeholders to define and implement MD policies and procedures that support the Business needs.Conducts data cleaning to rid the system of old, unused data, or duplicate data for better management and quicker access.Provides data consulting in support of business and information technology initiatives to clients to improve Masterdata base systems.\n\nWhat qualifications will make you successful:\n\nBachelor's Degree in Business Administration, Supply Chain or related field4-5 years work experience in SAP, preferably with Masterdata involvementStrong understanding of SAP Logistics and Manufacturing Business This includes all master data elements that support these processes.Strong PC skills (MS Office Tools, emphasis on Excel and Access).Excellent analytical, interpersonal & communication skillsBusiness & customer oriented and an excellent team playerDemonstrated end-to-end business process thinkingDrive for results and action oriented with a high sense of urgencySelf-starter with the desire and ability to take initiatives, so as to identify and resolve problems and requests in a proactive and timely mannerAbility to work independently under time constraints, manage competing priorities and deadlines, and handle multiple tasks efficiently and effectivelyMust be able to gather and analyze information skillfully using problem solving/root cause analysis skills\n\nWhat's in it for me?\n\nMeaningful work that directly impacts how the organization leverages data for strategic decisionsOpportunities to mentor others and expand your technical expertise in a growing fieldSupportive team culture that encourages innovation and professional developmentFlexible work options that prioritize your well-being and work-life balance\n\nBring your passion for data excellence to a team that's ready to welcome you — apply now!\n\nRewards designed for you\n\nOur Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our Career Page.\n\n Country-specific programs and initiatives may be available.\n\nLooking to make an IMPACT with your career?\n\nWhen you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.\n\nIMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.\n\nWe are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.\n\nBecome an IMPACT Maker with Schneider Electric – apply today!\n\n€40 billion global revenue\n\n+9% organic growth\n\n150 000+ employees in 100+ countries\n\nYou must submit an online application to be considered for any position with us. This position will be posted until filled.\n\nSchneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do. \n\nAt Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter here\n\nSchneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/master-data-analyst-at-schneider-electric-4493707198?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJNYXN0ZXIgRGF0YSBBbmFseXN0IiwiY29tcGFueV9uYW1lIjoiU2NobmVpZGVyIEVsZWN0cmljIiwiaHRpZG9jaWQiOiJreFZuTkhsQUtsa2JHdm5CQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXbXd5WjBaMFdVVm5WMHh1WTNCbU9YRlFSR3RWYkdNNFNWRXdZbEYzUzNnemQyWlVZMHBMYUU1TU9DMXlWV2R3Y200NFpYVjZjM2xwYkRkYVFtSnZSMm90YmxsVlVVNXlPRjloTldoNU1WQTVPRW94VVc1ek9GUndiVGxQV1ZORWVGZzVNR1EzY1ZWM01FZEtibkoyU1MxcllVVlNkR0V5WkRaWmIzTjBMVUo0U0RsSmFWVVNGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkRlNGSlVPV3hsUXpscE5rTm1XR0YwU3pkc1dFZENZa0pKTkVwMyIsImZjdiI6IjMiLCJmY19pZCI6Imt4Vm5OSGxBS2xrYkd2bkJBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Senior Master Data Analyst",
+      "company_name": "Abbott Laboratories",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Abbott Jobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=hNka5mqnosNuWie1AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCQAwAUFz7CU6ZRe9UcNGpIAhFQegHlFwJ15MzKUkG-zd-qviG13xXzaEnLqLwQHNSuKIjtIx1MYcddJLACHWcQBhuIrnS-jK5z3aO0ayGbI5exjDKOwpTkk98SbJ_g02oNFd0Go6n_SfMnDehTUnc4Y5JFF20kEFheJJjLZyhwwW30FNFzqI_w9_6kKMAAAA&shmds=v1_Ac3VAoxPvqbR6ExfUs_bzdfPol02uzrJUjJDleuKvM51fY77Hw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=hNka5mqnosNuWie1AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAkFBMVEX___8BnN7___0AAAAAmt7D4-4AmtgAm-EAl9yVzOAwqNi23-gAluCp1eRgud4eotrk8_BcXFyNjY329vbj4-O-vr5ra2sZGRmioqI7Ozu1tbU4qt0oKCiGhoZFRUWurq4SEhJ6enrS0tLr9vl4xOGf0upWueOGxuDK5-zV7fNesdxGr97h8fcxMTGYmJhRUVFitA8eAAABxElEQVRIie2V226jMBBAB49D3XsNNhgCmEuTtE2T_P_fraErNWo9pkW7q33oQbJAcDyYGQ8AP_yfPK3CDITHrngcgPPoMSXEixBxHIk9IyJGM4iNXxQ0N2KclW99IdllgN1u7Ux-5X3XMEM8id832XqZyGZE5u5Mx_sAbF4cdndenlhYvBXcFchnxHVQZM9k4mfER_H22MeAEZ8R92NxxPceVsGPM9VqvHnwkM6LazpPYZEsxtmIhDcn8sWv-udFgIVrDGyraY33w7hBPgOM3shTRPFyS_AiqNbBtmPlXNwQjPUovM0KNmJhexz2YZOLtfcvwOB1G0eBphxvX8ksP6yuaUjtzaWABb34rzL9AdOz8YskVQ1gKumcumrOTKsBekPHQ0QFUDXjRdOmZzcswCEjRV1keAQoGtlmcMq71oVOqrwDxLyqsD0oQszqEqUTUR-xlGgNWotaozF4VBqlIpatsCgwV1AUqcJEtm6UCSqVVxpt2mMGRESbA0g0UBx-i-7Z2okoNZZdgp3u_CtEtOqErTpgd0J3lknse-w61AqzRmOT-b9rb0ypjDWq7MtaQ9nrekxCkvRu0qR0Z-Y7qf3hX_IL54UrTjt9GvsAAAAASUVORK5CYII.png",
+      "extensions": [
+        "13 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "13 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobs.abbott/us/en/job/31165486/Senior-Master-Data-Analyst",
+      "job_title": "Senior Master Data Analyst",
+      "description": "Abbott is a global healthcare leader, creating breakthrough science to improve people’s health. We’re always looking towards the future, anticipating changes in medical science and technology.\n\n\nWorking at AbbottAt Abbott, you can do work that matters, grow, and learn, care for yourself and family, be your true self and live a full life. You will have access to:\n\nCareer development with an international company where you can grow the career you dream of.A company recognized as a great place to work in dozens of countries around the world and named one of the most admired companies in the world by Fortune.A company that is recognized as one of the best big companies to work for as well as a best place to work for diversity, working mothers, female executives, and scientists.\nThe OpportunityAs the Senior Master Data Management (MDM) Analyst, the primary job function is to manage and maintain the organization's master data (Vendor & Customer), ensuring data quality and integrity. This role requires streamlining communication across multiple business functions on MDM processes and SAP master data-related support.\n\n\nThe successful candidate will possess strong data analytical skills and knowledge of data governance and compliance, including its impact on financial controls and downstream OTC and PTP operations. The role also serves as the Subject Matter Expert (SME) for MDM processes, governance, and MDM tools, acting as the primary point of contact for MDM analysts and stakeholders requiring guidance, troubleshooting, or decision support related to master data activities, SAP master data management, and data governance standards.\n\n\nThis position supports the Asia Pacific (APAC) region.\n\n\nWhat You’ll DoData Management\nMaintain and manage master data across various data domains (Customer & Vendor).Ensure data accuracy, consistency, and completeness.Conduct data profiling, cleansing, and standardization.\nData GovernanceSupport the development and implementation of data governance policies and procedures.Promote best practices for data management.\nData Quality AssuranceImplement and monitor data quality controls and processes.Identify and resolve data quality issues.Perform data audits and analysis to benchmark data quality.\nData Analysis and IdentificationAnalyze data and data sources to identify trends, patterns, and insights.Identify data quality issues and inconsistencies.Document data terms, definitions, standards, and MDM processes.\nSystem SupportSupport the design, implementation, and maintenance of MDM systems and processes.Participate in system testing and performance tuning.\nCollaboration and CommunicationWork closely with business stakeholders to understand their data requirements.Communicate data quality issues and recommendations to stakeholders.Collaborate with other departments to ensure that the organization's data needs are met.\nAPAC SupportPossess a good understanding of the APAC market and its specific data management requirements.Support APAC-specific MDM initiatives and projects.\nProcess ImprovementIdentify opportunities for process improvement and data management optimization.Troubleshoot master data management issues.Work within the MDM organization to develop and implement data quality metrics.\nMDM Subject Matter ExpertProvide expert consultation on complex vendor and customer master data requests, data quality issues, process exceptions, and governance.Lead knowledge-sharing initiatives, training sessions, and coaching to strengthen MDM capabilities across the team.Provide insightful monthly operational reporting, including workload analysis, turnaround time, SLA performance, data quality trends, governance compliance, and continuous improvement opportunities.\nPosition Accountability / ScopeResponsible for compliance with applicable departmental and corporate policies and procedures.Understand the implications of master data as it relates to SAP and other business systems based on requirements.Failure to achieve results may result in business process delays and/or duplicate efforts with significant financial and business impacts.Effectively utilize centralized MDM systems to maintain the integrity of master data across all aspects of the Create/Read/Update/Delete process.Work with systems including SAP ECC, SAP S/4 HANA, SAP MDG, and various ancillary systems.Independently develop approaches to solving problems through the application of project management principles and data-driven problem-solving skills.Serve as the MDM Subject Matter Expert by providing authoritative guidance on complex master data, data quality, governance, and process-related matters, leading capability development through knowledge transfer and coaching, and delivering comprehensive operational reporting and analysis to support performance management, compliance, and continuous process improvement.\nRequirementsEducationB.A./B.S. degree in Business, Accounting, Information Technology, or Finance preferred.\nExperienceMinimum of 5 years’ experience in customer and vendor master data, preferably in a Master Data Management (MDM) role.Experience working with MDM tools and technologies (e.g., SAP MDM, SAP MDG, SAP BODS).Experience in data profiling, cleansing, and standardization.\nTechnical SkillsSAP experience along with intermediate SQL, MS Access, and Excel skills are strongly preferred.Strong analytical skills and ability to interpret data.Knowledge of data governance principles and best practices.Familiarity with data modeling and data warehousing concepts.Business Analyst and Data Analytics experience is a plus.\nSoft SkillsHighly proficient in both spoken and written English. Mandarin will be an advantage. Excellent communication and interpersonal skills.Ability to work independently and as part of a team.Strong problem-solving and analytical skills.\nLocationThis position is based in Imazium, Damansara Uptown, Petaling Jaya, Selangor, Malaysia.\n\n\nFollow your career aspirations to Abbott for diverse opportunities with a company that can help you build your future and live your best life. Abbott is an Equal Opportunity Employer, committed to employee diversity.\n\n\nConnect with us at www.abbott.com, on Facebook at www.facebook.com/Abbott and on Twitter @AbbottNews and @AbbottGlobal.",
+      "apply_options": [
+        {
+          "title": "Abbott Jobs",
+          "link": "https://www.jobs.abbott/us/en/job/31165486/Senior-Master-Data-Analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/senior-master-data-analyst-abbott-petaling-jaya-69656125?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=1a409cb8b858f68e&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/senior-master-data-analyst-at-abbott-4484951191?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-3313297849547400411?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.uk/job-listing/senior-master-data-analyst-abbott-JV_IC3002296_KO0,26_KE27,33.htm?jl=1010310234940&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-master-data-analyst--petaling-jaya--e3cd8c631f2b62ffdbd1d5f1fb6aacb28?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-0583a44aa0b1ab8130a1b9f57c3baf90?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgTWFzdGVyIERhdGEgQW5hbHlzdCIsImNvbXBhbnlfbmFtZSI6IkFiYm90dCBMYWJvcmF0b3JpZXMiLCJodGlkb2NpZCI6ImhOa2E1bXFub3NOdVdpZTFBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdqQkNZbE5LWDA1U2JGWlVZM0kxU2xWd0xYWldiMFZYZVZGeGNVSkZaMWx0T0hFdFZYTkVYMlp4VEhoZk9XWlJOakJtYWtaTFFWOUJUVTB3TVdzMmVHdFRjRmxWV1hOcWJsVkRXbXgxTUVwc016QlFPRUZET1RsUFMyZEdZMlJYVVRoaFZXTlFRMFZCTVhWdU9VRlZWM2s0WkRVMFQwcDVlWFZ2UXpSUlIyTnpURjgxWjJrU0Z6WXRNRWRoTFhZMVJIVXRaVFZPYjFCdVpIRTVNbEU0R2lKQlNFNHdSVGRGV1RsbWRrdEhVWGxDV2xCR2MxQkhaMDR3TVZVMWJIUTJVV3BSIiwiZmN2IjoiMyIsImZjX2lkIjoiaE5rYTVtcW5vc051V2llMUFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Analyst – Client Intelligence",
+      "company_name": "Royal Bank of Canada",
+      "location": "Putrajaya",
+      "via": "RBC Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=qi3xgK8M1dDPqJuiAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEMQrCQBAAQGzzBKu1FcyJYGMqjSBaiR8Im3O9XFx3Q26FpPMP1n7Ol4hTTPaZZMUeDWEryGMy-L7eUHIkMTiKEXMMJJ5gASetIRH2vgEVOKgGpmnRmHVp41xKnIdkaNHnXh9OhWodXKt1-lelBnvqGI2q1Xo55J2E-eyiIzLsUO6gNyhR8IoQBc5P67HFEX8cMm38oAAAAA&shmds=v1_Ac3VAoxoUV1bcm1i7x9eP1cwO19LYa8jGVDOx9Cm7CvoOfx5pA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=qi3xgK8M1dDPqJuiAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b06edebc8ef2656bf07acb5/images/fjMOPFyMFWVHalLNCdYrcFXdnE0i4_H7qP6ONiQjcOE.png",
+      "extensions": [
+        "14 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "14 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183804EXTERNALENCA/Data-Analyst-Client-Intelligence",
+      "job_title": "Data Analyst – Client Intelligence",
+      "description": "Job Description\n\nWhat is the opportunity?\n\nThe RBC Capital Markets Client Intelligence team plays an integral role in support of the firm’s key strategic client initiatives. The Client Intelligence team is part of the Business Resource Management division which supports all global businesses within Capital Markets including Global Markets Sales & Trading, Corporate Banking & Investment Banking.\n\n\n\nThe CI team is responsible for ensuring accurate client revenue reporting and leverages internal data (revenue, resource utilization, CRM interactions) and external data (competitor benchmarking, client provided scorecards and feedback) to deliver analytical business insights. The data and analytics provided by the CI team empowers the business to make more informed decisions on its clients and supports its formulation of sales and client strategies.\n\n\n\nWorking Hours : 8.00PM -5.00AM (North America Time Zone)\n\n\n\nWhat will you do?\n\n\n\nEnsure client hierarchy data integrity by identifying and remediating issues that impact revenue reporting. Leverage CRM platforms such as Salesforce to manage client records, account hierarchies, and entity mappings. Analyze and cleanse datasets to produce actionable insights that inform client strategy and business decisions. Establish and maintain data quality controls and process governance frameworks to ensure consistency and accountability across remediation workflows.\n\n\n\nWhat do you need to succeed?\n\n\n\nMust-Have:\n\nMinimum 2 years of professional experience in client data management, trade reconciliations, reporting, or business systems analysisStrong understanding of client hierarchies and their application in financial systemsDemonstrable experience working within CRM platforms such as Salesforce, specifically in managing client records, account hierarchies, and entity mappingsStrong analytical skills with the ability to leverage cleaned datasets to produce actionable insights that inform client strategy and business decisionsExperience establishing and maintaining data quality controls, process governance frameworks, and standard operating procedures to ensure consistency and accountability across remediation workflowsCollaborative mindset with ability to work in fast-paced, agile environmentsAmbitious and driven; committed to continuous improvement and innovationPassion for data with strong attention to detail with proven ability to identify data inconsistencies and drive to remediate issuesStrong written and verbal communication skills; ability to translate technical concepts for business audiencesStrong critical thinking and investigative skills; ability to trace root causes, challenge assumptions, and solve complex data problems with rigor and curiosityHands-on experience with data analysis, cleansing, aggregation, workflow automationAdvanced Excel skills including pivot tables, formulas, charting, and data manipulationData modelling experience including logical and physical models that represent hierarchical relationships and translate business requirements into data structuresBachelor's degree or higher\n\nNice-to-Have:\n\nFamiliarity with data governance frameworks or metadata management toolsAwareness of corporate actions and their impact on client hierarchiesSQL proficiency including query optimization, complex joins, subqueries, and performance tuning across multiple database platformsPractical experience with Python for data analysis and wrangling; ability to write clean, maintainable codeKnowledge of relational databases and data governance best practicesExposure to enterprise data warehouse environmentsExperience working with data architectsBackground in client data management or master data management (MDM) systems\n\nWhat’s in it for you?\n\nWe thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutualWork in a dynamic, collaborative, progressive, and high-performing teamAbility to make a difference and lasting impact\n\n\n\nJob Skills\n\nAdaptability, Critical Thinking, Customer Service, Detail-Oriented, Financial Engineering, Financial Statement Analysis, Investments Analysis, Personal Development, Personal Initiative, Teamwork\n\n\n\nAdditional Job Details\n\nAddress:\n\nPERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ONE:PUTRAJAYACity:\n\nPutrajayaCountry:\n\nMalaysiaWork hours/week:\n\n40Employment Type:\n\nFull timePlatform:\n\nCAPITAL MARKETSJob Type:\n\nRegularPay Type:\n\nSalariedPosted Date:\n\n2026-08-17Application Deadline:\n\n2026-11-30Note: Applications will be accepted until 11:59 PM on the day prior to the application deadline date above\n\n\n\n\n\nOur Employment Opportunities\n\n\n\nAt RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.\n\n\n\n\n\nJoin our Talent Community\n\nStay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.\n\nExpand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com.\n\n\n\nRBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail.",
+      "apply_options": [
+        {
+          "title": "RBC Careers",
+          "link": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183804EXTERNALENCA/Data-Analyst-Client-Intelligence?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4111-e4c706619f57df5b0d8abd69b25c539c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "SkillUp Global",
+          "link": "https://skillup.global/jobs/6af5a67fb5c0ce19532c1f9d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-analyst-client-intelligence-rbc-putrajaya-wilayah-persekutuan-kuala-lumpur-malaysia--t7xk-955200803?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Putrajaya Jobs Expertini",
+          "link": "https://putrajaya.my.expertini.com/job/data-analyst-client-intelligence-putrajaya-0000055801-rbc-shared-services-malaysia-sdn-bhd-603321434467278777/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Brainlyschool.kro.kr",
+          "link": "https://brainlyschool.kro.kr/?jobs=en-job-data-analyst-client-intelligence-1787489264089&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3Qg4oCTIENsaWVudCBJbnRlbGxpZ2VuY2UiLCJjb21wYW55X25hbWUiOiJSb3lhbCBCYW5rIG9mIENhbmFkYSIsImh0aWRvY2lkIjoicWkzeGdLOE0xZERQcUp1aUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVcxVll5MHlZVlpRTW5abFVtSkVPRE4yUm10Qk5VczRhbVJPYUdweVZWQllkV2xRVERKTWFqZHpUalJQTmxvd2RVTlVXaTFXY0Y5elJXaFBNMVZwYjNaTGJVcFBXbDlNTnpCZk5qUkRjVVpzVW1seFoyRlBVR3BHVWxGak0xUTJaRzV2UkRsTFVVRTNhRUk0YzI1UWNsTmZiREZCWkdnNVFsUjBOa1l3Y210VUxXRXRNVFlTRnpZdE1FZGhMWFkxUkhVdFpUVk9iMUJ1WkhFNU1sRTRHaUpCU0U0d1JUZEhRWFJhTFZBM1FubHpTM2RwTlUxQ09HMVZWMDF5Tld4Vk1rZEIiLCJmY3YiOiIzIiwiZmNfaWQiOiJxaTN4Z0s4TTFkRFBxSnVpQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Operations Data Analyst — Excel",
+      "company_name": "Rentokil Initial",
+      "location": "Shah Alam, Selangor",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=ckVwY9dNYzifgb2hAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMMQrCUAwAUFx7BKdsgmgrgiA6FRTRRdADlLSE_q9p8mky1M1DeADP5knU5Y0ve4-y9TlRjx5VDHboCKUgP8zh83zBfmiIYQ4nrcEI-yaAChxUW6bxNrgn2xSFGeet-S9p8ka7QoVqHYqb1vansoA9JUanarlaDHmSdjq5kLjeI8NRokdkiALXgAFKxm4GV2KUVvsvXwXfBKMAAAA&shmds=v1_Ac3VAoxcQynvst6HJdyf7AP1cUhpY0n0qKaVl4qQ8iljUQYkuw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=ckVwY9dNYzifgb2hAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b06edebc8ef2656bf07acb5/images/b18cS6TB-Rstp2tzn_byfuMEYKZmitsOCF_7Z0GZBxo.png",
+      "extensions": [
+        "4 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "4 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-a542619e24cd4fd33cbeb52d71e14d32",
+      "job_title": "Operations Data Analyst — Excel",
+      "description": "Rentokil Initial is seeking an Operations Data Analyst to join our team in Shah Alam. The role combines Excel data analysis with stakeholder collaboration to improve operational performance and SOPs. Training is provided, with opportunities for career growth.\n\nThe candidate should have a mathematics/statistics/business background and strong numerical analysis skills. Proficiency in MS Word, Excel and PowerPoint is required.",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-a542619e24cd4fd33cbeb52d71e14d32?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJPcGVyYXRpb25zIERhdGEgQW5hbHlzdCDigJQgRXhjZWwiLCJjb21wYW55X25hbWUiOiJSZW50b2tpbCBJbml0aWFsIiwiaHRpZG9jaWQiOiJja1Z3WTlkTll6aWZnYjJoQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXbUpaTFZOT1RYQllNRVkzT1RnME9VcGhabmxaWVZGU1dVUlRkMGgyWjJGWFpHcFNXSFJrZGpsQmMzUmhjVVYzVldWc1IzQkxhR3RsY2s1eGJsTjNhVU5sUTJoRWNsRXRRWEpOWjNaRWFFZEhkSEV3ZUhNdFZ6TnJNR2w0WmxOdFRWbFpWbkpvVFZBMlpuRnNOa3g2WlRkMUxYWjFRVXByY2pacVZEQktPRVZIY1ZkelkzQVNGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkSVQzQkNkbkk0Y1daUWQyeFpZMFZCWmtwWWNrcFJWVTFmV21ObiIsImZjdiI6IjMiLCJmY19pZCI6ImNrVndZOWROWXppZmdiMmhBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Analyst - SG Business Intelligence",
+      "company_name": "Shopee",
+      "location": "Malaysia",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=T58K7Qwnu0GMGkr2AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXJsQrCMBAAUFw7OjrdLJiI4KIgKEJRcOoHlGs4kki8C70T2s_wj9XlLa_5LJrTFQ3hzFhmNdhA18LlrZlJFW5sVEqOxIF-dZcBlHAMCYShFYmFVsdkVvXgvWpxUQ0tBxfk5YVpkMk_ZdA_vSYcqRY06nf77eQqx_WyS1KJIDM8sOCsGb-rr2PPlAAAAA&shmds=v1_Ac3VAoxYSxGzSfoP-Jtgj2WzaOFXYAkb8g4HIv0xaiBqD5e-uA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=T58K7Qwnu0GMGkr2AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b06edebc8ef2656bf07acb5/images/jQ2bNBCv46hmBRGfecT12k4jMWJ6aFry4y_8DUcnCUg.jpg",
+      "extensions": [
+        "6 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "6 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.foundit.my/job/data-analyst-sg-business-intelligence-shopee-malaysia-69871981",
+      "job_title": "Data Analyst - SG Business Intelligence",
+      "description": "Job Description:Partner with business teams to provide insights to support data-driven decision making strategyLead cross-functional teams data analytics projectsProvide solid technical supporting on automation and business projectsTranslate complex business requests to executional technical tasksAutomate manual reporting process by VBA/python/SQLMonitor and optimise reporting flow from back-end to front-endSolve complex data projects by using variable algorithms\nRequirements:Bachelor's/Master Degree in data analytics, statistics, mathematics or any other quantitative discipline1 year of experience in business intelligence, data analytics or any other related fieldProven technical skills, python, SQL, VBA, Excel, Google Sheets, Tableau etc.Experience in data analysis preferredAble to pay attention to detail and rely on dataAble to story tell and transform numbers into key insights that drives business decisionsAble to communicate in a clear and succinct manner to stakeholdersAble to identify root causes and solve challenges",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/data-analyst-sg-business-intelligence-shopee-malaysia-69871981?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Job Search At Foundit Indonesia",
+          "link": "https://www.foundit.id/job/data-analyst-business-finance-buisness-intelligence-shopee-malaysia-66808957?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/4039588782171750400?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "CatchRecruit",
+          "link": "https://catchrecruit.k9w.social-networking.me/remote-jobs/hiring-now-business-intelligence-data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-analyst-sg-business-intelligence-shopee--techmap_my_69871981?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Malaysia Who Is Hiring In Malaysia",
+          "link": "https://whoishiring.my/en/company/shopee/jobs/529458?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3QgLSBTRyBCdXNpbmVzcyBJbnRlbGxpZ2VuY2UiLCJjb21wYW55X25hbWUiOiJTaG9wZWUiLCJodGlkb2NpZCI6IlQ1OEs3UXdudTBHTUdrcjJBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlsZzVOM1p4YVRVNFJVZEVSSGwyT0dsbWMyUk9ZblpXUVRSbmNFTnZiVGR1ZUV4S2NHVnZhR0pRVkRKUGNtMWpaMlZWTW5CUGMzZFNNblpKUkd4UlpHNXZiMmhhWkdjM05XWm5jVmxZVkRGdlZsaHRabGhKV0RGb1dHeFdNSFpwUVVsUExXOHhhVU5oZUhwelZVZGpaVTVRTW5BM01uUXdTVVpCYlROaE9HVkhTbFE0WmtJU0Z6WXRNRWRoTFhZMVJIVXRaVFZPYjFCdVpIRTVNbEU0R2lKQlNFNHdSVGRITWxrelpuQndWa3BzWDFoc1RWRkdjazEwWkhWb09GTklVRlpCIiwiZmN2IjoiMyIsImZjX2lkIjoiVDU4SzdRd251MEdNR2tyMkFBQUFBQT09In0="
+    },
+    {
+      "title": "FSO - Technology Consulting - Business / Data Analyst (Core Banking)",
+      "company_name": "EY",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "EY Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=uKOHfNoVISNjVosDAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XOu27CQBCFYaXlEVJNmSDwokg0oeJmpBApRdJEKayxGdabrGesnVkJPyZvFFPSnOLXV5zJ9WHyU35-wBy-qGlZovgBtsKaowX2Y99kDUyq4GCHhrBmjIMaPG0lEWyQ_0b3PMI3qUEJU9OCMBxEfKTHVWvW66tzqrHwamihKRrpnDDVcnG_UuttKm0xUR_RqHpZLi5Fz3663H9DYDhmjAjvuetzmkFJJ0oYx78pBZM0gJzvyD8rz2Lm1AAAAA&shmds=v1_Ac3VAowr_9Qri3Noi_JPTQmtmghAatr-A2sD3FWS61DajLg5XA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=uKOHfNoVISNjVosDAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b06edebc8ef2656bf07acb5/images/PpEjT83Aj5bif108cETbUla5PvEr5jK35gx-B1F7GL8.png",
+      "extensions": [
+        "18 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "18 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://careers.ey.com/ey/job/Kuala-Lumpur-FSO-Technology-Consulting-Business-Data-Analyst-%28Core-Banking%29-Fede-50490/1246670401/",
+      "job_title": "FSO - Technology Consulting - Business / Data Analyst (Core Banking)",
+      "description": "About the Role We are seeking a highly analytical and detail-oriented Business and Data Analyst to support delivery of a next-generation core system modernisation with downstream applications and systems across different business segments (e.g. Retail, SME, and Commercial). This role is critical in bridging the gap between business needs and technical delivery by capturing and validating business requirements and ensuring data readiness, quality, and lineage throughout the transformation lifecycle. You will work closely with stakeholders from business, IT, data, and vendor teams to define requirements, validate solutions, analyse data structures, and support migration, integration, and reporting activities.  The Opportunity Join our growing Financial Services, Technology Consulting team to play a key role in core system modernisation. This full-time role provides the chance to work alongside a high-performing team of consultants, architects, and domain specialists, leveraging cutting-edge tools and methodologies to deliver transformative outcomes for our clients. You will have the opportunity to shape our client’s digital future, helping them unlock value from their data and systems to remain competitive in a rapidly evolving industry.  Key Responsibilities Business Analysis  Collaborate with business stakeholders to define, analyse, and document business requirements (i.e. BRD) Develop process flows, user stories, and acceptance criteria for new or enhanced system functionality Support requirements traceability across the SDLC, ensuring business value is delivered Assist in gap analysis between legacy and target systems during migration planning Facilitate workshops, walkthroughs, and sprint ceremonies (if using Agile)  Data Analysis & Migration Support  Analyse source and target system data models, data dictionaries, and mapping documents Collaborate with data migration team to ensure data accuracy and consistency Assist in defining and validating data quality rules, reconciliation reports, and lineage tracking Help identify master and reference data sources, and support metadata documentation  Reporting & Insights  Support business stakeholders in defining reporting and analytics requirements Perform data extraction and analysis to support insights, testing, and validation Ensure alignment of data requirements with regulatory and operational reporting obligations  Stakeholder Communication & Documentation  Serve as the liaison between business, data, and technical teams Document business/data requirements, source-to-target mappings, test cases, and user guides Present findings, recommendations, and impact assessments to senior stakeholders   Required Qualifications Education & Technical Skills  Bachelor’s degree in Computer Science, Information Systems, Engineering, or a related field 3 to 5 years of experience in Business Analyst or Data Analyst role in the financial services industry, with at least one end-to-end system transformation or modernisation project - banking core  Strong analytical and problem-solving skills with a structured, detail-oriented mindset Hands-on skills in data analysis using SQL, Excel, or data profiling tools Understanding of data governance, quality, and privacy principles Understanding of financial services core modules, such as:  Banking (e.g. CASA, Deposits, Loans, Payments, Customer, Treasury) Familiarity with banking operations, business processes, and regulatory reporting (e.g., financial accounting, CCRIS, STATsmart, MFRS9, PIDM, EAL)   Excellent verbal and written communication skills, with the ability to translate technical content for non-technical audiences  Professional Certification  Data analysis certifications (e.g., Microsoft Power BI, Tableau, SQL, or DAMA) Agile/Scrum certifications PMP (Project Management Professional) or PRINCE2 Practitioner  Leadership & Soft Skills  Strong stakeholder management skills, with experience coordinating multiple vendors, internal teams, and senior client leadership Excellent communication, strategic planning, and decision-making capabilities Problem-solving mindset with a strong sense of ownership and accountability Ability to work under pressure and manage competing priorities   What We Offer You At EY, we’ll develop you with future-focused skills and equip you with world-class experiences. We’ll empower you in a flexible environment, and fuel you and your extraordinary talents in a diverse and inclusive culture of globally connected teams. Learn more. Are you ready to shape your future with confidence? Apply today. To help create the best experience during the recruitment process, please describe any disability-related adjustments or accommodations you may need.  EY | Building a Better Working World EY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets. Enabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow. EY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories.",
+      "apply_options": [
+        {
+          "title": "EY Careers",
+          "link": "https://careers.ey.com/ey/job/Kuala-Lumpur-FSO-Technology-Consulting-Business-Data-Analyst-%28Core-Banking%29-Fede-50490/1246670401/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/fso-technology-consulting-business-data-analyst-core-banking-at-ey-4385038696?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=56b8b71f4350a2e4&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WIZBII Jobs",
+          "link": "https://en.wizbii.com/company/ernst-young/job/technology-consulting-digital-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-3154828963851874418?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/fso-technology-consulting-business-data-analyst-core-banking-ey-JV_IC2986682_KO0,60_KE61,63.htm?jl=1010013581134&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-e4dde2ead87ab71d52defed505bb4446?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/view?id=605833836241361325&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJGU08gLSBUZWNobm9sb2d5IENvbnN1bHRpbmcgLSBCdXNpbmVzcyAvIERhdGEgQW5hbHlzdCAoQ29yZSBCYW5raW5nKSIsImNvbXBhbnlfbmFtZSI6IkVZIiwiaHRpZG9jaWQiOiJ1S09IZk5vVklTTmpWb3NEQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZa3R4ZWw5ck4yOTNYM2syY1hSYVFraFFRMUkyWWxCelNHdFVXbGRHZG1jd2QydGpjR2QwTW1kS1UwTldUazU1V0dwMU5DMWlVelJaWm1WaVZtWnRTRzFCUlVSUlRFSjBMVkIzVFRjMVIxaG9XRXBvUldVMU9YUnVRV2xrZW5Kb1pIRmlRM0Z1Y1haVFExOXNSVzk0YnpGTFVUQjNhM1pyTUZKcVNHd3RWVzB3Y0dKeWNta1NGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkR1N6Sm1ORVpLWDA1aGJFTjZkamswVDI1bU4zWkpUblJvWmpaQiIsImZjdiI6IjMiLCJmY19pZCI6InVLT0hmTm9WSVNOalZvc0RBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Analyst - Power BI, SQL & Automation",
+      "company_name": "VDart Malaysia",
+      "location": "Petaling Jaya, Selangor",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=6mUC70zwQgraLbzkAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWOMQrCQBBFsc0RrKYSFM2KYKONkYAYFCKCrUzCsFnZ7ISdEZMreUpj8-HxXvGT7yQ55KgIWUA_iMIKSv5QhON5CffbBWaQvZVbVMdhlAVXIISxbmDkE7P1NN03qp3sjBHxqRUd4zqtuTUcqOLevLiS_zylwUidR6XnZrvu0y7YxfyRY1S4osdBHIILUJKid8FCgQOON8hjsBx_Boip9q0AAAA&shmds=v1_Ac3VAoyynaUqE6B28fYTOyTjZPLuvOXKGyX7vkqT1RT-U8zOyQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=6mUC70zwQgraLbzkAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAcCAMAAAADZYwMAAAAk1BMVEX___8AAAAASLunp6cAPrmTo9nLy8vj4-OAgIAAMrYhISHs7OyXl5dycnLS0tIYGBienp5hYWGZqNve4vIAOLcAQrq9xuf09funtN8AKbT39_eysrIyMjI4ODhQUFDDw8MrKytmgMyxveMoVb-ImtXJ0OtTcsdIasV2jdA2XsHQ1-7m6vYAFbEAIrMQEBBFRUWLi4uA14qZAAABc0lEQVQ4jc2SWXeCMBCFcwFlCYtBUHZxo2Kt8P9_XYcUPR6lp-BT70OSw8zH3MmE-f6SvSfF1La7zzfApamEgbk_HCeTfqCQtMCsoomuP0JFKtTM8LRajwfXgXIXua5n57HkKtYeFJhxXEXjriuaPcr3o5MZ-OMt33Q81KfRbm86-_WlWk2EllEVX-pdMo06brX4a-9Pf0JrMzy892onDP6fSLcMuRdWkmZ5nheG_pyS8MGLB2QQGVNh5fkV2DxlzGEPgQ5cWlMKqkjptIH3AqpDYCr_1-HqT0IDrjuN5zmMcZEmbeqicdpXMEHTG-5BA65rFaKAw3SUgO0CKAZK5kgoQ9xBu2-yBH2-LvTfrMrERddeD7aYk0l3LkFD9rgYBF2KUl93kNrlHlB6f4GMrhEWu4MEFF1R8ScooKKVYCpXwTKwB9AdnmM3EHQVCPGyjM6cGGEL3EAOzzCGQC6E6PYN7cJR6X3xnAZAZXkua6nltfgG9JEW43YYJzkAAAAASUVORK5CYII.png",
+      "extensions": [
+        "7 days ago",
+        "RM 76K–RM 91K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "7 days ago",
+        "salary": "RM 76K–RM 91K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/data-analyst-power-bi-sql-automation--petaling-jaya--ef16f5656b8744586ca206888f03f8fa9",
+      "job_title": "Data Analyst - Power BI, SQL & Automation",
+      "description": "VDart Malaysia is seeking a data analytics professional to manage data pipelines and deliver actionable insights. You will design and maintain Power BI dashboards, generate routine operational reports, and perform data analysis to support business decisions.\n\nYou will rely on SQL for data retrieval and analysis, and use Python or other scripting languages to automate data processes. Collaboration across Sales, Finance, Marketing is essential to ensure data quality and reporting accuracy.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-analyst-power-bi-sql-automation--petaling-jaya--ef16f5656b8744586ca206888f03f8fa9?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3QgLSBQb3dlciBCSSwgU1FMIFx1MDAyNiBBdXRvbWF0aW9uIiwiY29tcGFueV9uYW1lIjoiVkRhcnQgTWFsYXlzaWEiLCJodGlkb2NpZCI6IjZtVUM3MHp3UWdyYUxiemtBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdUVjRTall3WVRsWllreDJWamwzWkcxeFdFWjBWbVZPZDFjdExUZzJkVmhpVDE5UFRtZERUQzFWYXpSbWNGWmFSWFZKZW1oVWNESm9jbmc1VXpodVlreFpkalUxU0U1bE0xSXplV3RNTUMweFZUbENYMDh5TVdGUk1tNUVaelZoYVhCcGNHVTRVRmt6YVRVMGVGaDVWbEZUVnpCVVNUTkNRbU5CZWpodFQwVmlNV1poZDJNU0Z6WXRNRWRoTFhZMVJIVXRaVFZPYjFCdVpIRTVNbEU0R2lKQlNFNHdSVGRHWW1sME1UVnBPSGswTVVRdE5IbERTa2RpV0dwVlZHOURZMUpSIiwiZmN2IjoiMyIsImZjX2lkIjoiNm1VQzcwendRZ3JhTGJ6a0FBQUFBQT09In0="
+    },
+    {
+      "title": "Data Analyst, Mandarin Transcripts",
+      "company_name": "S&P Global",
+      "location": "Penang",
+      "via": "S&P Global Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=x1qiDcQYehNpCkrMAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBAAUFw7Oznd5CCaiOBgnQShIAgF3cslhqQS70LuhvoTfrO6vPU1n1lzOKMinAjzW3QNV6QH1pHgXpHE17GowAYu7EACVp-ACTrmmMPimFSLtNaKZBNFUUdvPL8sU3A82Sc7-TNIwhpKRg3Dbr-dTKG4mt-WPXSZHWb4dX0gpPgFjMLJOJEAAAA&shmds=v1_Ac3VAow8DHiVg2QqHHhbfCrjZMR35dCZ_UdEPd9d-Ygy_Lvh8w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=x1qiDcQYehNpCkrMAAAAAA%3D%3D",
+      "extensions": [
+        "14 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "14 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://careers.spglobal.com/jobs/328656?lang=en-us",
+      "job_title": "Data Analyst, Mandarin Transcripts",
+      "description": "About the Role:\n\nGrade Level (for internal use):\n\n07Transcripts – Team is responsible for creating publication-quality transcripts of conference calls conducted by the corporates. The team uses intelligent speech recognition software along with other state-of-the-art editing tools to deliver transcripts in real-time with the highest standard of quality. Being a part of the team means getting immersed to something that is huge, exciting, and significant and to play a relevant role to revolutionize how transcripts are produced and delivered to clients. \n\nAt Transcripts, we produce written records of dictated or recorded speech of various investor events including Earnings calls, M&A calls, Investor Conferences, Company Conference Presentations. \n\nResponsibilities and Impact:   \n\nPrimarily responsible for collection of country-specific (China - Mandarin) financial reports and conversion of the document to English transcription document with the highest degree of quality output and timeliness goals \n\nComplete the translation and conversion of native Mandarin documents to English utilizing the end-to-end transcription process. \n\nBe able to independently handle projects/workflows or any other task at hand delivering high quality and within deadlines. \n\nFixing of data errors when needed and defining country specific policies together with members of the Quality Control team. \n\nDeep dive into data analysis of each allocated project and drive discussions to closure with stakeholders on workflow/procedure improvement through findings   \n\nDeliver on predefined individual and team targets. \n\n\n\nWhat’s In It For You?\n\n\n\nOur Mission: \n\nAdvancing Essential Intelligence.\n\n\n\nOur People:\n\nWe're more than 35,000 strong worldwide—so we're able to understand nuances while having a broad perspective. Our team is driven by curiosity and a shared belief that Essential Intelligence can help build a more prosperous future for us all.From finding new ways to measure sustainability to analyzing energy transition across the supply chain to building workflow solutions that make it easy to tap into insight and apply it. We are changing the way people see things and empowering them to make an impact on the world we live in. We’re committed to a more equitable future and to helping our customers find new, sustainable ways of doing business. Join us and help create the critical insights that truly make a difference.\n\n\n\nOur Values:\nIntegrity, Discovery, Partnership\n\n\nThroughout our history, the world's leading organizations have relied on us for the Essential Intelligence they need to make confident decisions about the road ahead. We start with a foundation of integrity in all we do, bring a spirit of discovery to our work, and collaborate in close partnership with each other and our customers to achieve shared goals.\n\nBenefits: \n\nWe take care of you, so you can take care of business. We care about our people. That’s why we provide everything you—and your career—need to thrive at S&P Global.\n\nOur benefits include: \n\nHealth & Wellness: Health care coverage designed for the mind and body.\n\nFlexible Downtime: Generous time off helps keep you energized for your time on.\n\nContinuous Learning: Access a wealth of resources to grow your career and learn valuable new skills.\n\nInvest in Your Future: Secure your financial future through competitive pay, retirement planning, a continuing education program with a company-matched student loan contribution, and financial wellness programs.\n\nFamily Friendly Perks: It’s not just about you. S&P Global has perks for your partners and little ones, too, with some best-in class benefits for families.\n\nBeyond the Basics: From retail discounts to referral incentive awards—small perks can make a big difference.\n\nFor more information on benefits by country visit: https://spgbenefits.com/benefit-summaries\n\n\n\nGlobal Hiring and Opportunity at S&P Global:\n\nAt S&P Global, we are committed to fostering a connected and engaged workplace where all individuals have access to opportunities based on their skills, experience, and contributions. Our hiring practices emphasize fairness, transparency, and merit, ensuring that we attract and retain top talent. By valuing different perspectives and promoting a culture of respect and collaboration, we drive innovation and power global markets.\n\n\n\nRecruitment Fraud Alert:\n\nIf you receive an email from a spglobalind.com domain or any other regionally based domains, it is a scam and should be reported to reportfraud@spglobal.com. S&P Global never requires any candidate to pay money for job applications, interviews, offer letters, “pre-employment training” or for equipment/delivery of equipment. Stay informed and protect yourself from recruitment fraud by reviewing our guidelines, fraudulent domains, and how to report suspicious activity here.\n\n\n\n-----------------------------------------------------------\n\n\n\nEqual Opportunity Employer\n\nS&P Global is an equal opportunity employer and all qualified candidates will receive consideration for employment without regard to race/ethnicity, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, marital status, military veteran status, unemployment status, or any other status protected by law.  Only electronic job submissions will be considered for employment.  \n\n \n\nIf you need an accommodation during the application process due to a disability, please send an email to: EEO.Compliance@spglobal.com and your request will be forwarded to the appropriate person.  \n \nUS Candidates Only: Know Your Rights: Workplace discrimination is illegal\n\n-----------------------------------------------------------\n\n20 - Professional (EEO-2 Job Categories-United States of America), DTMGOP203 - Entry Professional (EEO Job Group), SWP Priority – Ratings - (Strategic Workforce Planning)\n\nJob ID: 328656\nPosted On: 2026-11-12\nLocation: Penang-Jalan, Pulau Pinang (Penang), Malaysia",
+      "apply_options": [
+        {
+          "title": "S&P Global Careers",
+          "link": "https://careers.spglobal.com/jobs/328656?lang=en-us&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3QsIE1hbmRhcmluIFRyYW5zY3JpcHRzIiwiY29tcGFueV9uYW1lIjoiU1x1MDAyNlAgR2xvYmFsIiwiaHRpZG9jaWQiOiJ4MXFpRGNRWWVoTnBDa3JNQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVjlMTmxndGJIcGhabUZvYWtwaFNrcDZjbTVNZW5aT1RUWmFWRU5xYTBWUWJqVldXamRPTUZsMVYxUkVVMWsxUm5jelZWcHBhR05oZDNkdFlURXpPVE5SUkdzeGVERlJXVkp3VWxJM09YQjJZMFJuZEcwM1pXaGthV05sY0Uxd2NIUXpaV0Z5YW5sWGQyOTJSWGRoVWxKRmVuWmpNbkJUVkhSTWRXOHlaV3A0VkVaRGFqVVNGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkRmQwSnRiRk55YkhjeVR6aDRiazExZGsxTFNrVnpUVWREYjJ4UiIsImZjdiI6IjMiLCJmY19pZCI6IngxcWlEY1FZZWhOcENrck1BQUFBQUE9PSJ9"
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxZV0pOTTBWbFRIaHVkMkZmV1hFMlp6VkdkakJEWlZKUFZISTNTV2RzYVRjMGMwSnBValY1VjBGRGNVaFdYMmxMUWt0SFNXMWpTemxOVWtOR1ZIaDVjbU5vVlhwM2FDMUJUV1JGTUVGWlEzbGhXRmRKYTFGS1NFSkVRWFZhUkd0T1dEVnlMVXBJYkRaZmVVdG1kRWR2TjBwV2VDMU9UbFphUVhRdGJYVk9XWEJ3U1VGc1lXd3pWVU5YUVVoVk1HcFhkMjB4Umt4MmNVeE1Wa1ZLYkUxcE9WUmtTR3BGYmtkTFV6bHZkbTV4UWkwNVFVeGpOa05XYmtsb2EyOXpkakJuVlV0c1VpMUdXSGhrTFhSdWREVlZjVTlLV0VNeGFtdEtZM0l0UVRSVFYwSjJRM055ZHpGSVJ5MTZOMmR0TmsweWVGWkZiamRzYjJkU2NXNHdaVUkwU0d0SlprODFRM2d4WW10bVVVdFJMV042ZG1WTk4wRlVaakpXZHpVNFlWSlBMVTlLTm0xUmVrTmtUbEJNTVRKS2Vsa1NGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkSFgydzJhV04wYkVGSk4zZEhaa3BDVFVndGMzcGhTemRPVWpoUiIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxZV0pOTTBWbFRIaHVkMkZmV1hFMlp6VkdkakJEWlZKUFZISTNTV2RzYVRjMGMwSnBValY1VjBGRGNVaFdYMmxMUWt0SFNXMWpTemxOVWtOR1ZIaDVjbU5vVlhwM2FDMUJUV1JGTUVGWlEzbGhXRmRKYTFGS1NFSkVRWFZhUkd0T1dEVnlMVXBJYkRaZmVVdG1kRWR2TjBwV2VDMU9UbFphUVhRdGJYVk9XWEJ3U1VGc1lXd3pWVU5YUVVoVk1HcFhkMjB4Umt4MmNVeE1Wa1ZLYkUxcE9WUmtTR3BGYmtkTFV6bHZkbTV4UWkwNVFVeGpOa05XYmtsb2EyOXpkakJuVlV0c1VpMUdXSGhrTFhSdWREVlZjVTlLV0VNeGFtdEtZM0l0UVRSVFYwSjJRM055ZHpGSVJ5MTZOMmR0TmsweWVGWkZiamRzYjJkU2NXNHdaVUkwU0d0SlprODFRM2d4WW10bVVVdFJMV042ZG1WTk4wRlVaakpXZHpVNFlWSlBMVTlLTm0xUmVrTmtUbEJNTVRKS2Vsa1NGell0TUVkaExYWTFSSFV0WlRWT2IxQnVaSEU1TWxFNEdpSkJTRTR3UlRkSFgydzJhV04wYkVGSk4zZEhaa3BDVFVndGMzcGhTemRPVWpoUiIsImZjdiI6IjMifQ%3D%3D&q=data+analyst"
+  }
+}
