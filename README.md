@@ -39,4 +39,5 @@ python ingestion/fetch_jobs.py
 ## API budget
 
 The SerpApi free tier allows 250 searches per month. Each run is capped at
-25 calls (6 terms × up to 4 pages = 24).
+25 calls (6 terms × up to 4 pages = 24). The workflow runs on days
+1, 4, 7 … 28 of each month (10 runs), so a month uses at most 240 calls.
