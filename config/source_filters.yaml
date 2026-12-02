@@ -1,0 +1,13 @@
+# Source quality settings for the gold layer (v1, 2026-12-03)
+
+# Job-board sources excluded from analysis.
+# Regexes matched against the lower-cased `via` field (the board Google took the card from).
+spam_sources:
+  - '\.co\.za'      # South African template/spam sites (e.g. Gautengconstructioncompanies.co.za)
+  - 'rockethunt'    # recruiter posts with no job content ("send your CV via WhatsApp")
+
+# Descriptions shorter than this are aggregator summaries (JobLeads, Trabajo.org,
+# Jooble, Hiredly ~500 chars) that usually omit the tool list. Such postings still
+# count for role totals, but are left out of the denominator for tool percentages.
+# Dec 2026 split: 124 postings < 600 chars, 2 in 600-799, 253 >= 800.
+min_full_description_length: 800
