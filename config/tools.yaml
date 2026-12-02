@@ -1,0 +1,330 @@
+# Tool vocabulary for the gold layer (v1, 2026-12-03)
+#
+# Each entry:
+#   name:     canonical display name
+#   category: one of the categories listed below
+#   parent:   vendor / cloud ecosystem, for roll-ups (optional)
+#   pattern:  regex matched against lower-cased title + description
+#             (Spark uses Java regex; single quotes keep backslashes literal)
+#
+# Categories: cloud, data_platform, processing, database, bi, language,
+#             ml_ai, spreadsheet_lowcode, devops_tooling
+#
+# Parent convention: AWS / Azure / GCP for cloud services; Microsoft, Oracle,
+# Databricks, etc. for vendor products that are not cloud services.
+# Role `signals` (weights per role family) are added in a later pass.
+
+# ---------- cloud ----------
+- name: AWS
+  category: cloud
+  parent: AWS
+  pattern: '\baws\b|amazon web services'
+- name: Azure
+  category: cloud
+  parent: Azure
+  pattern: '\bazure\b'
+- name: GCP
+  category: cloud
+  parent: GCP
+  pattern: '\bgcp\b|google cloud'
+- name: AWS S3
+  category: cloud
+  parent: AWS
+  pattern: '\b(aws |amazon )?s3\b'
+- name: AWS Athena
+  category: cloud
+  parent: AWS
+  pattern: '\bathena\b'
+- name: AWS EMR
+  category: cloud
+  parent: AWS
+  pattern: '\bemr\b'
+- name: Azure SQL
+  category: cloud
+  parent: Azure
+  pattern: 'azure sql'
+
+# ---------- data platforms / warehouses ----------
+- name: Databricks
+  category: data_platform
+  parent: Databricks
+  pattern: 'databricks'
+- name: Snowflake
+  category: data_platform
+  parent: Snowflake
+  pattern: 'snowflake'
+- name: BigQuery
+  category: data_platform
+  parent: GCP
+  pattern: '\bbig ?query\b'
+- name: Redshift
+  category: data_platform
+  parent: AWS
+  pattern: 'redshift'
+- name: Synapse
+  category: data_platform
+  parent: Azure
+  pattern: 'synapse'
+- name: Microsoft Fabric
+  category: data_platform
+  parent: Microsoft
+  pattern: '\bfabric\b'
+- name: Teradata
+  category: data_platform
+  parent: Teradata
+  pattern: 'teradata'
+- name: Palantir Foundry
+  category: data_platform
+  parent: Palantir
+  pattern: 'palantir|\bfoundry\b'
+- name: Hadoop
+  category: data_platform
+  parent: Apache
+  pattern: 'hadoop|\bhive\b|\bhdfs\b'
+- name: Delta Lake
+  category: data_platform
+  parent: Databricks
+  pattern: 'delta lake'
+- name: Unity Catalog
+  category: data_platform
+  parent: Databricks
+  pattern: 'unity catalog'
+
+# ---------- processing / orchestration / ETL ----------
+- name: Spark
+  category: processing
+  parent: Apache
+  pattern: '\bspark\b|pyspark'
+- name: Kafka
+  category: processing
+  parent: Apache
+  pattern: 'kafka'
+- name: Airflow
+  category: processing
+  parent: Apache
+  pattern: 'airflow'
+- name: dbt
+  category: processing
+  pattern: '\bdbt\b'
+- name: Azure Data Factory
+  category: processing
+  parent: Azure
+  pattern: 'data factory|\badf\b'
+- name: AWS Glue
+  category: processing
+  parent: AWS
+  pattern: '\bglue\b'
+- name: SSIS
+  category: processing
+  parent: Microsoft
+  pattern: '\bssis\b'
+- name: Informatica
+  category: processing
+  parent: Informatica
+  pattern: 'informatica|\biics\b|powercenter'
+- name: Talend
+  category: processing
+  pattern: 'talend'
+- name: KQL / Azure Data Explorer
+  category: processing
+  parent: Azure
+  pattern: '\bkql\b|\badx\b|data explorer'
+
+# ---------- databases ----------
+- name: PostgreSQL
+  category: database
+  pattern: 'postgres'
+- name: MySQL
+  category: database
+  parent: Oracle
+  pattern: 'mysql'
+- name: SQL Server
+  category: database
+  parent: Microsoft
+  pattern: 'sql server|mssql'
+- name: Oracle Database
+  category: database
+  parent: Oracle
+  pattern: '\boracle\b(?! (agile|fusion|ebs|e-business|netsuite|erp|cloud erp|plm|hcm)\b)'
+- name: MongoDB
+  category: database
+  pattern: 'mongo'
+- name: NoSQL
+  category: database
+  pattern: 'nosql'
+- name: Redis
+  category: database
+  pattern: '\bredis\b'
+
+# ---------- BI / visualisation ----------
+- name: Power BI
+  category: bi
+  parent: Microsoft
+  pattern: 'power ?bi'
+- name: DAX
+  category: bi
+  parent: Microsoft
+  pattern: '\bdax\b'
+- name: Power Query
+  category: bi
+  parent: Microsoft
+  pattern: 'power query'
+- name: Tableau
+  category: bi
+  parent: Salesforce
+  pattern: 'tableau'
+- name: Looker
+  category: bi
+  parent: GCP
+  pattern: '\blooker\b(?! studio)'
+- name: Looker Studio
+  category: bi
+  parent: GCP
+  pattern: 'looker studio|data studio'
+- name: Qlik
+  category: bi
+  parent: Qlik
+  pattern: 'qlik'
+- name: Spotfire
+  category: bi
+  parent: TIBCO
+  pattern: 'spotfire'
+- name: MicroStrategy
+  category: bi
+  pattern: 'microstrategy'
+- name: SSRS
+  category: bi
+  parent: Microsoft
+  pattern: '\bssrs\b'
+- name: Grafana
+  category: bi
+  pattern: 'grafana'
+- name: SAP
+  category: bi
+  parent: SAP
+  pattern: '\bsap\b'
+
+# ---------- languages ----------
+- name: SQL
+  category: language
+  pattern: '\bsql\b'
+- name: Python
+  category: language
+  pattern: '\bpython\b'
+- name: R
+  category: language
+  pattern: '\br\b|rstudio'
+- name: Java
+  category: language
+  pattern: '\bjava\b'
+- name: Scala
+  category: language
+  pattern: '\bscala\b'
+- name: SAS
+  category: language
+  pattern: '\bsas\b'
+- name: PL/SQL
+  category: language
+  parent: Oracle
+  pattern: 'pl/?sql'
+
+# ---------- ML / AI ----------
+- name: scikit-learn
+  category: ml_ai
+  pattern: 'scikit|sklearn'
+- name: TensorFlow
+  category: ml_ai
+  pattern: 'tensorflow'
+- name: PyTorch
+  category: ml_ai
+  pattern: 'pytorch'
+- name: Pandas
+  category: ml_ai
+  pattern: '\bpandas\b'
+- name: NumPy
+  category: ml_ai
+  pattern: 'numpy'
+- name: MLflow
+  category: ml_ai
+  parent: Databricks
+  pattern: 'mlflow'
+- name: LLM / GenAI
+  category: ml_ai
+  pattern: '\bllms?\b|genai|generative ai'
+- name: OpenAI
+  category: ml_ai
+  parent: OpenAI
+  pattern: 'openai|chatgpt|\bgpt'
+- name: LangChain
+  category: ml_ai
+  pattern: 'langchain'
+- name: RAG
+  category: ml_ai
+  pattern: '\brag\b|retrieval[- ]augmented'
+- name: Hugging Face
+  category: ml_ai
+  pattern: 'hugging ?face'
+- name: Azure ML
+  category: ml_ai
+  parent: Azure
+  pattern: 'azure (ml|machine learning)'
+- name: SageMaker
+  category: ml_ai
+  parent: AWS
+  pattern: 'sagemaker'
+- name: Vertex AI
+  category: ml_ai
+  parent: GCP
+  pattern: 'vertex ai'
+- name: Weka
+  category: ml_ai
+  pattern: '\bweka\b'
+
+# ---------- spreadsheets & low-code ----------
+- name: Excel
+  category: spreadsheet_lowcode
+  parent: Microsoft
+  pattern: '(?<!to )\bexcel\b(?! (in|at)\b)'
+- name: VBA
+  category: spreadsheet_lowcode
+  parent: Microsoft
+  pattern: '\bvba\b'
+- name: Power Automate
+  category: spreadsheet_lowcode
+  parent: Microsoft
+  pattern: 'power automate'
+- name: Power Apps
+  category: spreadsheet_lowcode
+  parent: Microsoft
+  pattern: 'power ?apps'
+- name: Alteryx
+  category: spreadsheet_lowcode
+  pattern: 'alteryx'
+
+# ---------- devops & tooling ----------
+- name: Git
+  category: devops_tooling
+  pattern: '\bgit\b|github|gitlab'
+- name: Docker
+  category: devops_tooling
+  pattern: 'docker'
+- name: Kubernetes
+  category: devops_tooling
+  pattern: 'kubernetes|\bk8s\b'
+- name: Terraform
+  category: devops_tooling
+  pattern: 'terraform'
+- name: CI/CD
+  category: devops_tooling
+  pattern: '\bci ?/ ?cd\b'
+- name: Azure DevOps
+  category: devops_tooling
+  parent: Azure
+  pattern: 'azure devops'
+- name: Linux
+  category: devops_tooling
+  pattern: 'linux|unix'
+- name: Jira
+  category: devops_tooling
+  parent: Atlassian
+  pattern: '\bjira\b'

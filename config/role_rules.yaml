@@ -1,0 +1,48 @@
+# Role and seniority rules for the gold layer (v1, 2026-12-03)
+#
+# Title rules: first match wins, so ORDER MATTERS. Patterns are regexes
+# matched against the lower-cased job title (Spark uses Java regex;
+# single quotes keep backslashes literal).
+# Titles that match nothing get role_family from description scoring (step 4).
+
+title_rules:
+  # Not data roles: semiconductor test/quality, facilities, training, academia
+  - label: non_data
+    pattern: 'quality engineer|equipment|drilling|board test|test & data|facilities|trainer|assurance|professor|lecturer'
+
+  - label: ml_engineer
+    pattern: 'machine learning engineer|\bml engineer|mlops|\bai engineer'
+
+  # Before data_analyst, so "Analyst, Risk Data Scientist" is a scientist
+  - label: data_scientist
+    pattern: 'data scien(ce|tist)'
+
+  - label: data_governance
+    pattern: 'master data'
+
+  # Before data_engineer, so "Analytics Engineer" is not swallowed by it
+  - label: analytics_engineer
+    pattern: 'analytics engineer(ing)?'
+
+  - label: data_engineer
+    pattern: 'data engineer(ing)?|big data|\betl\b|informatica|data integration|data platform|\bedw\b|data warehouse|data architect|data factory|database (developer|platform)'
+
+  - label: bi_developer
+    pattern: '\bbi (developer|platform|engineer)|business intelligen|power ?bi developer'
+
+  - label: data_analyst
+    pattern: 'data analyst|analytics analyst|\bbi analyst|insights? analyst|analyst, data|data analytics (&|and) reporting'
+
+  # Catch-all for BI-flavoured titles; AFTER data_analyst so
+  # "Data Analyst: Power BI, SQL" stays an analyst
+  - label: bi_developer
+    pattern: 'power ?bi|dashboard|visuali[sz]ation'
+
+# Seniority: first match wins; no match -> "unspecified"
+seniority_rules:
+  - label: intern
+    pattern: '\bintern(ship)?\b'
+  - label: junior
+    pattern: '\bjunior\b|entry[- ]level|\bassociate\b|fresh grad'
+  - label: senior
+    pattern: '\bsenior\b|\blead\b|principal|\bhead\b|manager|\bmgr\b|\bvp\b|高级'
