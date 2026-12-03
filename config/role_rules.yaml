@@ -8,7 +8,7 @@
 title_rules:
   # Not data roles: semiconductor test/quality, facilities, training, academia
   - label: non_data
-    pattern: 'quality engineer|equipment|drilling|board test|test & data|facilities|trainer|assurance|professor|lecturer'
+    pattern: 'quality engineer|equipment|drilling|board test|test & data|facilities|trainer|assurance|professor|lecturer|epitaxy|metrology'
 
   - label: ml_engineer
     pattern: 'machine learning engineer|\bml engineer|mlops|\bai engineer'
