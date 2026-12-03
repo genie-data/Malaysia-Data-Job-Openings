@@ -37,8 +37,9 @@ Databricks (catalog: workspace, schema: jobs)
 
 Layer docs:
 
-- [Bronze layer](bronze/README.md): ingestion with Auto Loader
-- [Silver layer](silver/README.md): parsing, deduplication and SCD2 history
+- [Bronze layer](bronze/bronze_README.md): ingestion with Auto Loader
+- [Silver layer](silver/silver_README.md): parsing, deduplication and SCD2 history
+- [Gold layer](gold/gold_README.md): role labels, tool matching and aggregate tables
 
 ## Extraction (Phase 0)
 
@@ -91,12 +92,13 @@ inside the limit.
 config/search_terms.yaml        search terms sent to the API
 ingestion/fetch_jobs.py         fetcher
 data/raw/YYYY-MM-DD/            raw API responses, one folder per fetch date
-bronze/README.md                bronze layer notes
-silver/README.md                silver layer notes
+bronze/bronze_README.md         bronze layer notes
+silver/silver_README.md         silver layer notes
+gold/gold_README.md             gold layer notes
 requirements.txt
 ```
 
-Databricks notebooks (bronze, silver) live in the Git folder linked to this repo.
+Databricks notebooks (bronze, silver, gold) live in the Git folder linked to this repo.
 
 ## Run the fetcher locally
 
