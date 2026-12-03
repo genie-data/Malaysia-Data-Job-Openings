@@ -171,15 +171,15 @@
   pattern: 'power query'
 - name: Tableau
   category: bi
-  parent: Salesforce
+  parent: Tableau
   pattern: 'tableau'
 - name: Looker
   category: bi
-  parent: GCP
+  parent: Google
   pattern: '\blooker\b(?! studio)'
 - name: Looker Studio
   category: bi
-  parent: GCP
+  parent: Google
   pattern: 'looker studio|data studio'
 - name: Qlik
   category: bi
