@@ -1,129 +1,221 @@
 # Malaysia Data Jobs ELT
 
 An ELT pipeline that collects Malaysian data job postings over time to answer one question:
-**which data platforms, cloud services and tools are Malaysian companies hiring for?**
 
-It is also a hands-on project for learning Databricks (Spark, Delta, Auto Loader, Unity Catalog)
-and building a medallion (bronze / silver / gold) pipeline end to end.
+> **Which data platforms, cloud services and tools are Malaysian companies hiring for, and how does that differ by role and seniority?**
 
-> **Framing note.** This measures what companies *hire for*, not what they *use*. Job ads list
-> aspirations, wish-lists and boilerplate, and not every team posts publicly. Every finding from
-> this project should carry that caveat.
+It covers all data roles (data engineer, analyst, scientist, analytics engineer, BI developer, ML engineer), not just one, and keeps the history of every posting so trends can be measured as data accumulates.
+
+The point of the project is twofold: produce an honest picture of the Malaysian data job market, and get hands-on with a real Databricks lakehouse (Spark, Delta Lake, Unity Catalog, Auto Loader, MERGE).
+
+---
 
 ## Status
 
 | Phase | What | Status |
 |---|---|---|
-| 0 | Fetcher + GitHub Actions schedule, raw JSON in git | Done |
-| 1 | Databricks Free Edition, Git folder, upload step, bronze via Auto Loader | Done |
-| 2 | Silver: parsing, dedup, SCD2 history with MERGE | Mostly done (incremental-run test pending) |
-| 3 | Gold: tool vocabulary, explode/joins, counts by category | Not started |
-| 4 | Databricks Jobs: bronze to gold scheduled end to end | Not started |
-| 5 | Dashboard + written findings | Not started |
+| 0 | Fetcher + GitHub Actions schedule, raw JSON in git | ✅ Done |
+| 1 | Databricks workspace, Git folder, bronze via Auto Loader | ✅ Done |
+| 2 | Silver: parsing, deduplication, SCD2 history with MERGE | ✅ Done |
+| 3 | Gold: tool vocabulary, role and seniority labels, aggregates | ✅ Done |
+| 4 | Databricks Job running bronze → silver → gold end to end, plus a pipeline-health dashboard | ⏳ Next |
+| 5 | Analytical dashboard + written findings | Planned |
+
+Data so far: 3 fetches (25 Nov – 1 Dec 2026), **556 raw listings → 379 distinct postings → 340 distinct jobs**.
+
+---
 
 ## Architecture
 
 ```
 GitHub Actions (every 3 days, 09:00 MYT)
-  -> fetch from SerpApi Google Jobs API (location: Malaysia)
-  -> raw JSON committed to git: data/raw/YYYY-MM-DD/      (source of truth + backup)
-  -> copied into Databricks Free Edition                  (manual step for now)
+  └─ ingestion/fetch_jobs.py ── SerpApi Google Jobs API (location: Malaysia)
+       └─ raw JSON committed to git: data/raw/YYYY-MM-DD/<term>_page_<N>.json   ← source of truth / backup
+            └─ copied into a Unity Catalog Volume (/Volumes/workspace/jobs/raw/<date>/)
 
-Databricks (catalog: workspace, schema: jobs)
-  Volume `raw`  ->  Auto Loader  ->  bronze_raw        (raw Delta, one row per file)
-                                 ->  silver_postings   (parsed, typed, deduplicated, SCD2)
-                                 ->  gold              (planned: tool counts by category, role, month)
+Databricks Free Edition (workspace.jobs schema)
+  bronze   bronze_raw          Auto Loader, one row per API response file, raw JSON kept as text
+  silver   silver_postings     one row per posting version (SCD2), stable key, typed and cleaned
+  gold     dim_posting, dim_tool, posting_tools, agg_*   labels, quality flags, dashboard tables
 ```
 
-Layer docs:
+**ELT, not ETL:** data is loaded raw first and transformed inside the platform. Bronze keeps every API response unchanged; all interpretation happens in silver and gold, so any rule can be changed and the history replayed from bronze.
 
-- [Bronze layer](bronze/bronze_README.md): ingestion with Auto Loader
-- [Silver layer](silver/silver_README.md): parsing, deduplication and SCD2 history
-- [Gold layer](gold/gold_README.md): role labels, tool matching and aggregate tables
-
-## Extraction (Phase 0)
-
-`ingestion/fetch_jobs.py` calls the [SerpApi Google Jobs API](https://serpapi.com/google-jobs-api)
-for each term in `config/search_terms.yaml` (location: Malaysia), follows pagination, and saves
-each response **unchanged** to:
+### Repository layout
 
 ```
-data/raw/YYYY-MM-DD/<term>_page_<N>.json
+.github/workflows/fetch.yml   scheduled fetch (GitHub Actions)
+ingestion/fetch_jobs.py       SerpApi fetcher
+config/
+  search_terms.yaml           what to search for (input to the fetcher)
+  tools.yaml                  tool vocabulary: what to look for in postings (gold)
+  role_rules.yaml             role family + seniority rules (gold)
+  source_filters.yaml         spam sources, "full description" threshold (gold)
+data/raw/YYYY-MM-DD/          raw API responses, committed by the workflow
+bronze/                       Volume sync + Auto Loader notebook + design notes (bronze_README.md)
+silver/                       silver_postings notebook + design notes (silver_README.md)
+gold/                         gold_postings, gold_tools, gold_aggregates + design notes (gold_README.md)
 ```
 
-A GitHub Actions workflow (`.github/workflows/fetch.yml`) runs it every 3 days at 09:00 Malaysia
-time and commits the new files back to the repo.
+Layer-specific design notes: [`bronze/bronze_README.md`](bronze/bronze_README.md) · [`silver/silver_README.md`](silver/silver_README.md) · [`gold/gold_README.md`](gold/gold_README.md)
 
-## Design choices
+---
 
-**ELT, not ETL: ingest broad, filter late.** The fetcher collects *all* data roles (data
-engineer, analyst, scientist, analytics engineer, BI, ETL), not just junior DE roles. Raw data
-is saved unchanged and every filtering decision happens later in Databricks. That way a changed
-question never requires re-fetching data that has already expired from the job board.
+## Constraints
 
-**Git holds the raw files; Databricks holds the tables.** The fetch runs outside Databricks
-because Free Edition restricts outbound internet access, and because inactive Free Edition
-accounts may be deleted. Committing raw JSON to git makes the repo the durable source of truth:
-the whole Databricks side can be rebuilt from it.
+The design is shaped by these limits:
 
-**Databricks-centred, few tools.** Delta is the storage layer and Databricks Jobs will handle
-scheduling. Postgres/DuckDB, dbt and Dagster were considered and dropped to keep the tool count
-low and the learning focused on Spark and Delta.
+| Constraint | Effect on the design |
+|---|---|
+| **SerpApi free tier: 250 searches/month** | Hard cap of 25 API calls per run; runs every 3 days (~10 runs/month) |
+| **Databricks Free Edition** | Restricted outbound internet, so the fetch runs *outside* Databricks. Inactive accounts may be deleted, so raw data is also kept in git |
+| **Serverless compute only** | No cluster tuning; ANSI SQL mode is on (casting `""` to int raises an error rather than returning null, so code guards against it) |
+| **Under 5 hours a week** | Fewer tools, small phases, deferred "nice to have" work |
+| **Learning-focused** | Each layer is built and verified step by step, with exploration notebooks kept as evidence |
+| **Windows + PowerShell, VS Code** | Local development setup |
 
-**Tool extraction without an LLM (Phase 3).** A curated YAML vocabulary (canonical name,
-category, aliases, parent platform, e.g. BigQuery -> GCP) is matched against job descriptions.
-This is deterministic, free and auditable. The known risks are false positives on short or
-ambiguous names (R, Go, SAS, "spark") and alias sprawl, so matching rules will need care.
+---
 
-**Classify roles by description, not title.** Titles are misleading ("Data Analyst" roles that
-are really engineering, and the reverse).
+## Design decisions, and how they changed
 
-**Handle messy employers.** Recruitment agencies and "Confidential" employers are flagged, and
-company-name variants are normalised, so one company is not counted as several.
+The final design is the result of several course corrections. Each one came from inspecting the real data rather than from assumptions.
 
-**Budget guard.** The SerpApi free tier allows 250 searches per month. Each run is capped at
-25 calls (6 terms × up to 4 pages = 24), which keeps a 3-day schedule (~10 runs a month)
-inside the limit.
+### 1. Stack: from many tools to a Databricks-centred lakehouse
 
-## Repository layout
+**Initial plan:** a scraper → DuckDB or Postgres → dbt for transforms → Dagster for orchestration.
 
-```
-.github/workflows/fetch.yml     scheduled fetch (every 3 days)
-config/search_terms.yaml        search terms sent to the API
-ingestion/fetch_jobs.py         fetcher
-data/raw/YYYY-MM-DD/            raw API responses, one folder per fetch date
-bronze/bronze_README.md         bronze layer notes
-silver/silver_README.md         silver layer notes
-gold/gold_README.md             gold layer notes
-requirements.txt
-```
+**Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and Databricks Jobs will handle scheduling.
 
-Databricks notebooks (bronze, silver, gold) live in the Git folder linked to this repo.
+**Why:** fewer tools to learn and maintain in under 5 hours a week, and deeper hands-on experience with Spark and Databricks, which appear in many Malaysian DE job ads (see findings). Postgres, DuckDB, dbt and Dagster were dropped.
 
-## Run the fetcher locally
+### 2. Source: Google Jobs via SerpApi, fetched outside Databricks
 
-```bash
+Scraping job boards directly was replaced by the SerpApi Google Jobs API, which aggregates many boards in one structured feed. Because Free Edition limits outbound internet, the fetch runs in GitHub Actions and commits raw JSON to git. That gives a free scheduler, a versioned backup and a clear separation between *collect* and *process*.
+
+### 3. Scope: collect broad, filter late
+
+The project started as "junior data engineer jobs" and was widened to **all data roles**. The raw layer stores everything; roles are labelled later in gold. This lets the analysis compare roles (what do DE jobs ask for vs DA jobs?) instead of seeing only one slice.
+
+### 4. Posting key: `job_id` turned out to be unstable
+
+**Assumption:** SerpApi's `job_id` identifies a posting.
+
+**What the data showed:** across two fetches, 385 rows had 385 different `job_id`s and *none* appeared on both dates, even though the same jobs clearly reappeared.
+
+**Investigation:** `job_id` is URL-safe base64 of a small JSON object. Decoding it revealed an opaque token that changes on every fetch, and also a field called `htidocid`.
+
+**Fix:** silver decodes `job_id` and uses **`htidocid`** as the posting key. It produced 297 distinct postings (against 296 distinct company + title + location combinations) and matched 67 postings across both dates. It isn't perfect (about 1 in 300 IDs maps to two different jobs), and that's documented in the silver notes.
+
+### 5. Change detection: most "changes" were noise
+
+Silver keeps history with **SCD2** (slowly changing dimension type 2: an edited posting gets a new version row instead of being overwritten). The first version hashed every business field. Replaying the first two batches produced 5 "changed" postings, and 4 of them were noise. Google had shown the same job from a different job board (`via`), and each board shows slightly different metadata (a salary present or missing, a schedule missing, whitespace moved around).
+
+**Fix:**
+- The hash covers only company, title, location and a whitespace-normalised description.
+- Salary and schedule are **sticky**: a missing value keeps the last known one instead of creating a new version.
+
+### 6. Re-runnable, in-order loading
+
+Silver merges **one fetch date at a time, oldest first**, and only dates newer than what it already holds. Re-running it changes nothing. In-batch duplicates (the same posting found by several search terms) are resolved with a deterministic tie-break, so a re-run always picks the same row.
+
+### 7. About a third of descriptions are summaries
+
+Tool statistics looked low, and 64 postings matched no tool at all, including plain "Data Engineer" titles. The cause: aggregator boards (JobLeads, Trabajo.org, Jooble, Hiredly) give Google about 500-character rewritten summaries without the requirements list. Description length splits cleanly: 124 postings under 600 characters, 2 between 600 and 799, 253 at 800 or more.
+
+**Fix:** a `has_full_description` flag (≥ 800 characters). Tool percentages use only full-description jobs as the denominator; role counts still use every posting, since a summary has a usable title.
+
+### 8. Reposts: count jobs, not listings
+
+The same job is often listed several times: by recruitment agencies, on several boards, or in several cities (one employer listed one job in five cities). In gold, a `job_key` (normalised company + title) merges these. **363 kept listings → 340 jobs (about 6% reposts)**, and every aggregate counts distinct jobs.
+
+### 9. Roles: title rules first, description scoring deferred
+
+The plan was to label roles from the job *description* rather than the title, since titles can mislead. Exploring the titles first showed that ordered title rules (first match wins, most specific first) already label **about 95%** of postings, and that the cases they get wrong are clear: semiconductor test or process roles, trainers and academics (excluded as `non_data`). Description-based scoring is planned for the remaining `unclear` titles, together with a hand-labelled check of the title rules.
+
+### 10. Rules as configuration, not code
+
+The tool vocabulary (82 tools: category, regex, parent ecosystem), the role and seniority rules, and the source filters live in YAML under `config/`. Every regex was spot-checked against real text before it was added (e.g. `Excel` excludes "**to excel** and serve", and `Oracle Database` excludes Oracle's business apps). A tool vocabulary was chosen over an LLM for transparency and repeatability. Watching for false positives (`R`, `SAS`, "spark", "excel") is part of the process.
+
+---
+
+## Data quality summary
+
+| Issue | Size | Handling |
+|---|---|---|
+| Unstable `job_id` | Every row | Decode and use `htidocid` |
+| Job-board metadata noise | 4 of 5 early "changes" | Narrower hash, sticky salary/schedule |
+| Aggregator summaries | ~33% of postings | `has_full_description`; tool % denominator = full descriptions |
+| Reposts | ~6% of listings | `job_key`; aggregates count distinct jobs |
+| Not data roles | 11 postings | `non_data` title rule |
+| Spam sources | 5 postings | `config/source_filters.yaml` |
+| Non-Malaysian job with a Malaysian location | ≥1 | Not filterable cheaply; documented |
+
+---
+
+## Early findings
+
+Based on 340 jobs from 3 fetches, of which 229 have full descriptions. These are early numbers; details are in [`gold/gold_README.md`](gold/gold_README.md).
+
+- **SQL (68%) and Python (59%)** are the baseline for almost every data role.
+- **The market is Microsoft-centred:** Microsoft tools appear in about half of all jobs and about three quarters of data analyst jobs. Power BI (37%) is well ahead of Tableau (21%), and Azure (22%) is ahead of AWS (15%) and GCP (10%).
+- **Databricks (15%) leads the data platforms,** and Spark (21%) dominates processing.
+- **GenAI is the top ML skill,** in about 40% of data scientist jobs.
+- **Entry-level roles are scarce:** where seniority is stated, senior titles outnumber intern/junior roughly 4 to 1.
+
+**Framing:** these numbers measure what companies **ask for in job ads**, not what they actually use, and only what Google Jobs returns for the configured search terms.
+
+---
+
+## How to run
+
+### 1. Fetch locally (optional)
+
+```powershell
 python -m venv .venv
-source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\Activate.ps1
+.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
 # Put your key in .env (gitignored):  SERPAPI_KEY=your_key
 python ingestion/fetch_jobs.py
 ```
 
-Check that `data/raw/<today>/` appears.
+New files appear under `data/raw/<today>/`.
 
-## Set up GitHub Actions
+### 2. Scheduled fetch (GitHub Actions)
 
-1. Push this repo to GitHub.
-2. Go to **Settings → Secrets and variables → Actions** and add a secret named `SERPAPI_KEY`.
-3. Trigger a first run from the **Actions** tab ("Run workflow").
+1. Add `SERPAPI_KEY` as a repository secret (Settings → Secrets and variables → Actions).
+2. Allow the workflow to push commits (Settings → Actions → General → Workflow permissions → Read and write).
+3. `.github/workflows/fetch.yml` runs every 3 days at 09:00 MYT. It can also be triggered manually from the Actions tab.
 
-## Known limitations and open items
+### 3. Databricks (currently run by hand; Phase 4 automates it)
 
-- Upload from GitHub Actions to the Databricks Volume is still manual (the Files API / token
-  approach is deferred).
-- Late-arriving batches (older than the newest processed date) are skipped by the silver loop.
-- Salary is stored as free text; numeric parsing is deferred.
-- Posting IDs can collide (1 in 297 so far). A fallback key of (id, company) is ready if this grows.
-- Many postings carry only a relative posting time ("3 days ago"), so posting dates are approximate.
+1. Link this repo as a Git folder and **Pull** to get the latest raw data.
+2. `bronze/`: copy new date folders into the Volume, then run Auto Loader into `bronze_raw`.
+3. `silver/silver_postings`: sections 1–8 (merges only new fetch dates).
+4. `gold/`: `gold_postings` → `gold_tools` → `gold_aggregates`.
+
+---
+
+## Known limitations
+
+- **Hiring demand, not usage.** The numbers reflect what job ads ask for.
+- **Coverage.** Limited to Google Jobs results for the configured search terms, from late November 2026.
+- **Summaries.** About a third of postings can't contribute to tool statistics.
+- **Rule-based labels.** Role labels are not yet checked against a hand-labelled sample.
+- **Deduplication.** Some title variants of the same job are not merged.
+- **Trends.** Monthly trends need several months of data before they mean anything.
+- **Manual step.** Copying raw files into Databricks is manual until Phase 4.
+
+## Roadmap
+
+- **Phase 4:**
+  - Automate the raw-file upload.
+  - A Databricks Job: bronze → silver → gold.
+  - A small health dashboard: run status, row counts per layer, latest fetch date, new postings per batch.
+  - Make silver parse only new bronze data.
+- **Phase 5:** the analytical dashboard, plus a written summary of findings.
+- **Later:**
+  - Description-based role scoring for `unclear` titles.
+  - Hand-labelled evaluation of the role rules.
+  - Salary parsing.
+  - Possibly a chatbot over the findings.
