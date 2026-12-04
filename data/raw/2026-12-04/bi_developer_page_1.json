@@ -1,0 +1,438 @@
+{
+  "search_metadata": {
+    "id": "6b12c0bbe8e13a934e064129",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/OgJKRpzvpSGa3HNIgNjaapEgXTFO81o7-EXtmmiZbGw/6b12c0bbe8e13a934e064129.json",
+    "markdown_endpoint": "https://serpapi.com/searches/OgJKRpzvpSGa3HNIgNjaapEgXTFO81o7-EXtmmiZbGw/6b12c0bbe8e13a934e064129.md",
+    "created_at": "2026-12-04 13:31:39 UTC",
+    "processed_at": "2026-12-04 13:31:39 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=BI+developer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/OgJKRpzvpSGa3HNIgNjaapEgXTFO81o7-EXtmmiZbGw/6b12c0bbe8e13a934e064129.html",
+    "total_time_taken": 5.27
+  },
+  "search_parameters": {
+    "q": "BI developer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXcUck6FE3PBued_Al6_rKB5wlgl2wXvRzmOMelyG21YcXTIUtdiGFFl1w7TRGL6z74Kj4y0VVMtllyocK7jCnM7_Wbc8KI_d2GgxZpwSxsbqvPHZ73E5LMIcNzeru5OZqKj4p3j090dWcsoRz6LnEzgZ0v6o",
+        "q": "BI developer remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcUck6FE3PBued_Al6_rKB5wlgl2wXvRzmOMelyG21YcXTIUtdiGFFl1w7TRGL6z74Kj4y0VVMtllyocK7jCnM7_Wbc8KI_d2GgxZpwSxsbqvPHZ73E5LMIcNzeru5OZqKj4p3j090dWcsoRz6LnEzgZ0v6o&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQxKsJKAB6BAgaEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXcUck6FE3PBued_Al6_rKB5wlgl2wXvRzmOMelyG21YcXTIUtdiGFFl1w7TRGL6z74Kj4y0VVMtllyocK7jCnM7_Wbc8KI_d2GgxZpwSxsbqvPHZ73E5LMIcNzeru5OZqKj4p3j090dWcsoRz6LnEzgZ0v6o"
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4",
+            "q": "BI developer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ",
+            "q": "BI developer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY",
+            "q": "BI developer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc",
+            "q": "BI developer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4",
+            "q": "BI developer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDF_w3McpfGjRPwoBb3L_MZ6vwwinGHxSbisvVs2m3HiQeZqYeUhu9J_ZmHxnWmJFMJVezxMSEJi8CASxe4XwrJL1SJWu-q2iuXtJYMWatgRW4oGgB5vz36f1ORWyRUMScgNcitDCe3O1OECxJpvmHXjM_4A7Hz8H_4cg58wYdjlqFx-_TJyw-kk41UN-qyv9KHcE3fqEEoarGYSdWA3LyHW-aVtY7dSejv0ZoJAmDBwO9CZTPQn9kavran5CBDNhBztyPLCmrzeGbb1BfsACTp6FGRFsH0Ml80JcEYdlH_W0yKLUIzh7pbAgMcgocvIXduNdFvPqP8bz6gte9pDRWo6MTW4"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ",
+            "q": "BI developer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzDxTBVFnXgoIOt0akb5qsuEiMWR572JPST7q6MAPD3lVEC_RIA_X6rCwFeZ9URaNvf0DFFJ6MNx4AxgMbs5p5lQvXPfY8tJCbFve3tVNCQQnrSqcTxrRK55NWQHhCrmHSbDUsF3FrHQ_djX8txSnFqEYLVFyShslZZBONDfLfYTj3IHBj1F5PPzAUnl6jqyaGAo9IrEyQqou3WehDjKP6TvK8QtVlmK9umxYpGJPApQ7hjsjKu9pGkXjYMf-dHpT-7cCvU44d6mN4XOg-p52SAAWzUwZT1z8114CkBRTpUFlUX3JPLJOK_yJ_OZ6IADu258be5m-iqcft44drXCgcg9u7jQ"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY",
+            "q": "BI developer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX7n35rw2PODzm_ETnsT3h7qJsMCZPtMAJs5xz5OMlXIfeo57nJHaJoEwYVUfb3i7DWpYRW21UnEEj4SwqW9tcbYLNNlpNeWOoRVM-8F2MN7N2CIPy3k_dG5gfpGXPWfPAkExYXtJnqhzMb6oVCuFAL1JO2IjjK2jEj3SX430-56TpKcOJzbgbrF1tp7QwODYxqfZRfioTxXsijF0OfCSkqDnOphT3TY0acIWy8FLQgwhSEWtGoDrue55dBeIxzXGrs4S_tJzQdDy0qhb_0ytdIi1qH1VyqnV8pftZLKoejB8SqeMNpkA6bBcG3QW0oCj1dfRvHhNFFYxLJu61EwtO2wpQzbY"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc",
+            "q": "BI developer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXzBZRpoz3Q0I1UNVbdZ7KA6LU6QALwcqsy_1osdIM0JZTGGp46dOFZV8JKLWjV_JQlgzGALm4H99uJIQLwsAuzuo4N9QUYL7JAyROAP1eZS4le2fbaosKWRRLZZyT6k-0KlC2TpNNCb8k2wo1DMyMkGAw4AsLGoNw45-qQ8UOVef0xKOrw0L6LSdrkJCR0ji2uH7fcUz1UF0_shP2kB2Lik7HPnVxxlf0PQWGjnfIkSF8OjNVjd-SSVd867R5FNIeVJunNOuJs62VEJxcB_34NicpNd04I62wcbEaVzDlL-F1uyAI79T8Co8NsdjVPW7NxbYamix3h6mp-Ro2-22agOK0aOc"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw",
+            "q": "BI developer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw",
+            "q": "BI developer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX",
+            "q": "BI developer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm",
+            "q": "BI developer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw",
+            "q": "BI developer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHzxwD3NpOjRvY3VHq8RICjcQAamfao_4IzgPIdS-GpmpJ6zOBZ85RfL9ra7tgEAyZ_0JC8WMWyBjYsS3F0_kHFI-NuA43Tkt3m9Fp_cUtbUYT9W61Kr4moF_IuZO3E8u_PCdktpx5w9dFZvMdFDcQbFf3RdEVrUflbWyxWXOPGYvUgiJTUYCMUHsxNetlOS5c6h_hqk4MdRVJAu6LHOajaWA9eDA9xuZIqmId197-vDKjUGJ7hdPkXcyidemzppEtA885-czEbRU2_588HvhPtY8XdTHw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw",
+            "q": "BI developer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDJKRUt6VufrkpHQTyoPIAzu3NA_-8K12M8LKRCsleHwTn6QegodioBierQRnizuRW26aNGnU6EKNGemOMmHofInCZfhqUncmDxJ46iFFHsV8uWuP-2S6-iaQrsRdNoOokO19d84-glTDNptnlH4TvGuItqwn6QIDTyvumfZXE0NBiqBKuig-gC13hPmQFWw25CXanIIVSZoYyRqh-tXg3aTrL75FJyfo9uy9hxytCGt38JaWuWPu5c4Zse24WfUl4keABnKPRtVJN6yI46j7WFQIyC2fcKMPYHEX1v-eid0eE2ZTt9M35uznQCmgglUsMDNRCw"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX",
+            "q": "BI developer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXnuF0zrIfZkP-EgDUt2bj5k2DWK2U7UErRg6PQehwdr8ck47DqZEb77LfNyiig9EKqNNB0YC5r98OHkoUkMet5BL1vwd2qOuFvvRw7Ym7Mn7IcejwhRAj4CEhUQeZP4k-M-WUjv5pNJ4TUPKUs5KQJ7GaK9dhRL576thYadICvs5IK8zslWdN8LW5goAMbrcYPRT51tFqfrYeoIkQrgpkKYdheGGj0C0GcMTMz-eeKKSc3BvtGMTudAiJcq8xpHYtNEGvVsFPW4hlJIRhQTlxg9-bVLRd3KlQM2duqTSa6QArCrX"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm",
+            "q": "BI developer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=0c853d43eb4b5e20&hl=en&gl=my&sxsrf=AKL5yDjFpGdYNnWZo2JpZHcT-GXIQlCPyg:1796391104624&q=BI+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm&udm=8&sa=X&ved=2ahUKEwjprayt7rmYAxVekmoFHaSBAIYQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=BI+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXRgyF4_5hLB4nGB35VpnK_ekJ-nD8z1tVOpsw4STb5BWlzdKhJpoyUqiamn1JrKaa8uwr-M75W8xaAj2tlx1tB1DHuB-qbVKG7G_KhK3amh2Ev3zcxMCoLRtqyNNzGwCx50KgRoKUl2R6FZWKqJpuJt_0KaDGVIPnjINoFD4YEjSHMRDpoUTFD1CBMeqHllg11WnH_LbP1JbvSAfHTAXbSXwSEPjZziC2d24mH_UMuk9w3xTqXYrm0lJFlTwAt3VobMWMrnR9cPTeSevKfSXCdvsU_gPDjLzJhXgi_ysHWdPe-qbm"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "AI & Business Intelligence (BI) Developer",
+      "company_name": "GAT System Sdn Bhd",
+      "location": "Malaysia",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=inD0JqpkAPfKMheqAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCMBAAUFz7CQ5yk6hgI4KLLrYIpYJT3UuaHkkkvQu9KO3X-KviG172XWTXooY1lG_xhCJQU8IQvEUyCJuy3sINPxg44gh7uHMHgno0DpigYrYBlxeXUpSzUiIht5J08iY3PCgm7HhSL-7kXytOjxiDTtgeT4cpj2R3q6p4QjNLwgGanqB0PXiChw56Fq9_FG3UtqIAAAA&shmds=v1_Ac3VAoz22CJgJgqhomdVR6cPRa0wC7sHLvNJbpnSp9dQaHKOZg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=inD0JqpkAPfKMheqAAAAAA%3D%3D",
+      "extensions": [
+        "11 days ago",
+        "RM 45.6K–RM 66K a year",
+        "Full-time"
+      ],
+      "source_link": "https://my.trabajo.org/job-5053-bb2271c7fd620ea538c4dfb7d8b4fdfa",
+      "job_title": "AI & Business Intelligence (BI) Developer",
+      "description": "Job Overview\n\nWe are looking for a motivated and technology-driven Junior AI & Business Intelligence (BI) Developer to join our growing team. The successful candidate will participate in developing, implementing and maintaining AI-powered solutions, data processing systems and Business Intelligence applications that help businesses transform data into meaningful insights.\n\nThis role offers opportunities to work on real-world AI and BI projects, including data integration, automated data classification, data analytics, dashboard development and business process improvement. We welcome candidates who are passionate about technology, analytical thinking, problem-solving and continuous learning.\n\nAI Development & ImplementationAssist in developing, implementing and maintaining AI-powered applications and solutions.Work with AI tools and technologies to automate data processing, classification and business workflows.Assist in integrating AI models and APIs into existing business applications.Test, evaluate and improve AI-generated outputs to enhance accuracy and reliability.Identify opportunities to apply AI technology to improve operational efficiency and business processes.Business Intelligence & Data AnalyticsAssist in developing and maintaining Business Intelligence (BI) solutions and analytical dashboards.Perform data extraction, transformation, cleaning and classification.Analyse business and operational data to generate meaningful insights.Develop reports and visualisations to support clients' business performance monitoring and decision-making.Support the development of automated reporting and data analytics solutions.Data Processing & Quality AssurancePerform data uploading, processing, classification and validation.Review AI-generated data classifications line by line to ensure accuracy and completeness.Identify data inconsistencies, errors and discrepancies, and take corrective action.Ensure data integrity and accuracy before information is finalised or delivered to clients.Maintain proper documentation of data processing procedures and technical requirements.System Development & IntegrationAssist in developing, testing and maintaining software applications and system enhancements.Support data integration between different systems, platforms and databases.Work with the technical team to troubleshoot system issues and improve application performance.Participate in system testing, user acceptance testing (UAT) and deployment activities.Prepare technical documentation and maintain development records.Project & Client SupportWork closely with project managers, technical team members and business users to understand project requirements.Provide technical support for existing AI and BI applications.Assist in handling clients' additional requirements, new data items and system enhancements.Participate in project discussions, testing sessions and client implementation activities.Ensure project deliverables meet agreed requirements, timelines and quality standards.Requirements & Qualifications\n\nBachelor's Degree or above in Computer Science, Information Technology, Data Science, Software Engineering, Business Analytics or a related discipline.Basic knowledge or understanding of AI, machine learning, data analytics or Business Intelligence.Familiarity with at least one programming language, such as Python, JavaScript, Java or similar.Basic understanding of databases and SQL.Familiarity with data visualisation tools such as Power BI, Tableau or similar is an advantage.Understanding of data processing, data integration and API concepts is an advantage.Good analytical, logical thinking and problem-solving skills.Meticulous, detail-oriented and committed to data accuracy.Willingness to learn new technologies and take on new challenges.Good communication skills and ability to work collaboratively in a team.Able to manage tasks independently and meet project deadlines.Preferred Skills (Added Advantage)\n\nExperience working with AI tools, Large Language Models (LLMs) or AI APIs.Exposure to Microsoft Power BI, Python, SQL or database management.Familiarity with ETL (Extract, Transform, Load) processes.Experience with cloud platforms, data integration or automation tools.Basic understanding of software development lifecycle and version control.What We Offer\n\nExposure to real-world AI and Business Intelligence projects.Opportunities to work with emerging AI technologies and business applications.Hands-on experience in software development, data analytics and system integration.Learning and development opportunities.Career progression in AI development, data engineering and Business Intelligence.A collaborative working environment with opportunities to contribute ideas and improvements.",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-5053-bb2271c7fd620ea538c4dfb7d8b4fdfa?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/ai-business-intelligence-bi-developer-gat-system-sdn-bhd-bangsar-south-kuala-lumpur--t7xk-972073821?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBSSBcdTAwMjYgQnVzaW5lc3MgSW50ZWxsaWdlbmNlIChCSSkgRGV2ZWxvcGVyIiwiY29tcGFueV9uYW1lIjoiR0FUIFN5c3RlbSBTZG4gQmhkIiwiaHRpZG9jaWQiOiJpbkQwSnFwa0FQZktNaGVxQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXazVvYW1wdWVFbE1lV1pHUTBRM1REZFpURXhYZFRad2JGQllTekJ6ZHpCWlN6SjZaMkZaZUcxSWFWZENSMHAxVXpOa1VIUXdUbU5qV1RGM1ZqUXpUbXAzYmtsVFlqQjNYMDExWVVkVlQzSTBVMmRST1ZCU1UwOTNVRWhpUW5sc0xYRk1hak5EZWtrNVdsRkRhVWRzY1c5T1ZFbERSV2hpV2xwSlZrbHFTVm96Tkc5ck9VOFNGM2ROUVZOaExXNU9TbVEyYTNGMGMxQndTVTlEYzBGbkdpSkJTRTR3UlRkSGJEUnpORWgxVnpobFRXeDJjelZNY2poSmRFNDJRV2h3UWpaUiIsImZjdiI6IjMiLCJmY19pZCI6ImluRDBKcXBrQVBmS01oZXFBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Business Intelligence Developer",
+      "company_name": "Shopee",
+      "location": "Malaysia",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=BH94kclb2yiWGmkgAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQoCMQwAUFxvdHTKLNiKoINuIoiCkx9w5EpoK7mkNFXOT_Cv1eWNr_vMut3xaVnIDC7SiDlHkkBwohexFqqwgqsOYIQ1JFCBs2pkWhxSa8X23puxi9aw5eCCjl6FBp38Qwf701vCSoWxUb_ZridXJC7n9_S7CbLADRnflvEL2m5_qIwAAAA&shmds=v1_Ac3VAozoiZfi9VdvV9e1BAzW4uqC9qXIp8yIeZiMx1-Gcrblkg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=BH94kclb2yiWGmkgAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b12c0bbe8e13a934e064129/images/yw4ZlXN_ifoiq6nAhz9XNpOGOgDIJT9-iNYWXi1qT2w.jpg",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "source_link": "https://www.foundit.my/job/business-intelligence-developer-shopee-malaysia-69918679",
+      "job_title": "Business Intelligence Developer",
+      "description": "Job Description:Act as project owner to prepare, process, and validate data for business needs\n\nCollaborate with stakeholders on building data pipeline and gather into internal tables using SQL, Inhouse-tools and Python\n\nDevelop reports, dashboards, and automation solutions using SPARK, SQL, Python, Excel, and in-house tools as business requirements\n\nEnsure data integrity by sanitizing, validating, and aligning numbers with accurate logic\n\nProactively seek data insights and make data-driven recommendations to the business team.\n\n\nRequirements:Master's or bachelor's degree in quantitative or relevant fields\n\n2-5 years of experience in Data Analytics, Business Intelligence, or Data Engineering or similar roles in fast-growing industries\n\nExperience in project & stakeholder management\n\nStrong SQL skills for data querying and Excel proficiency (Python is a plus)\n\nStrong English communication skills, both verbal and written\n\nDetail-oriented with a passion for building from the ground up",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/business-intelligence-developer-shopee-malaysia-69918679?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/2128745218936143872?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "KeyOpenings",
+          "link": "https://keyopenings.s1q.unaux.com/remote-jobs/business-intelligence-developer-13?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/business-intelligence-developer-shopee--techmap_my_69918679?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WfhAlert",
+          "link": "https://wfhalert.t4d.liveblog365.com/remote-jobs/is-business-intelligence-developer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJCdXNpbmVzcyBJbnRlbGxpZ2VuY2UgRGV2ZWxvcGVyIiwiY29tcGFueV9uYW1lIjoiU2hvcGVlIiwiaHRpZG9jaWQiOiJCSDk0a2NsYjJ5aVdHbWtnQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZbUZQWWpseFVGVnNTMnRKTUVWbGVXcGZTazR0V21JMGNIUk5lRFJSY2xwUFEwOW5NMUJxUkVwTFlXaHlZMmR5YVY4eVZVVnRhV2RqUTJKQlJtSjZNRmxqT0UxUWVqUnpSR05JUzFCVk5XWmxRMHRRTjFsRVpHWjRNRmRrYW5KRVJXcFJUV1JJVDNwNFMwSkVabXByTW5GVGVXODRObVZVWkdZeFNXVmtPVGhZV0dWek4wOFNGM2ROUVZOaExXNU9TbVEyYTNGMGMxQndTVTlEYzBGbkdpSkJTRTR3UlRkSVYwbDZWMGhuZGxkTU4xOWZPVjlITFZNNFVIRmlkelpIY21ObiIsImZjdiI6IjMiLCJmY19pZCI6IkJIOTRrY2xiMnlpV0dta2dBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "BI Developer - Tableau / .NET (AAI MU Reporting)",
+      "company_name": "superjobs",
+      "location": "Malaysia",
+      "via": "Jobrapido.com",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=9ELHSxog8rxyC3n_AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBCAYVy7uzjdqIKJCC46VZRSoQ5S53ItRxqJuZBLpT6M72pd_umDP_vOsuJUwpne5DhQhA3U2DrCATSo26WGZZ6XUD3gToFjst6sJnPlFoQwdj2wh4LZOFoc-5SCHLQWccpIwmQ71fFLs6eWR_3kVv5ppMdIwWGiZrffjip4s57LMO3_BKyHCh1-xOIP46csyqAAAAA&shmds=v1_Ac3VAozANZe7pu6j7tlSFz9Db_rpQvnI5Vl3zeRrkFP1HqqChw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=9ELHSxog8rxyC3n_AAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "source_link": "https://my.jobrapido.com/jobpreview/9042929119888670720",
+      "job_title": "BI Developer - Tableau / .NET (AAI MU Reporting)",
+      "description": "Role SummaryJoin Accenture Malaysia as a BI Developer to create impactful business intelligence solutions using Tableau and .NET. This role offers the chance to work on innovative projects in a collaborative environment.\n\n Job DescriptionAccenture Malaysia is seeking a BI Developer with expertise in Tableau and .NET to join our dynamic team. In this role, you will be responsible for developing and maintaining business intelligence solutions that enhance reporting capabilities and support data-driven decision-making processes. You will collaborate with cross-functional teams to gather requirements and translate them into effective BI solutions.\n\nAs a BI Developer, you will leverage your technical skills to design and implement dashboards, reports, and data visualizations. You will also ensure the quality and accuracy of data while optimizing performance for end-users. This position offers an exciting opportunity to work in a fast-paced environment and contribute to innovative projects that drive business success.\n\n Job RequirementsProficiency in Tableau and .NET development\n\nStrong analytical and problem-solving skills\n\nExperience with SQL and database management\n\nAbility to work collaboratively in a team environment\n\nExcellent communication skills, both written and verbal",
+      "apply_options": [
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/9042929119888670720?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJCSSBEZXZlbG9wZXIgLSBUYWJsZWF1IC8gLk5FVCAoQUFJIE1VIFJlcG9ydGluZykiLCJjb21wYW55X25hbWUiOiJzdXBlcmpvYnMiLCJodGlkb2NpZCI6IjlFTEhTeG9nOHJ4eUMzbl9BQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFduVkJRbWhHTkV0c2NVczFSSFY1VFdSR05qSlZWV2hKVkdGcE4xZGpObWxrV0d4ZlVGQjJlRGRWV0dsT1pFVjZjSGQ1YVdOcE5sQkNPVW8yWm05UU5FRndiMHgxVGxoM1QyTlhWMng1TWpKVVQydE5NRmh4YnpkcGJqWTRXWFJFT1ZwalgxbzBZbkZsV1ZKSU1sQTBPWFJQTVVKT1NHRlhaRjlIY21vdGQxTkRaMUkxUlZJU0YzZE5RVk5oTFc1T1NtUTJhM0YwYzFCd1NVOURjMEZuR2lKQlNFNHdSVGRGYWtaQlVqaGxRa055Ym10RU5qTmFiRVF0TTJkWU0yMUNPVk5SIiwiZmN2IjoiMyIsImZjX2lkIjoiOUVMSFN4b2c4cnh5QzNuX0FBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer - Power BI",
+      "company_name": "Michael Page",
+      "location": "Anywhere",
+      "via": "Michael Page",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=jYA8yx4dBmvGAw7pAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXGQQrCMBBAUdz2BOJq1oKJCG50J4ooFHqDMglDEklnQiZgvYHHtm7--9131dkrNoQbh8REFXYwyHvx8lj2KQ6UsPoIwnAXCZk259ha0ZO1qtkEbdiSN14mK0xOZvsSp_-MGrFSydhoPBz3sykctus--YiUYcBAkBh6zPjRhD-4J-iaiwAAAA&shmds=v1_Ac3VAoyenIA1WcpTdJahPBFD5mEGBNi8UNolgXgOspS9nXnTzw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=jYA8yx4dBmvGAw7pAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b12c0bbe8e13a934e064129/images/aiuZi0KCPNJxPiDSkgI8WcEMJBLwSrQOkFB-yBlLTK8.jpg",
+      "extensions": [
+        "RM 120K–RM 156K a year",
+        "Work from home"
+      ],
+      "source_link": "https://www.michaelpage.com.my/job-detail/data-engineer-power-bi/ref/jn-072026-7057479",
+      "job_title": "Data Engineer - Power BI",
+      "description": "Competitive SalaryOpportunity to work on large scale projects \nAbout Our Client\n\n This opportunity is with a large organization in the automotive industry. They are dedicated to leveraging technological advancements to optimize operations and deliver excellence across their operations in Malaysia. \n\n\nJob Description\n\n Analytics & Dashboard Development\n\n\n\nLead the design, development, and maintenance of enterprise-level Power BI dashboards and reports.Translate business requirements into scalable and user-friendly analytical solutions.Develop data models, KPIs, metrics, and visualizations to support business decision-making.Ensure dashboard performance, usability, and data accuracy across reporting solutions.Deliver actionable insights through advanced reporting and sales analytics solutions.\n\nDatabricks & Data Engineering\n\nDesign, develop, and optimize data pipelines and data processing workflows within Databricks.Work with structured and unstructured data sources to support reporting and analytics requirements.Collaborate with data engineering teams to establish robust, scalable, and high-performing data solutions.Ensure data quality, integrity, governance, and best practices within the analytics environment.Leverage Databricks capabilities to support dashboarding and analytical use cases.\n\nBusiness Analysis & Requirement Gathering\n\nEngage with business stakeholders to understand objectives, challenges, and reporting needs.Conduct requirement gathering workshops and translate business needs into technical specifications.Identify opportunities for process improvement and data-driven decision-making.Define and document functional and non-functional requirements for analytics solutions.\n\nStakeholder Management\n\nServe as a key point of contact between business users, project teams, and technical stakeholders.Communicate project progress, risks, issues, and recommendations effectively to stakeholders.Build strong relationships with business teams and ensure alignment between business objectives and technical deliverables.Facilitate stakeholder discussions, workshops, demos, and solution reviews.\n\nProject Delivery & Team Leadership\n\nDrive end-to-end delivery of dashboarding and analytics projects from requirement gathering through deployment.Coordinate with cross-functional teams to ensure timely and successful project execution.Support project planning, prioritization, resource coordination, and risk management activities.Act as a senior member of the project team, providing guidance and mentorship to junior team members.In the Sales Analytics project, serve as the deputy lead, supporting overall project execution and delivery management.\n\nData Analysis & Insights\n\nPerform data analysis to identify trends, opportunities, and business insights.Support sales performance analysis and business reporting initiatives.Develop recommendations and present findings to stakeholders and leadership teams.Ensure analytical outputs support strategic and operational decision-making.\n\nTechnical Collaboration\n\nCollaborate with data engineers, architects, analysts, and business teams to deliver integrated solutions.Utilize Python and SQL for data extraction, transformation, validation, and analytical activities.Contribute to solution design discussions, technical reviews, and best practices implementation.Stay updated on emerging analytics, Power BI, and Databricks capabilities and recommend improvements.\n\n \nThe Successful Applicant\n\n A successful Data Engineer / Power BI should have:\n\n7-10+ years of experience in Data Analytics, Business Intelligence, or Data Engineering roles.Strong hands-on experience with Power BI dashboard development and reporting.Strong expertise in Databricks, including data engineering and data processing.Experience in sales analytics, business performance reporting, and dashboarding solutions.Strong stakeholder management, requirement gathering, and communication skills.Experience leading or coordinating analytics project delivery.Proficiency in SQL and Python for analytics and data processing.Ability to work independently while managing multiple stakeholders and priorities.Strong analytical, problem-solving, and presentation skills. \nWhat's on Offer\n\n \n\nContract: 1 year - ExtendableMedical BenefitsOpportunities to work on cutting-edge data solutions in the automotiveCollaborative and innovative work environment.\n\n \n\nIf you're ready to take on this exciting role as a Data Engineer / Power BI in the industrial and manufacturing industry, we encourage you to apply today!",
+      "apply_options": [
+        {
+          "title": "Michael Page",
+          "link": "https://www.michaelpage.com.my/job-detail/data-engineer-power-bi/ref/jn-072026-7057479?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WfhAlert",
+          "link": "https://wfhalert.t4d.liveblog365.com/remote-jobs/power-bi-data-engineer-3?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIC0gUG93ZXIgQkkiLCJjb21wYW55X25hbWUiOiJNaWNoYWVsIFBhZ2UiLCJodGlkb2NpZCI6ImpZQTh5eDRkQm12R0F3N3BBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdtRm9WWE42U2t3NVpEQkhZVWRNY1dKMU5UWllYM05XYTNFeE1sSm1WRGx4ZGt0M1YyMUZUblJaTFhWcVprSlRiVjh4ZEdsaGNXaHBXWFJmYlY4NU4zWjRlWFJuWmpKNlJqRTRSRXBCY0daSlkySkJhRFJpVWxSdU5VZHFRelJKTFdOeU1VRm1WRkZJWWw5WlN6TldURVpIY25oUGRVSjJaVkZhY2t0WlNrRjNORFE1UjFVU0YzZE5RVk5oTFc1T1NtUTJhM0YwYzFCd1NVOURjMEZuR2lKQlNFNHdSVGRHVjFOaE5YSnpOa2wyWkdOTFpXc3hUUzFmTjFGemVGOHpjRU5CIiwiZmN2IjoiMyIsImZjX2lkIjoiallBOHl4NGRCbXZHQXc3cEFBQUFBQT09In0="
+    },
+    {
+      "title": "Senior Analytics Lead - Performance & Power BI",
+      "company_name": "Menara Maxis",
+      "location": "Malaysia",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=WW5vpHGHgU2nWtYsAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMQQrCQAwA8doXiKecPAh2RfCiJwURxULBB5R0je3KNinJgu1nfKv1MgwMTPadZecHcRCFI2McU_AGd8InrKEkfYl2yJ5gCaV8SOF0ncJNajBC9S0Iw0WkibQ4tCn1tnfOLOaNJZxWuZfOCVMtg3tLbX9U1qJSHzFRtd1thrznZjUviFERChyCQeBJIo4W8AeKdIoNoQAAAA&shmds=v1_Ac3VAoxx2s2XYZIc8A86UD-lAxSTEzO9L_FdKcVZKreVFfZc-Q&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=WW5vpHGHgU2nWtYsAAAAAA%3D%3D",
+      "extensions": [
+        "20 days ago",
+        "Full-time"
+      ],
+      "source_link": "https://my.jooble.org/jdp/-815840421335223412",
+      "job_title": "Senior Analytics Lead - Performance & Power BI",
+      "description": "Menara Maxis is seeking a data analytics professional to drive performance insights and deliver data-driven decisions across Malaysia. You will identify gaps, monitor performance, and lead plans for value creation and efficiency improvements. \n\n You will own and maintain Sales Power BI data models to ensure accurate analytics that align with business needs. The role emphasizes collaboration within a diverse, performance-driven culture and offers the chance to make an impact on sales analytics for \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-815840421335223412?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgQW5hbHl0aWNzIExlYWQgLSBQZXJmb3JtYW5jZSBcdTAwMjYgUG93ZXIgQkkiLCJjb21wYW55X25hbWUiOiJNZW5hcmEgTWF4aXMiLCJodGlkb2NpZCI6IldXNXZwSEdIZ1Uybld0WXNBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlsRkthamhzVEhkeFNVaGlMVlJXVGpKb016ZDNYek56TVcxVlkwUlhPREZUTFRCVlNIRTRZV2hQZWxSQ2FGOWZTMEp2UVVWWGRqTjJOVEo2WkdWWFMxOVRUbTV3VUdKbWVUTkhWWEZaYm5SbWFqSktSekUzY25odFFrNVBaRkl3VTNGeVFXa3dlRmt0WkU1RlZHcHBja2RDVVRVM2FEbERabGhvYzFwTE5qUlJOMDlLYW1zU0YzZE5RVk5oTFc1T1NtUTJhM0YwYzFCd1NVOURjMEZuR2lKQlNFNHdSVGRJTTNveVgyVm9WMHcyVVdwTU1UQm9Va1JGWHpScVRTMHdZbmRSIiwiZmN2IjoiMyIsImZjX2lkIjoiV1c1dnBIR0hnVTJuV3RZc0FBQUFBQT09In0="
+    },
+    {
+      "title": "SFE Data Analyst - Power BI & Sales Insights",
+      "company_name": "Air Liquide",
+      "location": "Malaysia",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=L7AOA_2-uLa_yahvAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXJOwrCQBAAUGxzAcFqKgvBrAg2WsUvEQUhB5BJHHZX1p24M2JyFi-rNq952WeQbar9DraoCEXE0IvCFC78pgTrEsZQYSCBMoq3TuV3R65BCFPjgCMcmG2g0cqptrI0RiTkVhTVN3nDD8ORau7MnWv5cxWHidqAStf5YtblbbSTYeETnPzz5W8EPsIZA_bi8QssKm52ngAAAA&shmds=v1_Ac3VAoz3GmtcrBli6exM7iczHHG7rjhLnXSfie3ZThhsoLZM4g&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=L7AOA_2-uLa_yahvAAAAAA%3D%3D",
+      "extensions": [
+        "8 days ago",
+        "Full-time"
+      ],
+      "source_link": "https://my.jooble.org/jdp/-5650819224450063708",
+      "job_title": "SFE Data Analyst - Power BI & Sales Insights",
+      "description": "Air Liquide Malaysia is seeking a data/finance-oriented professional to support commercial tools and reporting. You will clean data, govern access, identify gaps, and help transition to Power BI dashboards while tracking key performance indicators across the region. \n\n Ideal candidates have 0–2 years in a commercial/analytic/IT support role, with exposure to CRM systems and Power BI; a related bachelor’s degree is required, with AL AI readiness training considered a plus. \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-5650819224450063708?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/senior-data-analyst-etl-bi-at-collabera-4497110181?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/sfe-data-analyst-power-bi-sales-insights--malaysia--e28ba9cecb6c377e6eb95579086823515?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/7356645536943833088?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Malaysia Jobs Expertini",
+          "link": "https://my.expertini.com/job/sfe-data-analyst-power-bi-sales-insights-malaysia-air-liquide-386-5029792/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Qandidat",
+          "link": "https://qandidat.com/job/junior-data-analyst-bi-specialist-70246ff5?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTRkUgRGF0YSBBbmFseXN0IC0gUG93ZXIgQkkgXHUwMDI2IFNhbGVzIEluc2lnaHRzIiwiY29tcGFueV9uYW1lIjoiQWlyIExpcXVpZGUiLCJodGlkb2NpZCI6Ikw3QU9BXzItdUxhX3lhaHZBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlqUm9iV1Z1TUdoVmFEZEtibDlzVDNGc2NIQXpaemRVVDJOaE5qVk9hWFpyYmpSM1MzTTFXa05TZEU5bVZEUTVTSGcxUkhkalFuQnpVMWxQU205VVV6RXpYMHd6UzNCUWFqbFBVVFJQVEVodlJuSXpkbEpsWWxoQk1WbGFRMUJPTTBaS1MxaHVWRXR1U0daUk4yeFJTWFJKVFRsUmRqWTVSbVZmTm1neWNVNW5TMnR5WlZjU0YzZE5RVk5oTFc1T1NtUTJhM0YwYzFCd1NVOURjMEZuR2lKQlNFNHdSVGRHUWpVNFkwRTJabkZmT0VoUU5HcG1ha1pTUlRCak9XUkxPR2hCIiwiZmN2IjoiMyIsImZjX2lkIjoiTDdBT0FfMi11TGFfeWFodkFBQUFBQT09In0="
+    },
+    {
+      "title": "Senior Data Analyst (Data Engineering)",
+      "company_name": "EPF Malaysia",
+      "location": "Malaysia",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=wrRFG1fxvlKQbyVJAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_z3HMQrCQBBAUWxzArGaUgWzItgoFoJREATBA4TZMOyurDNhZ4rkIp5XtLD5vF-9J9XhQZykwAkN4ciYRzWY_67hkJioJA4LWMFVPChh6SIIw0UkZJrto1mvO-dUcx3U0FJXd_JywuRlcE_x-k2rEQv1GY3azXY91D2H5bS5n-GGGUdNCIn__gCRM4YImQAAAA&shmds=v1_Ac3VAoxaQpdp0GbFnK5wkuUXMDxSGtP5grlOWtHXevNzvhHrWg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=wrRFG1fxvlKQbyVJAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b12c0bbe8e13a934e064129/images/O8ILXnrs2322mrAAWb1V6PJGRso-qy3vYqYvCtIsISc.jpg",
+      "extensions": [
+        "24 days ago",
+        "Full-time"
+      ],
+      "source_link": "https://my.linkedin.com/jobs/view/senior-data-analyst-data-engineering-at-epf-malaysia-4488303732",
+      "job_title": "Senior Data Analyst (Data Engineering)",
+      "description": "RESPONSIBILITIES\n\n\n\n\nYou will be responsible for the design, development, and optimisation of the enterprise data architecture, including data warehouses, pipelines, models, and cloud-based platforms. This role is expected to ensure a high-quality, scalable, and secure data platform that supports business intelligence (BI), advanced analytics, and enterprise-wide data integration. You will provide recommendations on technology direction, advocate for modern data architecture principles, and foster a culture of data engineering excellence and innovation.\n\n\n\n\nYou will work closely with data analysts, BI developers, data scientists, and IT teams to drive best practices in data engineering and contribute to the organisation’s broader journey toward becoming a fully insight-driven and AI-enabled enterprise.\n\n\n\n\n\n\n\nJOB SCOPE\n\n\n\n\nManage the end-to-end design and development of enterprise data architecture, including data lakes, data lakehouse, data warehouses, and integration layers in both on-premise and cloud environments.Define and maintain data models, schemas, storage frameworks, and access strategies to support BI, reporting, and analytics use cases.Drive the adoption of modern data architectures (e.g., lakehouse, data mesh, streaming-first), ensuring efficient data storage and retrieval performance.Establish guiding design principles, architectural patterns, and best practices to ensure scalability, reusability, security, and performance.Design, build, and optimize scalable ETL/ELT data pipelines to support analytics and business intelligence use cases across the organisation.Develop and manage data ingestion, transformation, and processing workflows for both structured and unstructured data.Ensure real-time and batch data processing capabilities are optimised for business responsiveness.Implement robust monitoring, alerting, and observability for pipelines to ensure high system reliability and performance.Manage the development of API-based data integrations between internal systems and third-party platforms.Integrate enterprise applications such as ERP, CRM, IoT platforms, and external data sources into the central data platform.Enable seamless data interoperability across business units, supporting cross-functional data consumption and analytics.Partner closely with data analysts, BI teams, data scientists, and IT infrastructure teams to ensure alignment between data architecture and business requirements.Collaborate with IT and cybersecurity functions to ensure adherence to data governance, privacy, and compliance standards.Translate business data needs into scalable technical solutions.Optimize storage, indexing, and retrieval to support efficient, low-latency query performance.Troubleshoot data quality and latency issues, applying best practices in resilience and fault tolerance.Implement automated data quality checks, validation rules, and exception handling mechanisms.Stay abreast of emerging trends in cloud computing, big data, and modern data engineering, guiding the adoption of new tools and practices.\n\n\n\n\n\nREQUIRED COMPETENCIES\n\n\n\n\nDemonstrates the capability to apply modern data technologies, architectures, and platforms to solve business challenges.Able to evaluate, adopt, and integrate appropriate tools (e.g., cloud platforms, orchestration engines, data lakes) to ensure scalability, performance, and innovation in data infrastructure.Capable of aligning data architecture and platform design with long-term enterprise goals.Anticipates future trends in data and analytics, identifies risks and opportunities, and translates them into actionable strategies and scalable designs.Able to interpret and simplify complex, multi-source data ecosystems into modular, maintainable components.Demonstrates sound judgement in navigating integration, transformation, and optimisation across various technologies and business domains.Effectively designs and improves engineering processes, tools, and standards to deliver high-quality data products at scale.Applies automation, reusability, and DevOps principles to optimise performance, reduce redundancy, and enhance delivery speed.Demonstrates strong cross-functional collaboration skills by engaging business, IT, and analytics teams to align on shared goals.Translates business data requirements into scalable solutions while building trust and fostering partnership across teams.Actively explores new technologies, patterns, and methods to improve data platform capabilities. Encourages experimentation and ideation, embedding innovation into architecture decisions and delivery practices.\n\n\n\n\n\nQUALIFICATIONS\n\n\n\n\nMalaysian citizen.Passed the Malay Language subject, including the oral test, at the Sijil Pelajaran Malaysia (SPM) level or an equivalent qualification recognized by the Government.Possess a Bachelor’s Degree in Computer Science, Data Science, Data Engineering, Information Systems, or equivalent qualification from accredited higher learning institutions.At least 7 - 10 years of experience in data engineering and architecture, including 3+ years in a leadership or architectural role.Strong hands-on experience in data warehouse platform (IBM NPS) with ETL/ELT frameworks (e.g. IBM DataStage, Informatica, Talend), orchestration tools (e.g. Airflow), and data integration platforms.Demonstrated expertise in cloud platforms (AWS, Azure, or GCP) and modern data warehouse technologies (e.g. Snowflake, BigQuery, Redshift, Synapse).Proficiency in SQL, Python, and data modeling tools; experience with real-time data processing (e.g. Kafka, Spark) is a strong advantage.Familiarity with data governance frameworks, metadata management, and data security policies.\n\n\n\n\n\nJOB STATUS\n\n\n\n\nPermanent\n\n\n\n\nAll applications are strictly CONFIDENTIAL and only shortlisted candidates will be called in for interview. Applications are deemed UNSUCCESSFUL if there is no feedback from the EPF 2 MONTHS after the closing date of advertisement.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/senior-data-analyst-data-engineering-at-epf-malaysia-4488303732?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/senior-data-analyst-data-engineering-epf-malaysia-malaysia-69786293?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/3959594381718996228?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "SkillUp Global",
+          "link": "https://skillup.global/jobs/6afac1ebad8d40b1f154a160?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/1483319561506783232?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/senior-data-analyst-data-engineering-epf-malaysia-kota-damansara-selangor--t7xk-931571736?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBBbmFseXN0IChEYXRhIEVuZ2luZWVyaW5nKSIsImNvbXBhbnlfbmFtZSI6IkVQRiBNYWxheXNpYSIsImh0aWRvY2lkIjoid3JSRkcxZnh2bEtRYnlWSkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVdsQmRtSmxja1psVG5sTVozcDNlRVphV1cxSlJHdFJaM1ZuWkZReGRqbFJiVzEzTFRabU5HeDBjM3BSVkdsR2RFRm1VSGRTTmxKQlYzbGxjMGhpYlhGV1YySnFVMWxCYkhsM00yNU1SbFp2VjBKamREWnpNWE5CWkVwMlprNUJibkpKTlZab1NqQlhhWEJGVHpabWFVbHJNVk13VFROa0xVdGliazB5YVd0T1RIbHJRMmdTRjNkTlFWTmhMVzVPU21RMmEzRjBjMUJ3U1U5RGMwRm5HaUpCU0U0d1JUZEZVblZRTjE4M01qQktjVWRyY0hCT2IyeGxXa1JoYkMxWk1rSkIiLCJmY3YiOiIzIiwiZmNfaWQiOiJ3clJGRzFmeHZsS1FieVZKQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "EDW Developer(Data Warehouse)",
+      "company_name": "Luxoft",
+      "location": "Malaysia",
+      "via": "BeBee",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=BI+developer&htidocid=Zt9hfgwgX1g-RCyfAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCMBAAUFw7OjrdqIKNiC51jQiic8dyCWcTibnQu0r9An9bXd74qs-s2p9sC5ZelLjQsLSoCC0OFHgUWsEGLuxACAcfgDOcmftEi2NQLdIYI5LqXhQ1-trz03Amx5N5sJM_nYTfVRIqdbvDdqpL7tfz6zjxXSFmuGHCt0T8Andq2uGKAAAA&shmds=v1_Ac3VAowvt5eAmSaxNaBqU6fYN1EAR0wg4oAWDG4DyGEmwpFtQg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=BI+developer&htidocid=Zt9hfgwgX1g-RCyfAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b12c0bbe8e13a934e064129/images/n1uhZp-43eqSlb3fbxiXqT_TsAA5TiZxsxhv6M0-EZw.jpg",
+      "extensions": [
+        "29 days ago"
+      ],
+      "source_link": "https://bebee.com/my/jobs/edw-developerdata-warehouse-luxoft-federal-territory-of-kuala-lumpur--t7xk-923451046",
+      "job_title": "EDW Developer(Data Warehouse)",
+      "description": "Project Description:\n\n\n\nOur Client a leading bank in Asia with a global network of more than 500 branches and offices in 19 countries and territories in Asia Pacific, Europe, and North America, are looking for Software Engineers.\n\n\nThe Technology and Operations function is comprised of five teams of specialists with distinct capabilities: business partnership, technology, operations, risk governance, and planning support and services. They work closely together to harness the power of technology to support our physical and digital banking services and operations. This includes developing, centralising, and standardising technology systems as well as banking operations in Malaysia and overseas branches.\n\n\nThe client has more than 80 years of history in the banking industry and is expanding its footprint in Malaysia.\n\n\nYou will be working in a newly set-up technology centre located in Kuala Lumpur as part of Technology and Operations to deliver innovative financial technology solutions that enable business growth and technology transformation.\n\n\n\nResponsibilities:\n\n\n\n• Develop and maintain data integration solutions for Global Data Warehouse (GDW) and Data Mart environments.\n\n\n• Work with Teradata IntelliFlex and Informatica Data Integration tools for data extraction, transformation and loading.\n\n\n• Develop and maintain ETL processes using Informatica BDM, IDQ and IDL.\n\n\n• Work with Teradata components, including TD Studio, MDM, FSLDM, GCFR and Viewpoint.\n\n\n• Perform database operations and data processing across AS400 DB2, Teradata, Oracle, SQL Server and PostgreSQL.\n\n\n• Work with data processing and analytics technologies, including Spark, HUE, Hive, Impala and Kafka.\n\n\n• Support business intelligence and reporting solutions using Microsoft Business Intelligence, Qlik Sense, Power BI and Business Objects.\n\n\n• Work with SAS, Microsoft R and Experian PowerCurve platforms.\n\n\n• Use QuerySurge for data validation and testing activities.\n\n\n• Support development and deployment activities using Jenkins, Bitbucket, SonarQube and Aldon.\n\n\n• Work with JIRA for project tracking and Control-M for job scheduling.\n\n\n• Perform development and support activities across AS400, AIX, Linux and Windows environments.\n\n\n\nMandatory Skills:\n\nETL/ELT design\nTeradata Data Warehouse\n\n\n\nMandatory Skills Description:\n\n\n\n• 3–5 years of experience in Data Warehouse / EDW development.\n\n\n• Experience working on Global Data Warehouse (GDW) and Data Mart environments.\n\n\n• Relevant experience with the listed data warehouse, ETL, database and BI platforms.\nTechnical Skills\n\n\n• Data Warehouse: Teradata IntelliFlex, TD Studio, MDM, FSLDM, GCFR, Viewpoint.\n\n\n• ETL & Data Integration: Informatica BDM, IDQ, IDL.\n\n\n• Databases: AS400 DB2, Teradata, Oracle, SQL Server, PostgreSQL.\n\n\n• Big Data Technologies: Spark, HUE, Hive, Impala, Kafka, Cloudera Data Science Workbench.\n\n\n• BI & Analytics: Microsoft Business Intelligence, Qlik Sense, SAS, Microsoft R, Power BI, Business Objects, Experian PowerCurve.\n\n\n• Data Testing: QuerySurge.\n\n\n• Development & Deployment Tools: Jenkins, Bitbucket, SonarQube, Aldon, JIRA.\n\n\n• Job Scheduling: Control-M.\n\n\n• Operating Systems: AS400, AIX, Linux, Windows.",
+      "apply_options": [
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/edw-developerdata-warehouse-luxoft-federal-territory-of-kuala-lumpur--t7xk-923451046?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJFRFcgRGV2ZWxvcGVyKERhdGEgV2FyZWhvdXNlKSIsImNvbXBhbnlfbmFtZSI6Ikx1eG9mdCIsImh0aWRvY2lkIjoiWnQ5aGZnd2dYMWctUkN5ZkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVRKTmVsTTBWazlQU1ZBeFgwczFaR05YTWpWSVpXUkNNSGRvY0hwMmRVcGFXV0V3YXpKNVkyMXdXbmwzVG0weE9IRlJRbnAwYUd4cE1HeEhZa2xIVXkxRGJUaHpka0ZFZUZKUlJsZG1TWEp5VTJKMlpGTTFjVFpEV0ZOek1uWXRMVGRrVWtWMVlYZHBSVFV4Um1kNVNqVldlakpZVkVaVE5sZ3RVREkwTFVsclNUZElkRGNTRjNkTlFWTmhMVzVPU21RMmEzRjBjMUJ3U1U5RGMwRm5HaUpCU0U0d1JUZEdRMVJ3ZGxGRWFVcE9NbE5IVTIxdFgwb3djM0pDZW5VelIwOW4iLCJmY3YiOiIzIiwiZmNfaWQiOiJadDloZmd3Z1gxZy1SQ3lmQUFBQUFBPT0ifQ=="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXazVvYW1wdWVFbE1lV1pHUTBRM1REZFpURXhYZFRad2JGQllTekJ6ZHpCWlN6SjZaMkZaZUcxSWFWZENSMHAxVXpOa1VIUXdUbU5qV1RGM1ZqUXpUbXAzYmtsVFlqQjNYMDExWVVkVlQzSTBVMmRST1ZCU1UwOTNVRWhpUW5sc0xYRk1hak5EZWtrNVdsRkRhVWRzY1c5T1ZFbERSV2hpV2xwSlZrbHFTVm96Tkc5ck9VOFNGM2ROUVZOaExXNU9TbVEyYTNGMGMxQndTVTlEYzBGbkdpSkJTRTR3UlRkSGJEUnpORWgxVnpobFRXeDJjelZNY2poSmRFNDJRV2h3UWpaUiIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXazVvYW1wdWVFbE1lV1pHUTBRM1REZFpURXhYZFRad2JGQllTekJ6ZHpCWlN6SjZaMkZaZUcxSWFWZENSMHAxVXpOa1VIUXdUbU5qV1RGM1ZqUXpUbXAzYmtsVFlqQjNYMDExWVVkVlQzSTBVMmRST1ZCU1UwOTNVRWhpUW5sc0xYRk1hak5EZWtrNVdsRkRhVWRzY1c5T1ZFbERSV2hpV2xwSlZrbHFTVm96Tkc5ck9VOFNGM2ROUVZOaExXNU9TbVEyYTNGMGMxQndTVTlEYzBGbkdpSkJTRTR3UlRkSGJEUnpORWgxVnpobFRXeDJjelZNY2poSmRFNDJRV2h3UWpaUiIsImZjdiI6IjMifQ%3D%3D&q=BI+developer"
+  }
+}
