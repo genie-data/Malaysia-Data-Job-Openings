@@ -98,12 +98,16 @@ duration for later analysis.
 - **`htidocid` collisions:** 1 of 297 so far. If this grows, switch the key to
   (`htidocid`, `company_name`).
 - **Approximate posting dates** where only relative text exists, and none for ~25% of rows.
-- **Pending verification:** re-running the MERGE cell should print `processing: []`, and the
-  2026-12-01 batch will be the first true incremental run through bronze and silver.
+- **Incremental runs:** section 2 parses only bronze fetch dates newer than `max(last_seen)`.
+  With nothing new, the notebook exits early with `dbutils.notebook.exit("no new data")`,
+  which counts as a successful run.
 
 ## Checking it works
 
-- `processing: []` on a re-run with no new bronze data.
-- `COUNT(*) = COUNT(DISTINCT htidocid)` over `is_current` rows.
+- Re-running with no new bronze data exits in section 2 with "no new data".
+- Section 8 asserts the rules and fails the run (and so the Job) if any break: no NULL
+  `htidocid`, exactly one current version per posting, and `valid_to` is NULL exactly on
+  current rows.
+- `silver/silver_checks` (run by hand) shows which fields differ between a posting's versions.
 - Rows with more than one version should differ in `row_hash`, and the differing fields should
   be real content changes, not job-board noise.

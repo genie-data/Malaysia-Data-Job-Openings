@@ -10,7 +10,9 @@ Gold is fully derived from silver and rebuilt on every run (`mode("overwrite")`)
 |---|---|
 | `gold_postings` | `dim_posting`: one row per posting, with role family, seniority, quality flags and lifecycle dates |
 | `gold_tools` | `dim_tool` (from `config/tools.yaml`) and `posting_tools` (which tools each posting mentions) |
-| `gold_aggregates` | The `agg_*` tables the dashboard reads |
+| `gold_aggregates` | The `agg_*` tables the dashboard reads, then assertions that fail the run if gold doesn't match silver |
+
+Run by hand, not part of the Job: `gold_checks` (dim_posting and tool-coverage checks, data-quality exploration) and `Exploration_titles` (how the title and tool rules were drafted).
 
 ## Configuration (`config/`)
 

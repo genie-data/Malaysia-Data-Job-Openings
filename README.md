@@ -18,7 +18,7 @@ The point of the project is twofold: produce an honest picture of the Malaysian 
 | 1 | Databricks workspace, Git folder, bronze via Auto Loader | ✅ Done |
 | 2 | Silver: parsing, deduplication, SCD2 history with MERGE | ✅ Done |
 | 3 | Gold: tool vocabulary, role and seniority labels, aggregates | ✅ Done |
-| 4 | Databricks Job running bronze → silver → gold end to end, plus a pipeline-health dashboard | ⏳ Next |
+| 4 | Databricks Job running bronze → silver → gold end to end, plus a pipeline-health dashboard | ⏳ In progress (notebooks Job-ready) |
 | 5 | Analytical dashboard + written findings | Planned |
 
 Data so far: 3 fetches (25 Nov – 1 Dec 2026), **556 raw listings → 379 distinct postings → 340 distinct jobs**.
@@ -52,9 +52,13 @@ config/
   role_rules.yaml             role family + seniority rules (gold)
   source_filters.yaml         spam sources, "full description" threshold (gold)
 data/raw/YYYY-MM-DD/          raw API responses, committed by the workflow
-bronze/                       Volume sync + Auto Loader notebook + design notes (bronze_README.md)
-silver/                       silver_postings notebook + design notes (silver_README.md)
-gold/                         gold_postings, gold_tools, gold_aggregates + design notes (gold_README.md)
+bronze/                       00_sync_raw (Git pull + Volume sync), bronze_layer (Auto Loader),
+                              bronze_checks + design notes (bronze_README.md)
+silver/                       silver_postings, silver_checks + design notes (silver_README.md)
+gold/                         gold_postings, gold_tools, gold_aggregates, gold_checks,
+                              Exploration_titles + design notes (gold_README.md)
+
+*_checks notebooks (and Exploration_titles) are run by hand; they are not part of the Job.
 ```
 
 Layer-specific design notes: [`bronze/bronze_README.md`](bronze/bronze_README.md) · [`silver/silver_README.md`](silver/silver_README.md) · [`gold/gold_README.md`](gold/gold_README.md)
@@ -189,10 +193,12 @@ New files appear under `data/raw/<today>/`.
 
 ### 3. Databricks (currently run by hand; Phase 4 automates it)
 
-1. Link this repo as a Git folder and **Pull** to get the latest raw data.
-2. `bronze/`: copy new date folders into the Volume, then run Auto Loader into `bronze_raw`.
-3. `silver/silver_postings`: sections 1–8 (merges only new fetch dates).
-4. `gold/`: `gold_postings` → `gold_tools` → `gold_aggregates`.
+1. `bronze/00_sync_raw`: pulls this Git folder and copies new date folders into the Volume.
+2. `bronze/bronze_layer`: Auto Loader into `bronze_raw` (+ assertions).
+3. `silver/silver_postings`: merges only new fetch dates; exits early if none (+ assertions).
+4. `gold/`: `gold_postings` and `gold_tools`, then `gold_aggregates` (+ assertions).
+
+Checks/exploration notebooks (`*_checks`) are run by hand and are not part of the Job.
 
 ---
 
@@ -204,15 +210,16 @@ New files appear under `data/raw/<today>/`.
 - **Rule-based labels.** Role labels are not yet checked against a hand-labelled sample.
 - **Deduplication.** Some title variants of the same job are not merged.
 - **Trends.** Monthly trends need several months of data before they mean anything.
-- **Manual step.** Copying raw files into Databricks is manual until Phase 4.
+- **Not scheduled yet.** `bronze/00_sync_raw` automates copying raw files into Databricks, but the pipeline still runs when started by hand until the Phase 4 Job is set up.
 
 ## Roadmap
 
 - **Phase 4:**
-  - Automate the raw-file upload.
-  - A Databricks Job: bronze → silver → gold.
+  - ✅ Automate the raw-file upload (`bronze/00_sync_raw`).
+  - ✅ Make silver parse only new bronze data (early exit when there is none).
+  - ✅ Assertions in every layer, checks split into `*_checks` notebooks.
+  - A Databricks Job: sync → bronze → silver → gold, on a schedule.
   - A small health dashboard: run status, row counts per layer, latest fetch date, new postings per batch.
-  - Make silver parse only new bronze data.
 - **Phase 5:** the analytical dashboard, plus a written summary of findings.
 - **Later:**
   - Description-based role scoring for `unclear` titles.
