@@ -15,12 +15,12 @@ Volume: /Volumes/workspace/jobs/raw/<date>/*.json
 Delta table: workspace.jobs.bronze_raw
 ```
 
-### 1. Upload (manual for now)
+### 1. Sync raw files (`00_sync_raw`, first task of the Job)
 
-1. In Databricks, **Pull** the Git folder so the newest `data/raw/<date>/` folders appear.
-2. A notebook cell lists the dates already in the Volume (`os.listdir`) and copies any date
-   folder that is missing (`dbutils.fs.cp(..., recurse=True)`). Folders that already exist are
-   skipped, so the step is safe to repeat.
+1. Pulls the Git folder the notebook runs from (Databricks SDK `repos.update`, the same as
+   clicking **Pull**), so the newest `data/raw/<date>/` folders appear.
+2. Lists the dates already in the Volume and copies any date folder that is missing
+   (`shutil.copytree`). Folders that already exist are skipped, so the step is safe to repeat.
 
 ### 2. Ingest with Auto Loader
 
@@ -71,12 +71,17 @@ accounts can be deleted when inactive); the Volume is the working copy Spark rea
 
 ## Known limitations
 
-- The upload step is manual. Automating it (Files API from GitHub Actions) is deferred.
+- New data reaches the Volume only when the Job runs (daily, 11:00 MYT), not the moment GitHub
+  Actions commits it.
 - Bronze is append-only and keeps every file ever loaded, including repeat postings across fetches.
   Deduplication and history are handled in silver.
 
 ## Checking it works
 
+Section 3 of `bronze_layer` asserts the first and third points below, so a failure stops the Job.
+
 - `SELECT COUNT(*), COUNT(DISTINCT source_file) FROM workspace.jobs.bronze_raw` should match.
 - Re-run the Auto Loader cell: the count must not change.
 - `_rescued_data IS NOT NULL` should return no rows.
+
+Payload peeks and schema inference are in `bronze_checks` (run by hand).

@@ -92,7 +92,7 @@ The final design is the result of several course corrections. Each one came from
 
 **Initial plan:** a scraper → DuckDB or Postgres → dbt for transforms → Dagster for orchestration.
 
-**Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and Databricks Jobs will handle scheduling.
+**Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and a Databricks Job handles scheduling.
 
 **Why:** fewer tools to learn and maintain in under 5 hours a week, and deeper hands-on experience with Spark and Databricks, which appear in many Malaysian DE job ads (see findings). Postgres, DuckDB, dbt and Dagster were dropped.
 
