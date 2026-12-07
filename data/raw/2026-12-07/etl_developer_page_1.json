@@ -1,0 +1,528 @@
+{
+  "search_metadata": {
+    "id": "6b167da7691fe02872ba0ac0",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/KDCmvT2WoyeMhwiqRE4vd6fdRMew73CVLK677xLshps/6b167da7691fe02872ba0ac0.json",
+    "markdown_endpoint": "https://serpapi.com/searches/KDCmvT2WoyeMhwiqRE4vd6fdRMew73CVLK677xLshps/6b167da7691fe02872ba0ac0.md",
+    "created_at": "2026-12-07 09:34:31 UTC",
+    "processed_at": "2026-12-07 09:34:31 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=ETL+developer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/KDCmvT2WoyeMhwiqRE4vd6fdRMew73CVLK677xLshps/6b167da7691fe02872ba0ac0.html",
+    "total_time_taken": 0.61
+  },
+  "search_parameters": {
+    "q": "ETL developer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rGC6fSdd_e8nZOu07AKQ5tUUGbay7PX2-mhfkWHFax9DwZJWNKrBAuanEFcLGh25BigkL_sMpKQdyxteMtLEFoZFhvlBRoklzC4ueJU5xt9P9V0Nuz0_i42BVpbB5NQ_ZSBgd7o",
+        "q": "ETL developer remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rGC6fSdd_e8nZOu07AKQ5tUUGbay7PX2-mhfkWHFax9DwZJWNKrBAuanEFcLGh25BigkL_sMpKQdyxteMtLEFoZFhvlBRoklzC4ueJU5xt9P9V0Nuz0_i42BVpbB5NQ_ZSBgd7o&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQxKsJKAB6BAgYEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rGC6fSdd_e8nZOu07AKQ5tUUGbay7PX2-mhfkWHFax9DwZJWNKrBAuanEFcLGh25BigkL_sMpKQdyxteMtLEFoZFhvlBRoklzC4ueJU5xt9P9V0Nuz0_i42BVpbB5NQ_ZSBgd7o"
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA",
+            "q": "ETL developer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q",
+            "q": "ETL developer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw",
+            "q": "ETL developer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8",
+            "q": "ETL developer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA",
+            "q": "ETL developer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7ITCjGh1CVvWAphRwM5o0ocKciJoNWOWlShk7hvuOMS_cLkm8Y7YTPVhaeBuXLLnBZ4IqPum3tXL_OD-sNSgegWI9lFQgBD7IgDNZNTUPdjohGEIEojtZ0u5kh6iK68RH6hiy31MJo1AGPLOecfMUr86dbBPq0n41-rTqSdC5QJfptJMvw48v9dvM8IiCjONCAgeMyjFzdp9OoZBLo9TNrqT0-K3XZWMUZ868IghMN3EmSgV3dhfyrHHr1FbktB2LUgOdxRQvSEM5te7_okik5afa031ycy2evY5n9Q6o_0TP6Sz9eWU6KGr-scu7lDTTEibHKA"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q",
+            "q": "ETL developer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WunR7y9EPjVgZ0XV1-KOJSyl5m5m4xIkoTs6gKBeniDvYG20FcVMT--ScQH8X_7-cA6hRJ04R4HMaMxBiVhClyOYZz905GuVroi75OUHZUGwE8UZiIxnGNsGuwz6c5mr1itZTw25iMND6if_p8lAbTyObp37ju1AfO84iBprFAePN5AQa-WOiqfWDreFG57wge4OvOionQC9OFxIFSIUrDEfCRbYFxmCyujBMXnAuKljZpkmnfuTHsJTUy723Hgs9No2vM_OsrcL05D6VZJv1t2q-BHeZRzVBaeMKHagqa2rx1S75dM4kda8iaEVkrhmG-8-3W1Q"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw",
+            "q": "ETL developer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ihS8xn_3wLKLMYXm8aKxYAxlAl_CC9Cb2ZtoLZkwXmmwu2XSmqF0j1kwOxinLBMMiDqyBDLnyJQtF_3sXsm_h2JtAs4nvDXJh8u_ql7eBnn8gWtvM1cLjl6CYbio1njgvUyGO3F66Kewh4FBprcH7WRjzRB__0VHQq3r0g4eThI1Jb0zv1P1IZepRK6J7TaEvEE-UzsBJPFbFG03pIlk0r2ibYUe_w39LAfGGhq1aI5T08X3QxP7vnjsDU7rdJl437YLt_ftwrhmqruZ0amxNCumHhzevoBEfYTM9mGEwKEI9LZPSgNm7B9ZO36585DBFVe7yLw"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8",
+            "q": "ETL developer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W80fXxMHBHGSzJcNILFi8yD95FYnR6dZPUz0jKVzix18wMN8TsXhYtqBkNEd_K_HjVTweaIwYcbfCvFkY5qsgT-8dgse52qvkndrGZO5N-w4xuH2BqdOhxhPlCdU2xa0iJrhyr-eHj1mYWTSsrjQ5gqEL73y5Rp4rtI6lWV2nVd2-ydEwQwZ_Zx9zw7o3aPUOr0LJbXd80x4WnVZdFjzO35ZyEmzQH2vdIGyc4xoNJkDqSnAZrzNJ1OxXmMms-KslJpp1L-unADZCBnnCN--CkwCOcXXEdYzoo76TLmbvtVKRGeCXHJXJzi1zGM86nIcxaKTgo8"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw",
+            "q": "ETL developer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA",
+            "q": "ETL developer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j",
+            "q": "ETL developer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl",
+            "q": "ETL developer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw",
+            "q": "ETL developer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdwoIFEssTfDkTOanG4meOavv2MxoXcoE7-0HxIf1ua6Rcp0do-TaK2QmD2qE2FT67QBYbTvlDXi2Rpx3PQXYsYDR4O8Eeg9a6z1DkPF0BNMlfhMXH9YiDVDevRfIBHjCvl-FEnShWCVdTqrZSSXGelqTOnuXzUVE6qJ5IBxWYQ1d-2Z44RWMcYiFZ2f9kHxUftld7TaDOdaAl-7o8NPCb79lBmvtJIXOGFZbGwylHMr__S1xmnU7PBBWrJ1PO8TBAJioFrPk0n1R3OwbFcj0swV37FETw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA",
+            "q": "ETL developer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-dPw8M0pQr0puzRirCsNUdxqcbI6K90oCGT8wZqL-ASRcxHE1gpm5qv1xHO5yAdX540afYURSvrcQ6iR-P4oVSoktPlWhXsekJyaketjvFfVsn3uxwSaspBdjbr1cu2o-GugNBLi92LjBgDGUMY9gBIDEJP7C3uzZxPsq_Csc5yCtNuLvb7Egc8RYq56coaU5isXptnbkplJFmmwmY9qRt0RMUgoM-Q2CzL-HCbyNHh20hGJDSu8XRkT1nowLSST-hySLJNAGED5PoOhyyM_zQl0t3CSeYGWWtWMPsfsd39tV3YvrA"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j",
+            "q": "ETL developer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFD4uIlTYQKkhlRDhKIeCoDYtemTCl_a7PXkop9RHd0E3iKZy_xeiZDtOkSBoGpGRWDBYPZ5P9joGL7WnkzyKjNrEopTkkBgcd2_DEifYIVEQvEvkz6k9ztiVVDsPDgT3giHhlutF7Oi6nMCUYGTF7hP4Ftg3DHeEzRyee2JlhLVYhu7w9ORv0THr3EBLy87viseMZwajnotEGX7mvqAA2I3_yO0C1efeUJFmRw3MzSfpBu1F7gKJh8t446TsX-VVpjtISgBwINNMGQmGyDnd5v5krh7j"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl",
+            "q": "ETL developer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=b86b8fecd972f40b&hl=en&gl=my&sxsrf=AKL5yDhb8Ml6xyJ02EeoUioMKKtAkElRTg:1796636071385&q=ETL+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl&udm=8&sa=X&ved=2ahUKEwja88z2_sCYAxVIEFkFHSP9MtgQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=ETL+developer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2fA6yWotDkpBcKsDMtVJMx-rzfoXU1zTbxA2lzk3kotJKFnwmtHwCIT1lSG80EFkdx1Kf_j5QJSC1QiVghhLuJaB2s3ky3uQCzhzf-tsnbqPlpuZXmath2dpbSNVT_c6axlPnmGpJCRWdXMaKw8o9Ol5-bXwN9SM-tWyuJOffw5tUjFIGPo_G2eEt7nd6A6iMC3firkK5FoN5LQEuQArRJfxf-0ec-NJ2QBY8EOcZkJtGYFRB9zBN7vXaOnifFtN2D_94lOV_MB2SeJuVfMMl-aaQkBl"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "Software Test Engineer (Data Tester) – ETL, Data Migration & Quality Testing, SQL, SQL Server, Oracle & MySQL, Big Data, Data Warehouse & Data Lake (Yearly Renewable Contract, Malaysian Citizens Only) | RMJ Consulting | Malaysia",
+      "company_name": "RMJ Consulting",
+      "location": "Malaysia",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=XrgIWkZiIgai3K5fAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_12PwUrDQBCG0WMfoac5SSsxEcGL3qxFKAmlTUE8lUkYN6vrbNjZ2EY8-A4-nVffQ3CzqAcvc_jnm___Z_RxOPo6KO2936Ej2JB4mLPSTORgco0eo0ZuCp9v7zDf5AlEtdDKodeW4QhWHRrt-0hqVgmUqzwOKMk9k0tg6bA2FNCij7srraLNj9ltyG5sJwMRhRwfCSZ3hM70sCamHVbhfmbZByefQIEGe9HIMNNevxALLNn0U3iFdbEYQOnMUCYIvyycwMJWIMG1biA0v7FWGRpfNt63cpFlIiZV4sNbdVrbp8wyVXafPdhKhrGVJvRsDXranp2f7tOW1fH4X5zmv7xvdctfGlwBAAA&shmds=v1_Ac3VAowHrra9DiMoK8XV4yKgdVhGuzjEfMa8VA_9keTw247mRA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=XrgIWkZiIgai3K5fAAAAAA%3D%3D",
+      "extensions": [
+        "4 days ago",
+        "RM 80K–RM 130K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "4 days ago",
+        "salary": "RM 80K–RM 130K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/software-test-engineer-data-tester-etl-data-migration-quality-testing-sql-sql-server-oracle-mysql-big-data-data-warehouse-data-lake-yearly-renewable-contract-malaysian-citizens-only-rmj-consulting-malaysia--malaysia--e7d73e142e5a89d4998480e0698f6b042",
+      "job_title": "Software Test Engineer (Data Tester) – ETL, Data Migration & Quality Testing, SQL, SQL Server, Oracle & MySQL, Big Data, Data Warehouse & Data Lake (Yearly Renewable Contract, Malaysian Citizens Only) | RMJ Consulting | Malaysia",
+      "description": "RMJ Consulting is hiring a Software Test Engineer (Data Tester) in Malaysia for a yearly renewable contract on a large, multi-vendor project. The role focuses on data quality, migration and cleansing, ETL validation, and lifecycle testing, using structured strategies and automation to protect system integrity.\n\nYou will verify application-driven data changes with SQL and database scripts, investigate issues across code, network, and database layers, track defects, and report readiness and risks.\n\nQualifications\n\nOpen to Malaysian citizens only.Bachelor’s degree, postgraduate diploma, or professional degree in a listed computing, data, or engineering field.5+ years of experience in QA, data testing, ETL analysis, or data validation.Strong knowledge of pre- and post-migration data validation methods.Good understanding of Big Data Analytics, Data Analytics, Data Warehouse, and Data Lake concepts.Strong SQL and database scripting skills, with hands-on Microsoft SQL Server, Oracle, and MySQL experience.Strong written and spoken communication skills.Responsibilities\n\nCarry out lifecycle testing covering static, system, system integration, and data testing.Test data migration, data cleansing, and ETL processes using automation tools and planned test strategies.Analyze root causes across code, network, and database anomalies.Plan and follow QA processes and quality gates while maximizing test coverage.Write and execute database queries and scripts to verify application-driven data changes and migration workflows.Document anomalies, track defects, write test cases with acceptance criteria, and collaborate with developers and DBAs.Report software readiness and quality risks to management and liaise among testers, test leads, developers, and DBAs.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/software-test-engineer-data-tester-etl-data-migration-quality-testing-sql-sql-server-oracle-mysql-big-data-data-warehouse-data-lake-yearly-renewable-contract-malaysian-citizens-only-rmj-consulting-malaysia--malaysia--e7d73e142e5a89d4998480e0698f6b042?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTb2Z0d2FyZSBUZXN0IEVuZ2luZWVyIChEYXRhIFRlc3Rlcikg4oCTIEVUTCwgRGF0YSBNaWdyYXRpb24gXHUwMDI2IFF1YWxpdHkgVGVzdGluZywgU1FMLCBTUUwgU2VydmVyLCBPcmFjbGUgXHUwMDI2IE15U1FMLCBCaWcgRGF0YSwgRGF0YSBXYXJlaG91c2UgXHUwMDI2IERhdGEgTGFrZSAoWWVhcmx5IFJlbmV3YWJsZSBDb250cmFjdCwgTWFsYXlzaWFuIENpdGl6ZW5zIE9ubHkpIHwgUk1KIENvbnN1bHRpbmcgfCBNYWxheXNpYSIsImNvbXBhbnlfbmFtZSI6IlJNSiBDb25zdWx0aW5nIiwiaHRpZG9jaWQiOiJYcmdJV2taaUlnYWkzSzVmQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVEZxZDNaS1ZXNUZZM1ZUUlZGdmFGQlhaRlJSUXpKWWFHTXllSEZHV25WNFoweFJNVXBDTVRndFMyeEdSbkIxUTJGVVZVODRXVWgzVWxkSFFWcHBlSGRzU25OTlUwMTBORmwxYVhrME56bE9WazFqTmxWRk1rUXpZakJ0YkZOcFUxZEVkMWsxVldkRVYwUk5NRGhuYkMxbmN6ZEJRMFZEVTJORWFVdHVWMDh4ZVVoMlNuQVNGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkSFJ6ZzJlV1EwVW1kRmVuYzRiMnRpTkhsQk1FNDFOakpWZFZWUiIsImZjdiI6IjMiLCJmY19pZCI6IlhyZ0lXa1ppSWdhaTNLNWZBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Senior ETL Developer (Fintech)",
+      "company_name": "Michael Page",
+      "location": "Anywhere",
+      "via": "Michael Page",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=QuF1AgRy2LR4IZIuAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKsQrCMBAAUFz7CU43qmgrgosOLlpBKwh2L9d4JpE0Fy6p1A_z_8TR5U0v-4yy9Y28ZYFDXcGeXuQ4kMCktD6RMlNYwIlbiISiDLCHI7N2NN6alELcFEWMLtcxYbIqV9wV7KnloXhyG3800aBQcJioWa2XQx68nu0uVhkkB1fUBNbDuUeHUPVd6GUOJd1J0EFNIjaxvIEff-ULpNBA7rgAAAA&shmds=v1_Ac3VAowjVya1OUE41MyV9X23HRAyyXjPSUo8K06-GLB4rQ2Ffg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=QuF1AgRy2LR4IZIuAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b167da7691fe02872ba0ac0/images/HUXYMNP60xFqlLlUaa2bYIpEIDoQZVXzKVL3UvFeiQs.jpg",
+      "extensions": [
+        "RM 168K–RM 228K a year",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "salary": "RM 168K–RM 228K a year",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.michaelpage.com.my/job-detail/senior-etl-developer-fintech/ref/jn-072026-7060687",
+      "job_title": "Senior ETL Developer (Fintech)",
+      "description": "Permanent role with strong career progressionWork with enterprise-scale data platforms \nAbout Our Client\n\n This opportunity is with a large organization within the Financial Services industry, known for its strong presence and commitment to technological advancements. The company offers a stable and collaborative environment to support professional growth. \n\n\nJob Description\n\n \n\nMonitor and support enterprise ETL and Data Lake environments to ensure smooth daily operationsEnsure scheduled batch jobs are completed successfullyInvestigate, troubleshoot, and resolve production incidents and data processing issuesSupport deployment activities, job scheduling, and production environment changesValidate critical data loads, reconciliations, and data quality controlsProactively monitor system performance and identify opportunities for operational improvementCollaborate closely with Data Engineering, Platform, and Business teams to ensure data availability and accuracyProvide operational reporting, stakeholder communications, and support during critical processing cycles \nThe Successful Applicant\n\n A successful Senior ETL Developer should have:\n\n \n\nA degree in Computer Science, Information Technology, or a related fieldExperience supporting ETL, Data Warehouse, or Data Lake environmentsStrong hands-on proficiency in SQL (Teradata and/or Oracle) for data validation, troubleshooting, and analysisExposure to modern data technologies such as Hadoop, Azure, DatabricksPractical experience with Python or Scala, as well as UNIX Shell ScriptingA proven ability to investigate production issues, monitor batch processes, and ensure successful deliveryStrong problem-solving skills with the ability to remain calm and effective when managing critical incidents \nWhat's on Offer\n\n \n\nCompetitive salary ranging from MYR 168000 to MYR 228000 annuallyExposure to enterprise-scale data platforms and business-critical systemsHands-on experience with in-demand technologies including Azure, Databricks, HadoopOpportunity to work on regional initiatives and collaborate with diverse teamsExposure to complex real-world data challenges\n\n \n\nApply now and be part of a team where your work matters, your growth is supported, and your contributions are valued.",
+      "apply_options": [
+        {
+          "title": "Michael Page",
+          "link": "https://www.michaelpage.com.my/job-detail/senior-etl-developer-fintech/ref/jn-072026-7060687?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/etl-developer-at-luxoft-4491505269?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/etl-developer-luxoft-malaysia-69843026?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Reeracoen Malaysia",
+          "link": "https://www.reeracoen.com.my/zh-cn/jobs/49020?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "ForwardGo",
+          "link": "https://forwardgo.x0p.yzz.me/remote-jobs/etl-developer-with-tableau?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Prepterview",
+          "link": "https://prepterview.in/jobs/etl-iics-developer-trinity-consulting-services-trinity-federal-territory-of-e15b222b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/etl-iics-developer-trinity-consulting-services-trinity-federal-territory-of-kuala-lumpur--t7xk-955552511?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRVRMIERldmVsb3BlciAoRmludGVjaCkiLCJjb21wYW55X25hbWUiOiJNaWNoYWVsIFBhZ2UiLCJodGlkb2NpZCI6IlF1RjFBZ1J5MkxSNElaSXVBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFduQkVWMEZaTjFBM1NUQnljRmhoV25Gak1GTmZURUpPY0hwQlVYVkRWRlF6ZHpBd0xYRmljV2xLYVVsV1VXbENSbkJQZDFCM01ISkNUbE5yT1Zsb1J6QnNkVXhsY2xac04waG5SRkl3YVUxbVJFbzVaSEJrZG1obmFrdHZkalZ5Ym1OTWNGOXJOMHRoTTFCUVJVb3lNbW8zZVc0NWVsOWlkMjFIWlZjeWNsZDFOQzFWTW00U0YzQXpNRmRoTlhGRlJqaHBaelZPYjFCdlgzSk1kMUV3R2lKQlNFNHdSVGRGZEc1aVgwMW5NVFJUV1daeWJFRkJZamRJY0RSRlFXVTJTa2RCIiwiZmN2IjoiMyIsImZjX2lkIjoiUXVGMUFnUnkyTFI0SVpJdUFBQUFBQT09In0="
+    },
+    {
+      "title": "Junior Data Integration Developer",
+      "company_name": "EPAM",
+      "location": "Malaysia",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=JjTzJ0j5ai3UupWeAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQrCMBCAYVw7OTvdLJiIIIhOQkUsFHyDcglHGom5kDulPoJvbV3-5eNvvovm0L1y5AotKsItK4WKGjlDS29KXKjCBjp2IITVjzDLlTkkWp1G1SJHa0WSCaLz5o3np-VMjif7YCf_DDJipZJQadjtt5MpOayXl_u5h5ihx4QfifgDHmxxjIwAAAA&shmds=v1_Ac3VAozkO4V1CLkLc3VkoZOFXjOKj00myEikyVYIfiAN8LEK8Q&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=JjTzJ0j5ai3UupWeAAAAAA%3D%3D",
+      "extensions": [
+        "14 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "14 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.foundit.my/job/junior-data-integration-developer-epam-malaysia-69903084",
+      "job_title": "Junior Data Integration Developer",
+      "description": "We are seeking a Junior Data Integration Engineer to join EPAM Malaysia's Hire to Train Program — a structured six-month journey combining mentor-led learning, self-study and hands-on delivery. You will work on ETL/ELT pipelines, transform and model data in a cloud data warehouse, contribute to trusted datasets and reporting layers used by the business and data issue resolution while building practical experience with modern data engineering tools, cloud solutions, and delivery best practices.\n\nTerms & Conditions apply\n\nResponsibilities\n\n\n\nBuild and maintain ETL/ELT pipelines to ingest and transform data into analytics-ready datasets Develop and maintain data models (e.g., star schema concepts, facts/dimensions, grains, keys) for reporting and analytical use cases  Gain practical proficiency with modern data engineering tools and technologies  Apply analytics engineering best practices: version control, reusable patterns, documentation, and basic automated checks/tests  Write clean, efficient, well-documented SQL for transformations and analytics layers; use Python where appropriate for automation and data handling  Contribute to high-quality, timely software delivery projects  Resolve data-related issues effectively \n\nRequirements\n\nBachelor's Degree in Information Technology, Computer Science or related field  Experience in software implementation, delivery or related roles  Proficient in Python and SQL with strong understanding of basic data structures  Fundamental understanding of at least one software development lifecycle (SDLC) methodology, such as Waterfall or Agile Fundamental understanding of data modelling concepts (facts vs dimensions, grain, primary/foreign keys, normalization vs denormalization) Basic understanding of analytics/data lifecycle: source → transform → model → validate → publish/consume  Proactive learning mindset with a strong desire to adopt new technologies and methodologies  Demonstrated problem-solving skills and meticulous attention to detail \n\nNice to have\n\nExperience in data warehousing implementation or data-related projects Familiarity with a cloud data warehouse (Synapse, BigQuery / Snowflake / Redshift / Databricks SQL) and basic performance concepts (partitioning, clustering, query cost) Familiarity with orchestration/tools (ADF, Airflow, Prefect) and data quality/testing concepts  Experience with cloud platforms (AWS, Azure, GCP) \n\nWe offer\n\nBy choosing EPAM, you're getting a job at one of the most loved workplaces according to Newsweek 2021 & 2022&2023.Employee ideas are the main driver of our business. We have a very supportive environment where your voice mattersYou will be challenged while working side-by-side with the best talent globally. We work with top-notch technologies, constantly seeking new industry trends and best practicesWe offer a transparent career path and an individual roadmap to engineer your future & accelerate your journeyAt EPAM, you can find vast opportunities for self-development: online courses and libraries, mentoring programs, partial grants of certification, and experience exchange with colleagues around the world. You will learn, contribute, and grow with us",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/junior-data-integration-developer-epam-malaysia-69903084?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJKdW5pb3IgRGF0YSBJbnRlZ3JhdGlvbiBEZXZlbG9wZXIiLCJjb21wYW55X25hbWUiOiJFUEFNIiwiaHRpZG9jaWQiOiJKalR6SjBqNWFpM1V1cFdlQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVVp4UjJFeE5ITkxSWHBMUzNoWFVteDBkMnhGYVhaSU5uUXdOMVF5UTBsc1NWaHVVMVZzVm1KemFFdElTV1kxTkcxSlVVSm9iVTVuTTIweVJGaHVUak40Y0RKMVVXSjFhMk5rUTFGNk5FVTBWbDlMY2xadWFuTnJaWGsyU0Rjd01YUkdVVU01WWxwb2VsTk9lVjkxWnpaRVdGQkpOVFJMU1RCeVYyWXhUMnR1VVZacU5IQVNGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkR2JUQnpka0pOTWs5NFVUVm1XVUpSTFVVMVpTMVRZV2M1Y0ZKMyIsImZjdiI6IjMiLCJmY19pZCI6IkpqVHpKMGo1YWkzVXVwV2VBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Informatica Developer — ETL & Big Data in Banking",
+      "company_name": "Luxoft",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=dvqfdzw0ERPpPqLpAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WNMW7CQBBFRcsRqH5FEYGNkCiADpFEAZf0aGzG64X1zmp2jUzHIThSTpKTIJdpXvX03vh3ND78-Fq0pWQrwp7v7CSw4u_5wuepwBQ7a7CnRLAeO_I36w3mOEiJyKRVA_H4FjGOJ9smpRA3eR6jy0xMQzSrpM3Fcyl9fpUyDjjHhpSDo8Tn5WrRZ8Gbj3XR9VKnYXPsyBGKrg2dzvDFF1ZyOLGqTaIPSP1PeQMQE_2mxwAAAA&shmds=v1_Ac3VAowpOZiUC44ohMfb6fjaxj-QpqBw5Hg9iFSlFR41DrAP3Q&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=dvqfdzw0ERPpPqLpAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAXCAMAAABponzPAAAAA1BMVEX___-nxBvIAAAAFElEQVQ4jWNgGAWjYBSMglGABQAABR8AAS7g7mIAAAAASUVORK5CYII.png",
+      "extensions": [
+        "9 days ago",
+        "RM 90K–RM 120K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "9 days ago",
+        "salary": "RM 90K–RM 120K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/informatica-developer-etl-big-data-in-banking--kuala-lumpur--efcac78c2737391751476991b0c8c3882",
+      "job_title": "Informatica Developer — ETL & Big Data in Banking",
+      "description": "Luxoft is seeking Software Engineers for a leading bank in Asia Pacific, based in Kuala Lumpur. You will join a newly set-up technology centre to deliver ETL and data integration solutions.\n\nIn this role you will work with Informatica PowerCenter, AS400, Oracle, and Hadoop stack (Hive, Impala, Beeline) across AIX/Solaris environments. Ideal candidates have 3–5 years of ETL experience and a strong ETL/data integration background.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/informatica-developer-etl-big-data-in-banking--kuala-lumpur--efcac78c2737391751476991b0c8c3882?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kuala Lumpur Jobs Expertini",
+          "link": "https://kualalumpur.my.expertini.com/job/informatica-developer-etl-big-data-in-banking-kuala-lumpur-luxoft-386-5005360/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJJbmZvcm1hdGljYSBEZXZlbG9wZXIg4oCUIEVUTCBcdTAwMjYgQmlnIERhdGEgaW4gQmFua2luZyIsImNvbXBhbnlfbmFtZSI6Ikx1eG9mdCIsImh0aWRvY2lkIjoiZHZxZmR6dzBFUlBwUHFMcEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVRoS1NFVndObEpsZDB0WlZVNW1TMjVPTlY5MWJqaDJZV3hxYkUxR2VrUnFjRk5KVjBrMWRtZHZPWHBHVEZsRE1WZG1aVmRhTW1aYU5YRnZlV2g0VjE5UlprOTFTVFY0WHpoR1RITlhNMWN5UXpkd2VqaENhbmxQZWxWUlFUQTRMVkZWVlhSYWVWSlRhRWhNWVhaQ2VHdG5kRVkwVERBdExTMUtOR3R4VFVOSU5tOVJjMmtTRjNBek1GZGhOWEZGUmpocFp6Vk9iMUJ2WDNKTWQxRXdHaUpCU0U0d1JUZEdhV1ZwYkhSVlZIQnRieTB4TVhReFZWbDJkMjlqWVRsaVlqRkIiLCJmY3YiOiIzIiwiZmNfaWQiOiJkdnFmZHp3MEVSUHBQcUxwQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "ETL Engineer, Informatica PowerCenter",
+      "company_name": "Luxoft",
+      "location": "Malaysia",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=eFwapTeHwwk3Y3fvAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQrCQAwAUFw7OjplFu2J4KLdpIhSwcG9pCW9nlyTcolYv8Jfli5ve9lvkRXls4KSfWCitIErd5IGtNAiPORD6UxslGALN2lACVPbgzBcRHyk1ak3G_XonGrMvdoc81YGJ0yNTO4ljc7U2mOiMaJRvT_spnxkv15W70k6g8Bwx4hfDfgHY8bzX5IAAAA&shmds=v1_Ac3VAozM_Y1NHNDzAzl3Mm_Cx9WjHGa4K2uJ71grgruYA5CECg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=eFwapTeHwwk3Y3fvAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAXCAMAAABponzPAAAAA1BMVEX___-nxBvIAAAAFElEQVQ4jWNgGAWjYBSMglGABQAABR8AAS7g7mIAAAAASUVORK5CYII.png",
+      "extensions": [
+        "4 days ago",
+        "RM 90K–RM 130K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "4 days ago",
+        "salary": "RM 90K–RM 130K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/etl-engineer-informatica-powercenter--malaysia--ef34f18e2601f7c7269a004891628dac1",
+      "job_title": "ETL Engineer, Informatica PowerCenter",
+      "description": "Luxoft in Malaysia's Kuala Lumpur technology centre seeks Software Engineers to join a project for a leading bank. You will develop and maintain ETL processes and work across AS400 and Oracle databases, Hadoop platforms, and AIX/Solaris environments to drive data integration and transformation.\n\nResponsibilities include building ETL workflows with Informatica PowerCenter 10.x, troubleshooting pipelines, and supporting cross-platform data processing for a global banking client.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/etl-engineer-informatica-powercenter--malaysia--ef34f18e2601f7c7269a004891628dac1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Malaysia Jobs Expertini",
+          "link": "https://my.expertini.com/job/etl-engineer-informatica-powercenter-malaysia-luxoft-386-5057521/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJFVEwgRW5naW5lZXIsIEluZm9ybWF0aWNhIFBvd2VyQ2VudGVyIiwiY29tcGFueV9uYW1lIjoiTHV4b2Z0IiwiaHRpZG9jaWQiOiJlRndhcFRlSHd3azNZM2Z2QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVGg1YjBkTFVFOXNTRlJvYzFFd1RIYzVka2MzT0RoNFVWUXlValJDZFZKQlMzaE5hVVZRYlRnM2IxZEJhR05MZFU0NVkwRnlkRGcyZERNd2RFTjNlQzFhUldkTFZrRTJNVEk1WkhOVU1HaEVjVmRhZW1JMmVFUnhka2hDYUU1YVNsSk9iMHh1TUdWVlZVUlNXbmRwVG5aT1QweENWRUU1TlU4d1ZXaFZUbE54Tm5wblpWOFNGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkSGIxUm9Nak5YTURScGNtdFZTVGxuVmpkUVgwZzNSWEV0VlUxMyIsImZjdiI6IjMiLCJmY19pZCI6ImVGd2FwVGVId3drM1kzZnZBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Software Developer (SAS ETL)",
+      "company_name": "Tentacle Sso Sdn Bhd",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=XANWjwWUs49HYmD1AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XMvQ6CMBSG4bhyCU7fqEbBaFx00qgkylZ2U8rhx5Sepi2K1-bNqaPLOz15o_coWguuwlM6wpEepNmSw0TsBU55NsUCFy7gSTrVgA1S5lrTeNeEYP02SbzXce2DDK2KFXcJGyp4SO5c-F9uvvmerZaBbqvNcoitqWdpTiZIpQnCM0RpcGhKtAbXXmqJrO9s7-Y4U0lOauTkXBvYvcDVH_kAWTzoyb4AAAA&shmds=v1_Ac3VAozsvPG8g0mKTl6CSYIerwNQcODcMSvV3jLO5R4xudmvXg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=XANWjwWUs49HYmD1AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAoCAMAAACcjsm3AAAAZlBMVEX____g4uLl5-f69PThYmTToaHYsbLPubr6-_vw3NziQkbITE7fmpvX3Nzt7e3y9PTW4uLwvr_n1dbS1tbL0NDQAAbe29zexcbtn6HerKzSqarhv8Dkp6n0z9Dxr7Hpj5LqzMz5zM31Q4u-AAAAZklEQVRIie3OWRKAIAiA4dIWLa2wPVvw_pfMjiCv8TPD2zeQZRz344RQFCaLsqopUjetsR0B9gO4kXJRTWZ2BBflsiabzezl4b0-r-2GJwFqQESPADKEACknrci_sSLuxG85jvtBL-RaBAYUGLBLAAAAAElFTkSuQmCC.png",
+      "extensions": [
+        "Contractor"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Contractor"
+      },
+      "source_link": "https://www.foundit.my/job/software-developer-sas-etl-tentacle-sso-sdn-bhd-kuala-lumpur-69619803",
+      "job_title": "Software Developer (SAS ETL)",
+      "description": "About Us\n\n\n\nTentacle Tech is an IT and software development consulting company serving some of Malaysia's largest enterprises. We deliver technology solutions, software development services, and IT consulting across multiple industries. We are looking for a talented professional to join our growing team.\n\n\n\nThe Role\n\n\n\nWe are looking for an experienced Software Developer / Programmer to join an applications development team on a 12-month contract within the banking and financial sector. You will analyse, design, build, test and maintain business enabler systems, with a strong focus on SAS ETL, data marts and data warehouse solutions that power MIS, analytical and regulatory reporting. If you thrive on turning complex business needs into efficient, well-documented data solutions, this role is for you.\n\n\n\nWhat You'll Do\n\n\n\n• Analyse, design, develop, test, implement and maintain business enabler systems and project change requests\n\n• Build and optimise SAS ETL programs to create SAS datasets from databases and external data sources\n\n• Perform feasibility studies, gap analysis and technical design covering data profiling, cleansing and transformation\n\n• Manage data marts and user data mapping requirements, and help plan a scalable data warehouse roadmap\n\n• Provide second level support, including problem investigation, root cause identification and permanent fixes\n\n• Support SAS batch execution and monitoring, and proactively improve performance to reduce batch load\n\n• Work closely with project managers, business analysts and delivery teams, while ensuring compliance with regulatory requirements (e.g. BNM, MAS) and security guidelines\n\n\n\nWhat We're Looking For\n\n\n\n• Bachelor's Degree in Information Technology or equivalent\n\n• At least 10 years of development experience with SAS ETL (using SAS Data Integration)\n\n• At least 12 years in the software development life cycle and processes\n\n• Domain knowledge in banking and financial, risk management, regulatory reporting or Basel II / Basel III\n\n• Strong SAS, SQL and scripting skills, with solid SAS backend and troubleshooting experience, and good Unix / Linux / Windows knowledge\n\n• Strong analytical, problem-solving and documentation skills, able to work independently under pressure\n\n• Advantageous: database and data model design, risk model implementation, and data warehouse or big data project experience\n\n\n\nWhat We Offer\n\n\n\n• Competitive salary\n\n• 12-month contract opportunity in the banking and financial sector\n\n• Exposure to enterprise-scale data and regulatory reporting projects\n\n• Training, mentorship and career progression support\n\n• A supportive, collaborative team environment\n\n\n\nHow to Apply\n\n\n\nApply now with your latest CV, or reach out to our recruitment team to learn more.",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/software-developer-sas-etl-tentacle-sso-sdn-bhd-kuala-lumpur-69619803?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTb2Z0d2FyZSBEZXZlbG9wZXIgKFNBUyBFVEwpIiwiY29tcGFueV9uYW1lIjoiVGVudGFjbGUgU3NvIFNkbiBCaGQiLCJodGlkb2NpZCI6IlhBTldqd1dVczQ5SFltRDFBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdUVXhWVzF3TURkQ2NGUTRhME5tUjA1TUxYVkplVkZzZDNGNmJGRmpNSEUxYzI4d0xVWmtUa0ZXWldoVGQzRkJSSGxCYmxaMFdYSnpSSFZ0V2t4TlRreEJZbFYwUVdGbFQwMWFlRXhUU1UwMGFEQjJMVmx1WjJWMU4zaExUR2x5VTJGS1dFd3RUVXRDYlZKVFpUTklibGwzY2xWelRrVkRWM2xpVkVsMVdHWnhVbU5aVVVNU0YzQXpNRmRoTlhGRlJqaHBaelZPYjFCdlgzSk1kMUV3R2lKQlNFNHdSVGRHWWxVeVFreE1lbkJwZUVKbFJHNXdObWhxTjBWVFZGTlpMVVZCIiwiZmN2IjoiMyIsImZjX2lkIjoiWEFOV2p3V1VzNDlIWW1EMUFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer(Databricks)",
+      "company_name": "RIDIK I CLPS Inc",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=OvloiXAKrLqrMzuRAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKsQ6CMBCA4bjyCE43qlEgJi46ghqEwai7udYTqqVHriXB9_IBDaPLn3zJH30nUZpjQNi72jgimY1SYvTbz2EFJ1bgCUU3wA6OzLWl6a4JofPbJPHexrUPGIyONbcJO1I8JC9WfszdNyjUWQx0X2_SIe5cvcguRV6UUEBWna9QOA3GQdmjRaj6tutlCQd6kKCFG4mYwPIBfv4tP8aZqjC3AAAA&shmds=v1_Ac3VAoz9OCQ1IqKBuzovXtAD8YnzqQING21Dh1ehTrKb1VkWBQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=OvloiXAKrLqrMzuRAAAAAA%3D%3D",
+      "extensions": [
+        "RM 6K–RM 8K a month",
+        "Contractor"
+      ],
+      "detected_extensions": {
+        "salary": "RM 6K–RM 8K a month",
+        "schedule_type": "Contractor"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=f343950b09fbdf51",
+      "job_title": "Data Engineer(Databricks)",
+      "description": "Roles and Responsibilities:\n\n\n· 2+ years’ experience in IT industry\n\n\n· 2+ years’ experience working as ETL developer role\n\n\n· Strong experience with databricks and Python(Mandatory), ADF\n\n\n· Experience with OSD, DWH, SparkSQL, Stored Procedure\n\n\n· Proficiency in database SQL development\n\n\n· Familiarity with programming languages such as Python\n\n\n· Have data processing frameworks like Apache Spark, Hadoop is a plus\n\n\n· Able to work independently and efficiently to meet deadlines.\n\n\n· Good teamwork.\n\n\n· Experience with informatica or other ETL tool is a plus\n\n\nJob Requirements:\n\n\n· Understand users’ requirements\n\n\n· Program development and system design or redesign for both functions and performance\n\n\n· Prepare technical specifications\n\n\n· Deliver development task on time\n\n\n· Data platform BAU tasks follow-up independently\n\n\n· Other related assignments.\n\n\nPay: RM6,000.00 - RM8,000.00 per month\n\n\nLanguage:\n\n\n\n Chinese (Required)\n\nWork Location: In person",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=f343950b09fbdf51&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.ca/job-listing/data-engineer-databricks-ridik-i-clps-inc-JV_IC2986682_KO0,24_KE25,41.htm?jl=1010241509048&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyKERhdGFicmlja3MpIiwiY29tcGFueV9uYW1lIjoiUklESUsgSSBDTFBTIEluYyIsImh0aWRvY2lkIjoiT3Zsb2lYQUtyTHFyTXp1UkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWW5wdlFURTJSbUp0UTJzNGFqQmpNR0UyYUdsWllXZ3lRVVF3V1RCaFRWRjRkemxVWTJsVmNqWkpUWEE1TVhWYWJqTjVPVUpsYW5GZlUwYzJhVEpqVkRGdU5raHlXV2hHWkhCUlNUaE5hazlLY1ZWcFdGRkNSbGRqYlZCbVVFSkhVekJuZDFaaWNEWllUbGwxY2tReGFUSldibUUwV0Zoa2FsVjJkMk5DTVU1M01uTlZObDhTRjNBek1GZGhOWEZGUmpocFp6Vk9iMUJ2WDNKTWQxRXdHaUpCU0U0d1JUZElPRFkwWW1oRU5WUXdkMDVQYVd0cGR6VmpRV1pOWmpWdWMybDMiLCJmY3YiOiIzIiwiZmNfaWQiOiJPdmxvaVhBS3JMcXJNenVSQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Senior Data Platform Engineer",
+      "company_name": "Tech Staffing",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Tech Staffing",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=qQRqO-F0wHB9mrf5AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCQAyAYVz7CE4ZRbQnoouuitCpUPeSlvR6ck2OS4b6ML6r7fLzT1_x2xSXhjhIhgcaQh3RBskTPNkHJspwhEo6UMLcjyAMLxEfaXsfzZLenFONpVdDC33Zy-SEqZPZfaTTNa2OmCktLLXn62kuE_v97k0L1hgOQ2APgaEmw7h-hV88QEMR2Uv-A7jop8egAAAA&shmds=v1_Ac3VAowDivI_ERnyGsfQaFUwncImzbvZl3KemXYhkNMIiMvaFQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=qQRqO-F0wHB9mrf5AAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://techstaffing.my/jobs/sr-data-platform-engineer/",
+      "job_title": "Senior Data Platform Engineer",
+      "description": "Job Summary:\r\n \r\n\r\nOur Esteemed and Reputable Client is a software house with presence in Asia Pacific.\r\n\r\nIn this data engineering role, the Senior Data Platform Engineer brings a background in data engineering with detailed responsibilities drafted below:\r\n\r\n \tCustom development, integration, and performance optimization from group up, extending to the development of service layer infrastructure components, application layer, and data processing, including third-party data integration\r\n \tAutomate large-scale, high-performance distributed data processing systems (batch/streaming) to drive business growth\r\n \tAdvocate for high-quality software engineering practices to establish scalable data infrastructure and pipelines\r\n \tContribute to defining shared data engineering tool standards to enhance the productivity\r\n \tProvide guidance to Junior Data Engineers\r\n\r\n \r\n\r\nRequirements:\r\n\r\n \tMin 5+ years of experience as a Data Engineer, or an ETL Developer\r\n \tPrior experiences with Java / Scala / Python / SQL\r\n \tExperiences with Kafka, Data Lake, Spark, Hadoop, Databricks and Snowflake\r\n \tInvolvement in end to end data architecture\r\n \tAWS/GCP/Azure Cloud serverless integration\r\n\r\n \r\n\r\nIf this sounds like the role for you, please submit your resume to sewyee.gan@techstaffing.my, stating the job title. We regret that only shortlisted candidates will be notified, but we look forward to connecting if another opportunity arises.",
+      "apply_options": [
+        {
+          "title": "Tech Staffing",
+          "link": "https://techstaffing.my/jobs/sr-data-platform-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBQbGF0Zm9ybSBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IlRlY2ggU3RhZmZpbmciLCJodGlkb2NpZCI6InFRUnFPLUYwd0hCOW1yZjVBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlteFJkVlpzVnpWQlkwRlJhRU5wTkVWeWRYTXlSbFpEWm5GS1VEUndkMWRHWlc5ZlZqRkJRblZKVHkxd1JEZ3dTaTFaWmxSeVIxbEtURkp3TnpFelpETjZVaTFoZG00NU5rTkpibk5sTlRKQmJsQlNVRGx4VUVsS2FYTjRUbUpzVTNaaGRVSjRWR1p4UTNveFkxcG9MV3M1TmtrM1FVdHBPRGg0U3pCS1V6aGZTakpMWDNvU0YzQXpNRmRoTlhGRlJqaHBaelZPYjFCdlgzSk1kMUV3R2lKQlNFNHdSVGRIVTNOYU1sRTVZV00wWDNWdk9UUkRURE54YlV0eWIxZDRlbEJCIiwiZmN2IjoiMyIsImZjX2lkIjoicVFScU8tRjB3SEI5bXJmNUFBQUFBQT09In0="
+    },
+    {
+      "title": "Junior Data Engineer",
+      "company_name": "EY",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=0vHBrLHOguraoH2NAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKOw7CMAwAULH2CEye-TQIqQusLUiFkYWpcotJg1I7chKpHIebIkaWN73isyjWbWYnCjUmhIatYyKFLbTSQyTUYQRhOItYT8vjmFKIB2Ni9KWNCZMbykEmI0y9zOYlffzRxRGVgsdE3b7azWVgu6qaOziGS0aPcM1TyLqBEz1I0cONVF0SfYM8_8oXsblsaKQAAAA&shmds=v1_Ac3VAowBH9HL3GYiMvs12CxEg-eT4vCN0hMYdFSU46XTIgU3Kw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=0vHBrLHOguraoH2NAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b167da7691fe02872ba0ac0/images/igdTsiqBVyCeCZ3AJ_bCgH164k-FaDfbfperPMmykG4.jpg",
+      "extensions": [
+        "21 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "21 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-4112-45258738f220d1764cf5532856fd50c0",
+      "job_title": "Junior Data Engineer",
+      "description": "At EY, we’re all in to shape your future with confidence.\n\nWe’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go.\n\nJoin EY and help to build a better working world.\n\nThe opportunity\nWe are seeking a professional looking to build a career in Data Engineering to design, build, and maintain robust data pipelines and architectures for large-scale analytics and AI workloads. You will work directly with Senior Data Engineers on data infrastructure, ensuring that data from multiple sources is efficiently collected, transformed, and made available for downstream applications. This role is fully hands-on and focused on technical execution\n\nYour key responsibilities\n\nTo work under supervision of a Senior Data Engineer to deliver below task:\n\nDesign, develop ETL/ELT pipelines for structured, semi-structured, and unstructured data.Build data storage solutions (data lakes, warehouses, and streaming platforms).Implement data quality, validation, and monitoring processes.Optimize query performance and resource utilization in data processing systems.Collaborate with data scientists, ML engineers, and application developers to ensure seamless data availability.Automate workflows for data ingestion, transformation, and delivery.Skills and attributes for success\n\nPossess some experience as a Data Engineer or ETL Developer.Basic proficiency in SQL and at least one programming language (Python, Java, or Scala).To qualify for the role, you must have\n\nMinimum qualifications of Diploma/ Bachelor’s degree in Computer Science/ IT/ Machine Learning/ AI.Ideally, you’ll also have\n\nExperience with big data frameworks such as Apache Spark, Flink, or Hadoop.Proficiency with ETL tools (Informatica, Talend, Microsoft SSIS) or open-source integration tools (Kafka, NiFi, Airflow).Understanding of data modeling, warehousing concepts, and schema design.Familiarity with cloud data platforms (AWS Redshift, GCP BigQuery, Azure Synapse).Experience with streaming data processing and real-time analytics pipelines.What we look for\n\nKnowledge of containerization (Docker, Kubernetes) for data workloads.Exposure to DevOps/DataOps practices for CI/CD of data pipelines.Experience with version control (Git) and infrastructure-as-code tools (Terraform).What we offer you\n\nAt EY, we’ll develop you with future-focused skills and equip you with world-class experiences. We’ll empower you in a flexible environment, and fuel you and your extraordinary talents in a diverse and inclusive culture of globally connected teams. Learn more.\n\nAre you ready to shape your future with confidence? Apply today.\n\nTo help create the best experience during the recruitment process, please describe any disability-related adjustments or accommodations you may need.\n\nEY | Building a better working world\nEY is building a better working world by creating new value for clients, people, society and the planet, while building trust in capital markets.\n\nEnabled by data, AI and advanced technology, EY teams help clients shape the future with confidence and develop answers for the most pressing issues of today and tomorrow.\n\nEY teams work across a full spectrum of services in assurance, consulting, tax, strategy and transactions. Fueled by sector insights, a globally connected, multi-disciplinary network and diverse ecosystem partners, EY teams can provide services in more than 150 countries and territories.",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4112-45258738f220d1764cf5532856fd50c0?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/junior-data-engineer-beyondsoft-malaysia-wp-kuala-lumpur-federal-territory-of-kuala-lumpur--t7xk-890991263?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJKdW5pb3IgRGF0YSBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkVZIiwiaHRpZG9jaWQiOiIwdkhCckxIT2d1cmFvSDJOQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVTE0TWtwNloyazBORUpvT0hKclQwcEtaazlFU2tGRWJ5MWpPR1ptUzBKb0xVRjBPRlpGZGs1Wk9HSk1RMkpQVVVvemJqTjRjSEZ2U0cxYVkyUlJTWFJTYVRSYWNXMXJhbTR3VXkxRlVERnhTek14WW5WMWEzaFFSbWx0TjNsR1ZWUnNhV3RCVFZveVNHdHVZMUp3VkMxYWRHVmFTM016Wm5oa1F6aEZUVmhJYTA5ZlZXc1NGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkRlpVZFRUSHBZWkhWelRIWk5ZbVZHYlVoV2NqQnpZM3BCWkVWMyIsImZjdiI6IjMiLCJmY19pZCI6IjB2SEJyTEhPZ3VyYW9IMk5BQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Engineer",
+      "company_name": "Tentacle Tech",
+      "location": "Bandar Baru Bangi, Selangor",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=ETL+developer&htidocid=7qkmpvTt9KAHv5HMAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMsQrCMBBAce0nON3gJLURwUU3UQRXu5dLPNJIvCu5E_ob_rHp8t6bXvNbNZsrGsKNY2KiAjt4iAclLGEEYbiLxEzr82g26ck51dxFNbQUuiAfJ0xeZvcWrwsGHbHQlNFoOBz3czdx3LY9sWHIBD3Va2K4IL-wVJXv0jG18KRcQ8ofHHcp5pQAAAA&shmds=v1_Ac3VAozyxK_4xuGvIjFkN_E-FEIwZTsKRp6X18jHRh3w2sMIzA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=ETL+developer&htidocid=7qkmpvTt9KAHv5HMAAAAAA%3D%3D",
+      "extensions": [
+        "10 days ago",
+        "RM 120K–RM 180K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "salary": "RM 120K–RM 180K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/data-engineer--bandar-baru-bangi--ecb70bb1bb7053a1608b90acc80f2afa9",
+      "job_title": "Data Engineer",
+      "description": "Tentacle Tech is an IT and software development consulting company serving some of Malaysia's largest enterprises. We deliver technology solutions, software development services, and IT consulting across multiple industries. We are looking for a talented professional to join our growing team.\n\nThe RoleWe are seeking a Data Engineer to join us on a contract basis, working onsite on a data-driven project in the finance sector. You will take ownership of data mapping, design, development, testing and implementation for Enterprise Data Lake pipelines across the Bronze, Silver and Gold layers, delivering high-quality data products on time. If you enjoy building robust, automated data workflows and working with modern streaming and orchestration tools, this is a great opportunity to make a real impact.\n\nWhat You'll DoDesign, build and maintain end-to-end ETL/ELT pipelines, from sourcing to final data product delivery, for structured and unstructured dataDesign warehouse schemas and analytical models for implementationClean, preprocess and transform data to create and load data products, while providing recommendations that improve productivity and business performanceIntegrate data from multiple sources into centralised platforms for analytics and reporting, including API integration with internal and external applications and Kafka for real-time streamingBuild frameworks and programs for data validation, monitoring and error handlingPrepare documentation covering data mapping, technical specifications, SIT plans and test casesWhat We're Looking For3 to 5 years of experience in data engineering, ETL and data warehousingBachelor's or Master's degree in Engineering, Computer Science, IT or a related technical fieldHands-on experience with NiFi, Airflow, Apache Iceberg and KafkaProficiency in Python, PowerShell, Bash and YAML, with a solid Linux and networking foundationStrong understanding of Data Warehousing, Data Lake modeling, SCD data models and the ELK stackAdvantageous: exposure to AWS, Azure or GCP, Docker, Kubernetes, MongoDB, HBase or PostgreSQL, and a Data Engineering certificationWhat We OfferOpportunity to work on a large-scale Enterprise Data Lake project in the finance sectorTraining and upskilling opportunities to keep your skills currentMentorship and career progression within a growing consulting companyA supportive, collaborative team environmentTentacle Technologies was founded in November 2001 with humble beginnings. Headquartered in Malaysia, today we operate in countries like Singapore, India and the Philippines. Our core services are Business Consulting, Software Development, Quality Assurance & IT solutions in Digital Transformation. We are techies with the right techniques to revamp businesses!\n\nUnlike most of the tech companies that have been around since 2000’s, Tentacle Technologies understands the evolution of technology and accepts it as an integral part of future businesses. Our journey started sixteen years ago and our passion for technology has created a positive impact. From what started as a small team, we have grown to a team of 350 employees globally.\n\nA dozen years in business, never lost a client, 350+ technology professional on board, more than 100 client partnerships, do we have to say more?\n\nTentacle Technologies was founded in November 2001 with humble beginnings. Headquartered in Malaysia, today we operate in countries like Singapore, India and the Philippines. Our core services are Business Consulting, Software Development, Quality Assurance & IT solutions in Digital Transformation. We are techies with the right techniques to revamp businesses!\n\nUnlike most of the tech companies that have been around since 2000’s, Tentacle Technologies understands the evolution of technology and accepts it as an integral part of future businesses. Our journey started sixteen years ago and our passion for technology has created a positive impact. From what started as a small team, we have grown to a team of 350 employees globally.\n\nA dozen years in business, never lost a client, 350+ technology professional on board, more than 100 client partnerships, do we have to say more?\n\nTentacle Technologies was founded in November 2001 with humble beginnings. Headquartered in Malaysia, today we operate in countries like Singapore, India and the Philippines. Our core services are Business Consulting, Software Development, Quality Assurance & IT solutions in Digital Transformation. We are techies with the right techniques to revamp businesses!\n\nUnlike most of the tech companies that have been around since 2000’s, Tentacle Technologies understands the evolution of technology and accepts it as an integral part of future businesses. Our journey started sixteen years ago and our passion for technology has created a positive impact. From what started as a small team, we have grown to a team of 350 employees globally.\n\nA dozen years in business, never lost a client, 350+ technology professional on board, more than 100 client partnerships, do we have to say more?",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-engineer--bandar-baru-bangi--ecb70bb1bb7053a1608b90acc80f2afa9?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-69ef1ebbf54eb4e1fc40ef5274355862?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "InfoLokerUpdate",
+          "link": "https://kandidatrayaasri.profesipro.web.id/?jobs=en-job-automation-engineer-1780001454622&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-tentacle-tech-bandar-baru-bangi--techmap_my_55039875588?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Hebatpandai.karirinti.web.id",
+          "link": "https://hebatpandai.karirinti.web.id/?jobs=en-job-automation-engineer-1780001454622&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobcube",
+          "link": "https://jobcube.my/jbi/fbec0a9f4e381d9bd3240d050df18cba?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Sentratugasnasional.tepattalent.web.id",
+          "link": "https://sentratugasnasional.tepattalent.web.id/?jobs=en-job-automation-engineer-1780001454622&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiVGVudGFjbGUgVGVjaCIsImh0aWRvY2lkIjoiN3FrbXB2VHQ5S0FIdjVITUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWWt0QlRYSkdWVGgxWW1zeVRYaEtiblZZZVhJeGNHVkNXVGRaVUhKeVVrZHZRVkJ6WTI1VlZrVTBRVTh5VmtRMGRYSmpiazlMUXpaVmQyRnFRV0pCU1cxbFVFTjZOVk5MU1ZsNmFHcExSbkZVVFhSWFVrdHNUMHR3WkhKcVpWRnZMVmhNT0U1dVFtdzJZWHA0WjNCR1NucFJjR2d6VTJKU2MyTndjVXRzVGtsYWJrSlRWVEFTRjNBek1GZGhOWEZGUmpocFp6Vk9iMUJ2WDNKTWQxRXdHaUpCU0U0d1JUZElNRzFqT1daTWNYZzRkVmd4Y0MxNmMzVTVabmxsVkRCTVVFUlIiLCJmY3YiOiIzIiwiZmNfaWQiOiI3cWttcHZUdDlLQUh2NUhNQUFBQUFBPT0ifQ=="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxXWGRyV0dWSmJGcGxZMDEzY21ONGMyRjNjSGgwV1RWSldVTm1Rbk5rUjI1ek4xWlBiME13TFd4RWJuVnBXbm8wV1dSdVdYcFVhalE1Ym1keWJUUmFUV00wY1Y5RVJIRk9NV0p1YTBnM1JVOUhaRVJHUmsxVWRqZFVTVE5HU0RGQlRFZFlZVTlDU0dZeGFrVm9kM3B2WkRsdWNYcGpMVU50VlZWT2QyOWlTRmg1VUUxaFJWQnhjVkJvZVRsRWRHZFRZMjkxZEc5RE56UTJWRlZSWXpOM1ZESjBUalowVGw5Qk1rVm9XRkpRWVVsd2FFOWpOMjkzTUZOQlJ6TjFlWGh5ZDNCb2EyRklTa2RCY2tSUU5scFFlSGw2T1VoTWFsSktXRGwxYTNkblJVWm5WM3BxUkRWVGJFcDBWMmhwVlVNMWEySmtlRWMzZVcwMVkzRm5lbFpCYkdWZlNXNVpOelZoVEdSQlExSjNWemhvUjB4d2IyTjNOMEUyZWkweVNqUXlXRjlFTTBod1h6UXpPRXR5WDBzMFpsZHlVRkZsYmpnd1kyWnNRekZSUmxrMGRIRkdRVEpqTWtkTVYySXhRMFpLVVhrelFqUlNRM0JyTldvdGF6VnpWSEV6YlZaS2JtZElZeTFhVDFCcVdFUTJkR3BRY0doVVkxcFFjSFJzTTJoS2RISnhhREJIYkZoWGJuZExORXMyUjE5aU9GOVZNMlpzUkc5NFJGRjZhR3haZUZGVlVUbDFWazFzTTBOSFQyOWxkemxsV1RkaVFXTktYM2RCTlhGTmJURlJNbEV5WTFaTFF6RnBiV2xCZFhWWU9UTmZjMnhUZVhSNVNHY1NGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkR2ExTnBTMVkxVlcxTVNXOXlWbEpTYTNWSmQzYzFjVzVoUkdWQiIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxXWGRyV0dWSmJGcGxZMDEzY21ONGMyRjNjSGgwV1RWSldVTm1Rbk5rUjI1ek4xWlBiME13TFd4RWJuVnBXbm8wV1dSdVdYcFVhalE1Ym1keWJUUmFUV00wY1Y5RVJIRk9NV0p1YTBnM1JVOUhaRVJHUmsxVWRqZFVTVE5HU0RGQlRFZFlZVTlDU0dZeGFrVm9kM3B2WkRsdWNYcGpMVU50VlZWT2QyOWlTRmg1VUUxaFJWQnhjVkJvZVRsRWRHZFRZMjkxZEc5RE56UTJWRlZSWXpOM1ZESjBUalowVGw5Qk1rVm9XRkpRWVVsd2FFOWpOMjkzTUZOQlJ6TjFlWGh5ZDNCb2EyRklTa2RCY2tSUU5scFFlSGw2T1VoTWFsSktXRGwxYTNkblJVWm5WM3BxUkRWVGJFcDBWMmhwVlVNMWEySmtlRWMzZVcwMVkzRm5lbFpCYkdWZlNXNVpOelZoVEdSQlExSjNWemhvUjB4d2IyTjNOMEUyZWkweVNqUXlXRjlFTTBod1h6UXpPRXR5WDBzMFpsZHlVRkZsYmpnd1kyWnNRekZSUmxrMGRIRkdRVEpqTWtkTVYySXhRMFpLVVhrelFqUlNRM0JyTldvdGF6VnpWSEV6YlZaS2JtZElZeTFhVDFCcVdFUTJkR3BRY0doVVkxcFFjSFJzTTJoS2RISnhhREJIYkZoWGJuZExORXMyUjE5aU9GOVZNMlpzUkc5NFJGRjZhR3haZUZGVlVUbDFWazFzTTBOSFQyOWxkemxsV1RkaVFXTktYM2RCTlhGTmJURlJNbEV5WTFaTFF6RnBiV2xCZFhWWU9UTmZjMnhUZVhSNVNHY1NGM0F6TUZkaE5YRkZSamhwWnpWT2IxQnZYM0pNZDFFd0dpSkJTRTR3UlRkR2ExTnBTMVkxVlcxTVNXOXlWbEpTYTNWSmQzYzFjVzVoUkdWQiIsImZjdiI6IjMifQ%3D%3D&q=ETL+developer"
+  }
+}
