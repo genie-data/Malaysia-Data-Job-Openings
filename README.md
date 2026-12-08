@@ -37,10 +37,11 @@ Databricks Free Edition (workspace.jobs schema)
   bronze   bronze_raw          Auto Loader, one row per API response file, raw JSON kept as text
   silver   silver_postings     one row per posting version (SCD2), stable key, typed and cleaned
   gold     dim_posting, dim_tool, posting_tools, agg_*   labels, quality flags, dashboard tables
+  ops      pipeline_runs       one row per Job run: layer sizes, latest fetch date, freshness
 
 Databricks Job malaysia-data-jobs-pipeline (daily, 11:00 MYT, from a prod Git folder of main)
   sync_raw → bronze → silver ─┬→ gold_postings ─┐
-                              └→ gold_tools ────┴→ gold_aggregates
+                              └→ gold_tools ────┴→ gold_aggregates → run_log
 ```
 
 **ELT, not ETL:** data is loaded raw first and transformed inside the platform. Bronze keeps every API response unchanged; all interpretation happens in silver and gold, so any rule can be changed and the history replayed from bronze.
@@ -61,6 +62,7 @@ bronze/                       00_sync_raw (Git pull + Volume sync), bronze_layer
 silver/                       silver_postings, silver_checks + design notes (silver_README.md)
 gold/                         gold_postings, gold_tools, gold_aggregates, gold_checks,
                               Exploration_titles + design notes (gold_README.md)
+ops/                          run_log (appends one row per Job run to pipeline_runs)
 
 *_checks notebooks (and Exploration_titles) are run by hand; they are not part of the Job.
 ```
@@ -203,6 +205,7 @@ The Job `malaysia-data-jobs-pipeline` runs these notebooks on serverless compute
 2. `bronze/bronze_layer`: Auto Loader into `bronze_raw` (+ assertions).
 3. `silver/silver_postings`: merges only new fetch dates; exits early if none (+ assertions).
 4. `gold/`: `gold_postings` and `gold_tools`, then `gold_aggregates` (+ assertions).
+5. `ops/run_log`: appends one row to `pipeline_runs`, then fails the run if the newest fetch is more than 5 days old (the GitHub fetch has stopped).
 
 On days without a new fetch, silver exits with "no new data" and gold is rebuilt from unchanged silver, so a re-run is always safe. To run by hand, run the notebooks in the order above.
 
@@ -227,7 +230,8 @@ Checks/exploration notebooks (`*_checks`) are run by hand and are not part of th
   - ✅ Make silver parse only new bronze data (early exit when there is none).
   - ✅ Assertions in every layer, checks split into `*_checks` notebooks.
   - ✅ A Databricks Job: sync → bronze → silver → gold, daily at 11:00 MYT, with failure emails.
-  - A small health dashboard: run status, row counts per layer, latest fetch date, new postings per batch.
+  - ✅ Run log (`ops/run_log` → `pipeline_runs`) with a data-freshness check.
+  - A small health dashboard on `pipeline_runs`: last successful run, row counts per layer, latest fetch date, new postings per batch.
 - **Phase 5:** the analytical dashboard, plus a written summary of findings.
 - **Later:**
   - Description-based role scoring for `unclear` titles.
