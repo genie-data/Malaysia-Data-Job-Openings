@@ -18,7 +18,7 @@ The point of the project is twofold: produce an honest picture of the Malaysian 
 | 1 | Databricks workspace, Git folder, bronze via Auto Loader | ✅ Done |
 | 2 | Silver: parsing, deduplication, SCD2 history with MERGE | ✅ Done |
 | 3 | Gold: tool vocabulary, role and seniority labels, aggregates | ✅ Done |
-| 4 | Databricks Job running bronze → silver → gold end to end, plus a pipeline-health dashboard | ⏳ In progress (notebooks Job-ready) |
+| 4 | Databricks Job running bronze → silver → gold end to end, plus a pipeline-health dashboard | ⏳ In progress (Job scheduled daily; health dashboard next) |
 | 5 | Analytical dashboard + written findings | Planned |
 
 Data so far: 3 fetches (25 Nov – 1 Dec 2026), **556 raw listings → 379 distinct postings → 340 distinct jobs**.
@@ -37,6 +37,11 @@ Databricks Free Edition (workspace.jobs schema)
   bronze   bronze_raw          Auto Loader, one row per API response file, raw JSON kept as text
   silver   silver_postings     one row per posting version (SCD2), stable key, typed and cleaned
   gold     dim_posting, dim_tool, posting_tools, agg_*   labels, quality flags, dashboard tables
+  ops      pipeline_runs       one row per Job run: layer sizes, latest fetch date, freshness
+
+Databricks Job malaysia-data-jobs-pipeline (daily, 11:00 MYT, from a prod Git folder of main)
+  sync_raw → bronze → silver ─┬→ gold_postings ─┐
+                              └→ gold_tools ────┴→ gold_aggregates → run_log
 ```
 
 **ELT, not ETL:** data is loaded raw first and transformed inside the platform. Bronze keeps every API response unchanged; all interpretation happens in silver and gold, so any rule can be changed and the history replayed from bronze.
@@ -57,6 +62,7 @@ bronze/                       00_sync_raw (Git pull + Volume sync), bronze_layer
 silver/                       silver_postings, silver_checks + design notes (silver_README.md)
 gold/                         gold_postings, gold_tools, gold_aggregates, gold_checks,
                               Exploration_titles + design notes (gold_README.md)
+ops/                          run_log (appends one row per Job run to pipeline_runs)
 
 *_checks notebooks (and Exploration_titles) are run by hand; they are not part of the Job.
 ```
@@ -88,7 +94,7 @@ The final design is the result of several course corrections. Each one came from
 
 **Initial plan:** a scraper → DuckDB or Postgres → dbt for transforms → Dagster for orchestration.
 
-**Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and Databricks Jobs will handle scheduling.
+**Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and a Databricks Job handles scheduling.
 
 **Why:** fewer tools to learn and maintain in under 5 hours a week, and deeper hands-on experience with Spark and Databricks, which appear in many Malaysian DE job ads (see findings). Postgres, DuckDB, dbt and Dagster were dropped.
 
@@ -191,12 +197,17 @@ New files appear under `data/raw/<today>/`.
 2. Allow the workflow to push commits (Settings → Actions → General → Workflow permissions → Read and write).
 3. `.github/workflows/fetch.yml` runs every 3 days at 09:00 MYT. It can also be triggered manually from the Actions tab.
 
-### 3. Databricks (currently run by hand; Phase 4 automates it)
+### 3. Databricks Job (daily, 11:00 MYT)
+
+The Job `malaysia-data-jobs-pipeline` runs these notebooks on serverless compute, from a separate "prod" Git folder of this repo so edits in the dev folder never affect it. Its first task pulls that folder, so whatever is pushed to `main` runs on the next scheduled run. Max concurrent runs is 1 (no two runs merging into silver at once), and a failed run sends an email.
 
 1. `bronze/00_sync_raw`: pulls this Git folder and copies new date folders into the Volume.
 2. `bronze/bronze_layer`: Auto Loader into `bronze_raw` (+ assertions).
 3. `silver/silver_postings`: merges only new fetch dates; exits early if none (+ assertions).
 4. `gold/`: `gold_postings` and `gold_tools`, then `gold_aggregates` (+ assertions).
+5. `ops/run_log`: appends one row to `pipeline_runs`, then fails the run if the newest fetch is more than 5 days old (the GitHub fetch has stopped).
+
+On days without a new fetch, silver exits with "no new data" and gold is rebuilt from unchanged silver, so a re-run is always safe. To run by hand, run the notebooks in the order above.
 
 Checks/exploration notebooks (`*_checks`) are run by hand and are not part of the Job.
 
@@ -210,7 +221,7 @@ Checks/exploration notebooks (`*_checks`) are run by hand and are not part of th
 - **Rule-based labels.** Role labels are not yet checked against a hand-labelled sample.
 - **Deduplication.** Some title variants of the same job are not merged.
 - **Trends.** Monthly trends need several months of data before they mean anything.
-- **Not scheduled yet.** `bronze/00_sync_raw` automates copying raw files into Databricks, but the pipeline still runs when started by hand until the Phase 4 Job is set up.
+- **No staging environment.** The Job runs whatever is on `main`; the assertions in each layer are the only guard against a bad push.
 
 ## Roadmap
 
@@ -218,8 +229,9 @@ Checks/exploration notebooks (`*_checks`) are run by hand and are not part of th
   - ✅ Automate the raw-file upload (`bronze/00_sync_raw`).
   - ✅ Make silver parse only new bronze data (early exit when there is none).
   - ✅ Assertions in every layer, checks split into `*_checks` notebooks.
-  - A Databricks Job: sync → bronze → silver → gold, on a schedule.
-  - A small health dashboard: run status, row counts per layer, latest fetch date, new postings per batch.
+  - ✅ A Databricks Job: sync → bronze → silver → gold, daily at 11:00 MYT, with failure emails.
+  - ✅ Run log (`ops/run_log` → `pipeline_runs`) with a data-freshness check.
+  - A small health dashboard on `pipeline_runs`: last successful run, row counts per layer, latest fetch date, new postings per batch.
 - **Phase 5:** the analytical dashboard, plus a written summary of findings.
 - **Later:**
   - Description-based role scoring for `unclear` titles.
