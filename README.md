@@ -6,7 +6,7 @@ An ELT pipeline that collects Malaysian data job postings over time to answer on
 
 It covers all data roles (data engineer, analyst, scientist, analytics engineer, BI developer, ML engineer), not just one, and keeps the history of every posting so trends can be measured as data accumulates. A [data engineer deep dive](#data-engineer-deep-dive) looks at junior openings, pay, the core stack and which skills are rising or falling.
 
-The point of the project is twofold: produce an honest picture of the Malaysian data job market, and get hands-on with a real Databricks lakehouse (Spark, Delta Lake, Unity Catalog, Auto Loader, MERGE, Jobs).
+Ingestion runs in GitHub Actions; processing is a medallion lakehouse on Databricks (Auto Loader, Delta Lake, SCD2 `MERGE`, Unity Catalog) orchestrated by a daily Databricks Job. Every number in the findings can be traced back to a raw API response kept in git, and the whole lakehouse can be rebuilt by replaying it.
 
 ---
 
@@ -27,25 +27,40 @@ Data so far: 5 fetches (25 Nov – 7 Dec 2026), **895 raw listings → 543 disti
 
 ## Architecture
 
+```mermaid
+flowchart TB
+    subgraph GH["GitHub"]
+        A["GitHub Actions<br/>every 3 days, 09:00 MYT"] --> B["ingestion/fetch_jobs.py<br/>SerpApi Google Jobs, max 24 calls"]
+        B --> C[("data/raw/YYYY-MM-DD/*.json<br/>committed to git")]
+    end
+
+    subgraph JOB["Databricks Job: daily 11:00 MYT, serverless, runs from a prod Git folder"]
+        D["sync_raw<br/>pull Git folder, copy new dates"] --> E[("Volume<br/>/Volumes/workspace/jobs/raw")]
+        E --> F["bronze_layer<br/>Auto Loader, availableNow"] --> G[("bronze_raw")]
+        G --> H["silver_postings<br/>parse, dedupe, SCD2 MERGE"] --> I[("silver_postings")]
+        I --> J["gold_postings<br/>roles, seniority, quality flags"] --> L[("dim_posting")]
+        I --> K["gold_tools<br/>tool regexes from config/"] --> M[("dim_tool<br/>posting_tools")]
+        L --> N["gold_aggregates<br/>+ consistency checks"]
+        M --> N
+        N --> O[("agg_* tables")]
+        O --> P["run_log<br/>freshness check"] --> Q[("pipeline_runs")]
+    end
+
+    C -. Git folder pull .-> D
+    JOB -. any task fails .-> X["Failure email"]
+    O --> R["gold/findings_charts<br/>run by hand"] --> S["docs/charts/*.png<br/>shown in this README"]
 ```
-GitHub Actions (every 3 days, 09:00 MYT)
-  └─ ingestion/fetch_jobs.py ── SerpApi Google Jobs API (location: Malaysia)
-       └─ raw JSON committed to git: data/raw/YYYY-MM-DD/<term>_page_<N>.json   ← source of truth / backup
-            └─ copied into a Unity Catalog Volume (/Volumes/workspace/jobs/raw/<date>/)
 
-Databricks Free Edition (workspace.jobs schema)
-  bronze   bronze_raw          Auto Loader, one row per API response file, raw JSON kept as text
-  silver   silver_postings     one row per posting version (SCD2), stable key, typed and cleaned
-  gold     dim_posting, dim_tool, posting_tools, agg_*   labels, quality flags, aggregate tables
-  ops      pipeline_runs       one row per Job run: layer sizes, latest fetch date, freshness
+| Layer | Table | Grain | How it's built |
+|---|---|---|---|
+| Bronze | `bronze_raw` | One row per API response file, JSON kept as text | Auto Loader, append-only, checkpointed |
+| Silver | `silver_postings` | One row per **version** of a posting (SCD2), keyed on `htidocid` | `MERGE`, one fetch date at a time, only new dates |
+| Gold | `dim_posting` | One row per current posting, with role, seniority, `job_key` and quality flags | Rebuilt every run |
+| Gold | `dim_tool`, `posting_tools` | Tool vocabulary; one row per posting × tool mentioned | Rebuilt every run |
+| Gold | `agg_roles`, `agg_tools`, `agg_tools_by_role`, `agg_ecosystem`, `agg_tools_by_month` | Distinct jobs per role/seniority, tool shares overall, by role, by vendor and by month | Rebuilt every run |
+| Ops | `pipeline_runs` | One row per Job run: layer sizes, latest fetch date, data age | Appended by `run_log` |
 
-Databricks Job malaysia-data-jobs-pipeline (daily, 11:00 MYT, from a prod Git folder of main)
-  sync_raw → bronze → silver ─┬→ gold_postings ─┐
-                              └→ gold_tools ────┴→ gold_aggregates → run_log
-
-By hand, from the dev Git folder
-  gold/findings_charts → docs/charts/*.png → shown in this README
-```
+All tables live in the Unity Catalog schema `workspace.jobs`. Every task ends with assertions, so a broken layer fails the run instead of passing bad data downstream.
 
 **ELT, not ETL:** data is loaded raw first and transformed inside the platform. Bronze keeps every API response unchanged; all interpretation happens in silver and gold, so any rule can be changed and the history replayed from bronze.
 
@@ -116,18 +131,47 @@ Based on 465 distinct jobs from 5 fetches (25 Nov – 7 Dec 2026), 320 of them w
 
 ---
 
-## Constraints
+## Constraints, trade-offs and risks
 
-The design is shaped by these limits:
+### Problems and workarounds
 
-| Constraint | Effect on the design |
+| Problem | Workaround |
 |---|---|
-| **SerpApi free tier: 250 searches/month** | Hard cap of 25 API calls per run; runs every 3 days on days 1–28 (10 runs/month) |
-| **Databricks Free Edition** | Restricted outbound internet, so the fetch runs *outside* Databricks. Inactive accounts may be deleted, so raw data is also kept in git. Dashboards need a workspace login, so findings are published as PNG charts |
-| **Serverless compute only** | No cluster tuning; ANSI SQL mode is on (casting `""` to int raises an error rather than returning null, so code guards against it) |
-| **Under 5 hours a week** | Fewer tools, small phases, deferred "nice to have" work (see [On hold](#on-hold)) |
-| **Learning-focused** | Each layer is built and verified step by step, with exploration notebooks kept as evidence |
-| **Windows + PowerShell, VS Code** | Local development setup |
+| SerpApi free tier allows 250 searches a month | At most 24 calls per run, on days 1, 4, … 28 only: 10 runs × 24 = 240 calls a month |
+| Databricks Free Edition restricts outbound internet, so it can't call the API | The fetch runs in GitHub Actions and commits raw JSON to git; Databricks reads it through a Git folder |
+| Nothing pushes files from GitHub into Databricks | `bronze/00_sync_raw` pulls the Git folder through the Databricks SDK and copies new date folders into a Volume |
+| Free Edition workspaces can be deleted when inactive | Git holds every raw response and all code; the lakehouse can be rebuilt by replaying bronze |
+| SerpApi's `job_id` changes on every fetch | Silver decodes it and keys postings on the stable `htidocid` inside ([decision 4](#4-posting-key-job_id-turned-out-to-be-unstable)) |
+| Aggregator boards supply ~500-character summaries without requirements | `has_full_description`; tool percentages use full-description jobs only ([decision 7](#7-about-a-third-of-descriptions-are-summaries)) |
+| Serverless compute runs with ANSI SQL mode on | Casts are guarded (casting `""` to int raises an error instead of returning null) |
+| Free Edition dashboards need a workspace login | Findings are published as PNG charts in the repo ([decision 11](#11-findings-as-charts-in-the-repo-not-a-databricks-dashboard)) |
+| Editing notebooks in the folder the Job runs from could block its automatic pull | The Job runs from a separate prod Git folder that is never edited; changes go through `main` |
+
+### Trade-offs
+
+| Choice | Gained | Given up |
+|---|---|---|
+| One platform (Databricks) instead of dbt + an orchestrator + a warehouse | Storage, compute, governance and scheduling in one place, no glue between tools | dbt-style tests, docs and lineage; portability to other platforms |
+| Fetch every 3 days, days 1–28 only | Stays inside the free quota | Gaps of 1–4 days; days 29–31 are never fetched; very short-lived postings can be missed |
+| Raw JSON in git | Free, versioned, reproducible backup | The repo grows by about 1.2 MB per fetch (~180 MB a year); git isn't built for data |
+| Regex tool vocabulary instead of an LLM | Transparent, repeatable, free | Unlisted tools are invisible; short names (`R`, `SAS`) need false-positive care |
+| Roles from title rules | About 95% labelled with simple, auditable rules | Misleading titles are mislabelled; ~5% stay `unclear` |
+| SCD2 hash on company, title, location and description only | No false "changes" from job-board metadata noise | An edit to salary or schedule alone doesn't create a new version |
+| Gold rebuilt in full every run | Always consistent with silver, simple to reason about | Cost grows with the data (negligible at this size) |
+| Daily Job although fetches are every 3 days | A late fetch is picked up the next day; freshness is checked daily | Two runs in three find no new data and only rebuild gold |
+| No staging environment | Simple: one branch, one prod folder | A bad push runs on the next schedule; the per-layer assertions are the guard |
+| Charts drawn by hand | Nothing writes into the prod folder | Published findings can lag the data |
+
+### Known risks
+
+| Risk | Impact | Mitigation |
+|---|---|---|
+| SerpApi key expires, quota runs out or the API changes | Fetch stops | GitHub emails on a failed workflow; `run_log` fails the Job once the newest fetch is more than 5 days old |
+| GitHub disables the scheduled workflow (it does this for repos with no activity for 60 days) | Fetch stops silently | Same 5-day freshness check; re-enable from the Actions tab |
+| The API response shape changes | Silver parses fields as null | Auto Loader routes unexpected fields to `_rescued_data`, and a bronze assertion fails the Job; raw files are kept for replay |
+| The Free Edition workspace is deleted | Lakehouse lost | Rebuild from git: raw data, notebooks and config are all versioned, and the Job setup is documented below |
+| `htidocid` collision (about 1 in 300 IDs) | Two jobs merged into one posting | Documented in the silver notes; small effect on counts |
+| A bad commit to `main` | The next scheduled run fails or writes wrong data | Assertions in every layer stop the run; failure email; gold is rebuilt from silver on the next good run |
 
 ---
 
@@ -141,7 +185,7 @@ The final design is the result of several course corrections. Each one came from
 
 **Changed to:** Databricks as the single platform. Delta Lake is the storage layer, Spark handles the transforms, and a Databricks Job handles scheduling.
 
-**Why:** fewer tools to learn and maintain in under 5 hours a week, and deeper hands-on experience with Spark and Databricks, which appear in many Malaysian DE job ads (see findings). Postgres, DuckDB, dbt and Dagster were dropped.
+**Why:** one platform covers storage (Delta Lake), compute (Spark), governance (Unity Catalog) and scheduling (Jobs), so there are fewer moving parts and no glue code between tools. Spark and Databricks also appear in about a third of Malaysian data engineer ads (see [findings](#data-engineer-deep-dive)). Postgres, DuckDB, dbt and Dagster were dropped.
 
 ### 2. Source: Google Jobs via SerpApi, fetched outside Databricks
 
@@ -271,7 +315,6 @@ Checks/exploration notebooks (`*_checks`) are run by hand and are not part of th
 - **Levels and pay are heuristics.** Years of experience and salaries are read from text with regexes. Only about a third of data engineer ads show a salary, and no entry-level one does yet.
 - **Trends.** The window is two weeks. The rising/falling test treats every job as independent, so a few employers posting many similar ads can look like a market shift.
 - **Deduplication.** Some title variants of the same job are not merged.
-- **No staging environment.** The Job runs whatever is on `main`; the assertions in each layer are the only guard against a bad push.
 
 ---
 
