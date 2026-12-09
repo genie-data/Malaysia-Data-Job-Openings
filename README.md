@@ -1,5 +1,15 @@
 # Malaysia Data Jobs ELT
 
+**TL;DR**
+- **Question:** which tools, platforms and clouds do Malaysian employers ask for in data jobs, and how does that differ by role and seniority?
+- **Stack:** SerpApi + GitHub Actions → Databricks lakehouse (Auto Loader, Delta Lake, SCD2 `MERGE`, Unity Catalog), run daily as a Databricks Job with assertions in every layer and failure alerts.
+- **Headline:** across 465 jobs, SQL (68%) and Python (58%) are the baseline and the market is Microsoft-centred (Power BI 37% vs Tableau 20%, Azure 23% vs AWS 16%); only 12% of data engineer jobs are open to juniors.
+- **Read more:** [Architecture](#architecture) · [Findings](#findings) · [Data engineer deep dive](#data-engineer-deep-dive) · [Trade-offs and risks](#constraints-trade-offs-and-risks)
+
+<img src="docs/charts/top_tools.png" alt="Most-requested tools in Malaysian data job ads" width="640">
+
+---
+
 An ELT pipeline that collects Malaysian data job postings over time to answer one question:
 
 > **Which data platforms, cloud services and tools are Malaysian companies hiring for, and how does that differ by role and seniority?**
