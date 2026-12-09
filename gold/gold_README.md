@@ -10,7 +10,7 @@ Gold is fully derived from silver and rebuilt on every run (`mode("overwrite")`)
 |---|---|
 | `gold_postings` | `dim_posting`: one row per posting, with role family, seniority, quality flags and lifecycle dates |
 | `gold_tools` | `dim_tool` (from `config/tools.yaml`) and `posting_tools` (which tools each posting mentions) |
-| `gold_aggregates` | The `agg_*` tables the dashboard reads, then assertions that fail the run if gold doesn't match silver |
+| `gold_aggregates` | The `agg_*` tables the findings charts read, then assertions that fail the run if gold doesn't match silver |
 
 Run by hand, not part of the Job: `gold_checks` (dim_posting and tool-coverage checks, data-quality exploration) `Exploration_titles` (how the title and tool rules were drafted), and `findings_charts` (draws the findings as PNGs into `docs/charts/` for the README, plus a data engineer deep dive: junior-friendliness, pay by seniority, core stack, rising/falling skills, locations; run it from the dev Git folder, not prod).
 
@@ -64,26 +64,17 @@ Each tool's regex is run against the lower-cased title and description (`crossJo
 - **Tool percentages use only full-description jobs as the denominator.** Using all postings would understate every tool by roughly a third.
 - Role counts use all kept postings, since a summary still has a usable title.
 
-**2. Reposts (about 6% of listings).** The same job is often listed several times: by recruitment agencies, on several boards, or in several cities. One employer listed one job in five cities.
+**2. Reposts (about 11% of kept listings).** The same job is often listed several times: by recruitment agencies, on several boards, or in several cities. One employer listed one job in five cities.
 - `job_key` = hash of normalised company + title (lower-cased, punctuation collapsed). Location is deliberately left out, because the same job is often listed under different cities.
-- All aggregates count **distinct jobs** (`job_key`), not listings: 363 kept listings → 340 jobs.
+- All aggregates count **distinct jobs** (`job_key`), not listings: 522 kept listings → 465 jobs (as of 7 Dec 2026).
 
 **3. Spam sources.** A few listings come from South African template sites and a recruiter post with no content. They are excluded through `config/source_filters.yaml` (`exclude_reason = spam_source`).
 
 `dim_posting.exclude_reason` records why a posting was excluded (`spam_source`, `non_data`); NULL means it is kept. All aggregates use kept postings only.
 
-## Early findings (3 batches, 25 Nov – 1 Dec 2026)
+## Findings
 
-Based on 340 jobs, of which 229 have full descriptions. Early numbers that will move as data accumulates.
-
-- **SQL (68%) and Python (59%)** are the baseline for almost every data role.
-- **The market is Microsoft-centred.** Microsoft tools appear in about half of all jobs and in about three quarters of data analyst jobs. Power BI (37%) is well ahead of Tableau (21%), and Azure (22%) is ahead of AWS (15%) and GCP (10%).
-- **Databricks (15%) leads the data platforms,** ahead of Snowflake (10%). Microsoft Fabric is already level with BigQuery (7%).
-- **Spark (21%) dominates processing.** Azure Data Factory, Kafka, Airflow and dbt sit around 7–8% each.
-- **GenAI is the top ML skill:** LLM/GenAI appears in 14% of all jobs and about 40% of data scientist jobs, ahead of scikit-learn and TensorFlow.
-- **Roles look different from each other.** Data analysts: Power BI, Excel, SQL. Data engineers: SQL, Python, Azure, Spark, AWS. Data scientists: Python, SQL, GenAI, scikit-learn.
-- **"Analytics engineer" titles look like data engineering.** They mention Spark and Databricks *more* often than data engineer titles do, and dbt is not in their top 5.
-- **Entry-level roles are scarce.** Where seniority is stated, senior titles outnumber intern/junior roughly 4 to 1, and only about 6% of data engineer jobs are labelled intern or junior.
+The current findings and charts live in one place, the main README's [Findings](../README.md#findings) section, so the numbers can't drift apart. `findings_charts` draws them from the tables above; re-run it to refresh.
 
 ## Known limitations
 
@@ -95,7 +86,9 @@ Based on 340 jobs, of which 229 have full descriptions. Early numbers that will 
 - **Location.** At least one non-Malaysian job was listed with a Malaysian location and couldn't be filtered.
 - **Trends.** Monthly trends need at least 3–6 months of data before they mean anything.
 
-## Planned
+## On hold
 
+See [On hold](../README.md#on-hold) in the main README. For gold specifically:
 - Description-based role scoring for `unclear` titles: tool signal weights plus responsibility phrases.
 - Hand-label about 50 postings (oversampling analytics engineers) and report how often the title rules agree.
+- Move salary and years-of-experience parsing from `findings_charts` into `dim_posting`.
