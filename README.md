@@ -61,10 +61,12 @@ bronze/                       00_sync_raw (Git pull + Volume sync), bronze_layer
                               bronze_checks + design notes (bronze_README.md)
 silver/                       silver_postings, silver_checks + design notes (silver_README.md)
 gold/                         gold_postings, gold_tools, gold_aggregates, gold_checks,
-                              Exploration_titles + design notes (gold_README.md)
-ops/                          run_log (appends one row per Job run to pipeline_runs)
+                              Exploration_titles, findings_charts + design notes (gold_README.md)
+docs/charts/                  findings charts (PNG), drawn by gold/findings_charts
+ops/                          run_log (appends one row per Job run to pipeline_runs),
+                              pipeline_health_dashboard.sql (dashboard datasets)
 
-*_checks notebooks (and Exploration_titles) are run by hand; they are not part of the Job.
+*_checks notebooks, Exploration_titles and findings_charts are run by hand; they are not part of the Job.
 ```
 
 Layer-specific design notes: [`bronze/bronze_README.md`](bronze/bronze_README.md) · [`silver/silver_README.md`](silver/silver_README.md) · [`gold/gold_README.md`](gold/gold_README.md)
