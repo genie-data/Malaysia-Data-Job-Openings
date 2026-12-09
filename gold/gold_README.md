@@ -12,7 +12,7 @@ Gold is fully derived from silver and rebuilt on every run (`mode("overwrite")`)
 | `gold_tools` | `dim_tool` (from `config/tools.yaml`) and `posting_tools` (which tools each posting mentions) |
 | `gold_aggregates` | The `agg_*` tables the dashboard reads, then assertions that fail the run if gold doesn't match silver |
 
-Run by hand, not part of the Job: `gold_checks` (dim_posting and tool-coverage checks, data-quality exploration) `Exploration_titles` (how the title and tool rules were drafted), and `findings_charts` (draws the findings as PNGs into `docs/charts/` for the README; run it from the dev Git folder, not prod).
+Run by hand, not part of the Job: `gold_checks` (dim_posting and tool-coverage checks, data-quality exploration) `Exploration_titles` (how the title and tool rules were drafted), and `findings_charts` (draws the findings as PNGs into `docs/charts/` for the README, plus a data engineer deep dive: junior-friendliness, pay by seniority, core stack, rising/falling skills, locations; run it from the dev Git folder, not prod).
 
 ## Configuration (`config/`)
 
