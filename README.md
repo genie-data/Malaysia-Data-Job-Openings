@@ -91,6 +91,7 @@ silver/                       silver_postings, silver_checks + design notes (sil
 gold/                         gold_postings, gold_tools, gold_aggregates, gold_checks,
                               Exploration_titles, findings_charts + design notes (gold_README.md)
 docs/charts/                  findings charts (PNG), drawn by gold/findings_charts
+tests/                        pytest: config sanity checks and API-budget check (no Spark needed)
 ops/                          run_log (appends one row per Job run to pipeline_runs),
                               pipeline_health_dashboard.sql (dashboard queries, on hold)
 
@@ -308,7 +309,16 @@ On days without a new fetch, silver exits with "no new data" and gold is rebuilt
 
 Checks/exploration notebooks (`*_checks`) are run by hand and are not part of the Job.
 
-### 4. Findings charts (by hand)
+### 4. Tests (local)
+
+```powershell
+pip install -r requirements-dev.txt
+pytest -v
+```
+
+`tests/test_config.py` checks the files in `config/` (every regex compiles, is lower-case and can't match empty text; tool names are unique; categories are valid) and that the fetch schedule × calls per run stays within SerpApi's 250 searches a month. No Spark or network needed.
+
+### 5. Findings charts (by hand)
 
 1. In the **dev** Git folder (never prod), Pull, then open `gold/findings_charts` and **Run all**.
 2. Commit and push the changed PNGs in `docs/charts/` from the Git dialog.
