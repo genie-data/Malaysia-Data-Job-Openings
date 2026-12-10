@@ -1,0 +1,503 @@
+{
+  "search_metadata": {
+    "id": "6b1ac08546ce6704928b793c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/4hIGVlvByH4ePkWD594iWNszhVs1FNDL1jWrxS5KGiU/6b1ac08546ce6704928b793c.json",
+    "markdown_endpoint": "https://serpapi.com/searches/4hIGVlvByH4ePkWD594iWNszhVs1FNDL1jWrxS5KGiU/6b1ac08546ce6704928b793c.md",
+    "created_at": "2026-12-10 15:08:53 UTC",
+    "processed_at": "2026-12-10 15:08:53 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=data+engineer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/4hIGVlvByH4ePkWD594iWNszhVs1FNDL1jWrxS5KGiU/6b1ac08546ce6704928b793c.html",
+    "total_time_taken": 2.72
+  },
+  "search_parameters": {
+    "q": "data engineer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rI9HZdDNAlVi8HcyisTGTlfSfQMhm8_vpuMbVpUDtaYzGndWsEZLYcRsDs1fkwXw4Mf1Ud_Gk9b500AdDzEhtakOkLQqPQIOb9ya1yEDj63oHIE_QTt2rBjPxA3wXI0_X0Gb3tw",
+        "q": "data engineer remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rI9HZdDNAlVi8HcyisTGTlfSfQMhm8_vpuMbVpUDtaYzGndWsEZLYcRsDs1fkwXw4Mf1Ud_Gk9b500AdDzEhtakOkLQqPQIOb9ya1yEDj63oHIE_QTt2rBjPxA3wXI0_X0Gb3tw&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQxKsJKAB6BAgaEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXVsO72cxXwCL7F7T_EZs3rI9HZdDNAlVi8HcyisTGTlfSfQMhm8_vpuMbVpUDtaYzGndWsEZLYcRsDs1fkwXw4Mf1Ud_Gk9b500AdDzEhtakOkLQqPQIOb9ya1yEDj63oHIE_QTt2rBjPxA3wXI0_X0Gb3tw"
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55XmHsbWxuaTSbpx581coKxOJ1lWlW37EkYzdf9i5hhLLqQtG_gTi5D_J0zWpgaBZbBNNtSxywTFporxUzo42eqrOubwOsKe0QaJKRcuzhO-2HEaoR5tw79CxFwGmwX3eGgZOPTzcJyTwXbZcb-VRceWWuNKL2d-O-jyT-YI2rtxrLK47UhKyU8c0KKqpv-pu7XCmtcEWF1c2aplMaMpICvH-3-ZzuILpuR4vsE6BhdXeNrwqHYXOLxYiD4xBmc971mCNFv-bB9Y9I6hKJp05K4Xrr7zqA",
+            "q": "data engineer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55XmHsbWxuaTSbpx581coKxOJ1lWlW37EkYzdf9i5hhLLqQtG_gTi5D_J0zWpgaBZbBNNtSxywTFporxUzo42eqrOubwOsKe0QaJKRcuzhO-2HEaoR5tw79CxFwGmwX3eGgZOPTzcJyTwXbZcb-VRceWWuNKL2d-O-jyT-YI2rtxrLK47UhKyU8c0KKqpv-pu7XCmtcEWF1c2aplMaMpICvH-3-ZzuILpuR4vsE6BhdXeNrwqHYXOLxYiD4xBmc971mCNFv-bB9Y9I6hKJp05K4Xrr7zqA&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55XmHsbWxuaTSbpx581coKxOJ1lWlW37EkYzdf9i5hhLLqQtG_gTi5D_J0zWpgaBZbBNNtSxywTFporxUzo42eqrOubwOsKe0QaJKRcuzhO-2HEaoR5tw79CxFwGmwX3eGgZOPTzcJyTwXbZcb-VRceWWuNKL2d-O-jyT-YI2rtxrLK47UhKyU8c0KKqpv-pu7XCmtcEWF1c2aplMaMpICvH-3-ZzuILpuR4vsE6BhdXeNrwqHYXOLxYiD4xBmc971mCNFv-bB9Y9I6hKJp05K4Xrr7zqA"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55W5pjkFDgoNg39LgsNjsd-ZDYPMZUSn54f9jaJ7rZzI1HMDzrncqqLUOFTPg1ywp6lCP7dqoM4mgZD4nt6_tKqViUJgAaKcuQpZ-j51rQLizkCsSECYH8wJXtOpJ1ufVCP3E6J5HWRauc6F2VY-RHd-rn0vuCE39DIS215ZoI3I80NlttXmtIoPbUJUZKhuXxHmILkk26eyS--E4oe5ROrwC4d42ONkouew00T0AI_IXvThZ2baG7RxbaUPn3SYwSNCDf2O4mTKjxzyGzcRM9_FWvdRuQ",
+            "q": "data engineer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55W5pjkFDgoNg39LgsNjsd-ZDYPMZUSn54f9jaJ7rZzI1HMDzrncqqLUOFTPg1ywp6lCP7dqoM4mgZD4nt6_tKqViUJgAaKcuQpZ-j51rQLizkCsSECYH8wJXtOpJ1ufVCP3E6J5HWRauc6F2VY-RHd-rn0vuCE39DIS215ZoI3I80NlttXmtIoPbUJUZKhuXxHmILkk26eyS--E4oe5ROrwC4d42ONkouew00T0AI_IXvThZ2baG7RxbaUPn3SYwSNCDf2O4mTKjxzyGzcRM9_FWvdRuQ&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXSJwEgZBRCHfaRKUvnPD4-bkqOv0qEPG5tjSJ1ELs55W5pjkFDgoNg39LgsNjsd-ZDYPMZUSn54f9jaJ7rZzI1HMDzrncqqLUOFTPg1ywp6lCP7dqoM4mgZD4nt6_tKqViUJgAaKcuQpZ-j51rQLizkCsSECYH8wJXtOpJ1ufVCP3E6J5HWRauc6F2VY-RHd-rn0vuCE39DIS215ZoI3I80NlttXmtIoPbUJUZKhuXxHmILkk26eyS--E4oe5ROrwC4d42ONkouew00T0AI_IXvThZ2baG7RxbaUPn3SYwSNCDf2O4mTKjxzyGzcRM9_FWvdRuQ"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFKfv7lKMTCx5xNhzJLvqjlGatmSZOXV81Y5L5OLGkqJBHLJow_i2caNCp_1wLDT11udodO-8dkcfDnAH4us-XjjoSSSbd6tL51RDgdn90CH4WEkOf5Xm6iEG6bUqTlOAxywTRVrLjmkr5HMAvySnBMfJG-perSCNZqR1NTCrcxJjcMhFK_NdPyAqCpLLYDDvF-L4EzUA1RWrihYe-EUIkNoCa9DV6HAWQ21G6AXwlI7z-fIeRf59DLBM6_s_htr7ZWK3LTAkby6LGy85vnwsFgS7hb0v",
+            "q": "data engineer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFKfv7lKMTCx5xNhzJLvqjlGatmSZOXV81Y5L5OLGkqJBHLJow_i2caNCp_1wLDT11udodO-8dkcfDnAH4us-XjjoSSSbd6tL51RDgdn90CH4WEkOf5Xm6iEG6bUqTlOAxywTRVrLjmkr5HMAvySnBMfJG-perSCNZqR1NTCrcxJjcMhFK_NdPyAqCpLLYDDvF-L4EzUA1RWrihYe-EUIkNoCa9DV6HAWQ21G6AXwlI7z-fIeRf59DLBM6_s_htr7ZWK3LTAkby6LGy85vnwsFgS7hb0v&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDCaMslMrvhcXxDDMAGhgFKfv7lKMTCx5xNhzJLvqjlGatmSZOXV81Y5L5OLGkqJBHLJow_i2caNCp_1wLDT11udodO-8dkcfDnAH4us-XjjoSSSbd6tL51RDgdn90CH4WEkOf5Xm6iEG6bUqTlOAxywTRVrLjmkr5HMAvySnBMfJG-perSCNZqR1NTCrcxJjcMhFK_NdPyAqCpLLYDDvF-L4EzUA1RWrihYe-EUIkNoCa9DV6HAWQ21G6AXwlI7z-fIeRf59DLBM6_s_htr7ZWK3LTAkby6LGy85vnwsFgS7hb0v"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2Q--tPf8HIlehIzOwfZz6KVfCytvqqv0CzmBQjPO_-QR6sK-Fm10f6uvfTzO0tRynkYurTkw6j9ofWzZxQL2Pyqq08sVYhFsxpqt4fOiDnmTlmkziKHypRVMk5PwBdEaM02-cjKVRdx5aRRpK42gvEFDzpk5Mxw9NdriVpSw9CSvR5h8bNhJqb2aX7hMZ6Nzh-bJZXcWKain0WRu7cr7Fx3HvlpgvsU4CRz8ZghhYngEkJ7_ebhfVLSr94YT8uQDmi9Z0k18bP7MBs2hEUu2W8sygSt8",
+            "q": "data engineer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2Q--tPf8HIlehIzOwfZz6KVfCytvqqv0CzmBQjPO_-QR6sK-Fm10f6uvfTzO0tRynkYurTkw6j9ofWzZxQL2Pyqq08sVYhFsxpqt4fOiDnmTlmkziKHypRVMk5PwBdEaM02-cjKVRdx5aRRpK42gvEFDzpk5Mxw9NdriVpSw9CSvR5h8bNhJqb2aX7hMZ6Nzh-bJZXcWKain0WRu7cr7Fx3HvlpgvsU4CRz8ZghhYngEkJ7_ebhfVLSr94YT8uQDmi9Z0k18bP7MBs2hEUu2W8sygSt8&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXBIc5v2dDBLPxL2c3NYeE2Q--tPf8HIlehIzOwfZz6KVfCytvqqv0CzmBQjPO_-QR6sK-Fm10f6uvfTzO0tRynkYurTkw6j9ofWzZxQL2Pyqq08sVYhFsxpqt4fOiDnmTlmkziKHypRVMk5PwBdEaM02-cjKVRdx5aRRpK42gvEFDzpk5Mxw9NdriVpSw9CSvR5h8bNhJqb2aX7hMZ6Nzh-bJZXcWKain0WRu7cr7Fx3HvlpgvsU4CRz8ZghhYngEkJ7_ebhfVLSr94YT8uQDmi9Z0k18bP7MBs2hEUu2W8sygSt8"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7DafZ8jIN5pnN6U8AAU0hV3SOVbSK6bijeF9-5aK_Z1W_ixcxsme1FJgfPfAMNFcQc5xyUHBUs0WRmvJDGq__WC9g5y77-BMN6ufhB7_xVygbCPqHdgdJ-YwgzcQeTEt8gzP-FhPf8BTYct0x9ut7GmQapIvZY7fmBK6qHnpeinOwTSoDo3uJpnAHi-7bDyq5deYaZtX3_egeyk9GEkDCftA5X3M8aNx1rP4ujknbZp_jZhUhwOVTTIrtvF70q3zPraRKsnycm7ujC80SvTsr1pLE2cEmasdQ0N_kMcIeZmLpuTxeRgtz6PgtJVl4X3NpvjcVZs",
+            "q": "data engineer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7DafZ8jIN5pnN6U8AAU0hV3SOVbSK6bijeF9-5aK_Z1W_ixcxsme1FJgfPfAMNFcQc5xyUHBUs0WRmvJDGq__WC9g5y77-BMN6ufhB7_xVygbCPqHdgdJ-YwgzcQeTEt8gzP-FhPf8BTYct0x9ut7GmQapIvZY7fmBK6qHnpeinOwTSoDo3uJpnAHi-7bDyq5deYaZtX3_egeyk9GEkDCftA5X3M8aNx1rP4ujknbZp_jZhUhwOVTTIrtvF70q3zPraRKsnycm7ujC80SvTsr1pLE2cEmasdQ0N_kMcIeZmLpuTxeRgtz6PgtJVl4X3NpvjcVZs&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXw-qcOFtk91bvmKlxgZ7q7DafZ8jIN5pnN6U8AAU0hV3SOVbSK6bijeF9-5aK_Z1W_ixcxsme1FJgfPfAMNFcQc5xyUHBUs0WRmvJDGq__WC9g5y77-BMN6ufhB7_xVygbCPqHdgdJ-YwgzcQeTEt8gzP-FhPf8BTYct0x9ut7GmQapIvZY7fmBK6qHnpeinOwTSoDo3uJpnAHi-7bDyq5deYaZtX3_egeyk9GEkDCftA5X3M8aNx1rP4ujknbZp_jZhUhwOVTTIrtvF70q3zPraRKsnycm7ujC80SvTsr1pLE2cEmasdQ0N_kMcIeZmLpuTxeRgtz6PgtJVl4X3NpvjcVZs"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WuviXDeyM8aEm921AWhYE5NxM36lWqVmV1RRYwQpsW2Urr6Rk5qPNkSUTMt_N53SfXbtHLyuM6madlMMqnOEj08wc_Yh8QHEHC5StrNUOc1_moAgAICN2jx0jXc4xcvSFdRF0ojch6V8AikDmHLptCG8h4iruQP2kJzhwfKift4c93Uv6IVRpFqVqD9qqe_Z1s9n8x5tlxk9oeMGSb9MEXQZNlgbCenF1guYogCpOL-Yqvn9wTkC62Jxe-mjlCuxA0IgdVDYe5yEwMffpLPAf8SEQnqthg3y4JkLEDcexxDtpYHHjwcYKNqJ3qDrCJcvYlmy1rho",
+            "q": "data engineer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WuviXDeyM8aEm921AWhYE5NxM36lWqVmV1RRYwQpsW2Urr6Rk5qPNkSUTMt_N53SfXbtHLyuM6madlMMqnOEj08wc_Yh8QHEHC5StrNUOc1_moAgAICN2jx0jXc4xcvSFdRF0ojch6V8AikDmHLptCG8h4iruQP2kJzhwfKift4c93Uv6IVRpFqVqD9qqe_Z1s9n8x5tlxk9oeMGSb9MEXQZNlgbCenF1guYogCpOL-Yqvn9wTkC62Jxe-mjlCuxA0IgdVDYe5yEwMffpLPAf8SEQnqthg3y4JkLEDcexxDtpYHHjwcYKNqJ3qDrCJcvYlmy1rho&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXTPmUt7EtnlKJDJ7g3W5WuviXDeyM8aEm921AWhYE5NxM36lWqVmV1RRYwQpsW2Urr6Rk5qPNkSUTMt_N53SfXbtHLyuM6madlMMqnOEj08wc_Yh8QHEHC5StrNUOc1_moAgAICN2jx0jXc4xcvSFdRF0ojch6V8AikDmHLptCG8h4iruQP2kJzhwfKift4c93Uv6IVRpFqVqD9qqe_Z1s9n8x5tlxk9oeMGSb9MEXQZNlgbCenF1guYogCpOL-Yqvn9wTkC62Jxe-mjlCuxA0IgdVDYe5yEwMffpLPAf8SEQnqthg3y4JkLEDcexxDtpYHHjwcYKNqJ3qDrCJcvYlmy1rho"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ikeCWx3Xoo_7b3tZ7gn3eSn9WOHhCHZQc5nZmEn-mn1TmkN97HQLTez6IGotVex0JH0m_p_F8e2XL4qZ2Hxh3QqHyy4Xl-NxRt6E9r9z2Wob9QyU3uLrwL0pv3Ho9YGHYqcWv5xI98r9xavTTWiSofNwq4ZqTRBMh6Kcm__iPP3DfwRJIIVzR-MCzqAHbLIR8yJBv2x3e2kEx5Vfi4Hb6_K9cy3DUNND5EQll_Xr1xtHCv2lsHKWBUsvxsL9-RahnfbSpgCiZPjjWS9gGZNMqeY4PPjy4_wedlrs5Z8X3ygJ_vQh-o7rSvD23-WIMXsEKZy34lw",
+            "q": "data engineer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ikeCWx3Xoo_7b3tZ7gn3eSn9WOHhCHZQc5nZmEn-mn1TmkN97HQLTez6IGotVex0JH0m_p_F8e2XL4qZ2Hxh3QqHyy4Xl-NxRt6E9r9z2Wob9QyU3uLrwL0pv3Ho9YGHYqcWv5xI98r9xavTTWiSofNwq4ZqTRBMh6Kcm__iPP3DfwRJIIVzR-MCzqAHbLIR8yJBv2x3e2kEx5Vfi4Hb6_K9cy3DUNND5EQll_Xr1xtHCv2lsHKWBUsvxsL9-RahnfbSpgCiZPjjWS9gGZNMqeY4PPjy4_wedlrs5Z8X3ygJ_vQh-o7rSvD23-WIMXsEKZy34lw&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXqlxFWnm7SDDmsEcPrN15ikeCWx3Xoo_7b3tZ7gn3eSn9WOHhCHZQc5nZmEn-mn1TmkN97HQLTez6IGotVex0JH0m_p_F8e2XL4qZ2Hxh3QqHyy4Xl-NxRt6E9r9z2Wob9QyU3uLrwL0pv3Ho9YGHYqcWv5xI98r9xavTTWiSofNwq4ZqTRBMh6Kcm__iPP3DfwRJIIVzR-MCzqAHbLIR8yJBv2x3e2kEx5Vfi4Hb6_K9cy3DUNND5EQll_Xr1xtHCv2lsHKWBUsvxsL9-RahnfbSpgCiZPjjWS9gGZNMqeY4PPjy4_wedlrs5Z8X3ygJ_vQh-o7rSvD23-WIMXsEKZy34lw"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W2_dzeF7cQaMqQu7cBWElSe5kvguPu20w4PoUD6fANYaq5yDLy1XWA0d3113OG5v3-ShcwzFpn4xDBz5czRJpmRxkipgkCRnvtSkqtgCf4UsPxiVdEBBgvlnRRJ5GnKm6UJLh1tX82JgYFkhf7hEs5DowRzhRiP0jPqv4BZsbf-9v-j5sP2S2TrxWp-Hio03QhQqQanExEv_-30YV9w3-H-YPZRcMK8Yb6AEK1-NqHWQkYRlRPkkYfzx-zRvVQSIeAA7D3R3iyE9c3m_QrvWEUVxXYrxXUMS-vc5d8pA-BfmcRNbZ2LvKfdl4il1VM1UyAjJucE",
+            "q": "data engineer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=5c7c23bc4266a0a6&hl=en&gl=my&sxsrf=AKL5yDgUfhDv1yvJkkLFzv0sTu1mztvnYw:1796915335938&q=data+engineer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W2_dzeF7cQaMqQu7cBWElSe5kvguPu20w4PoUD6fANYaq5yDLy1XWA0d3113OG5v3-ShcwzFpn4xDBz5czRJpmRxkipgkCRnvtSkqtgCf4UsPxiVdEBBgvlnRRJ5GnKm6UJLh1tX82JgYFkhf7hEs5DowRzhRiP0jPqv4BZsbf-9v-j5sP2S2TrxWp-Hio03QhQqQanExEv_-30YV9w3-H-YPZRcMK8Yb6AEK1-NqHWQkYRlRPkkYfzx-zRvVQSIeAA7D3R3iyE9c3m_QrvWEUVxXYrxXUMS-vc5d8pA-BfmcRNbZ2LvKfdl4il1VM1UyAjJucE&udm=8&sa=X&ved=2ahUKEwiF8Keij8mYAxWZkmoFHcKuA9MQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+engineer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXz6ief-KfKRh2ftr8dcu1W2_dzeF7cQaMqQu7cBWElSe5kvguPu20w4PoUD6fANYaq5yDLy1XWA0d3113OG5v3-ShcwzFpn4xDBz5czRJpmRxkipgkCRnvtSkqtgCf4UsPxiVdEBBgvlnRRJ5GnKm6UJLh1tX82JgYFkhf7hEs5DowRzhRiP0jPqv4BZsbf-9v-j5sP2S2TrxWp-Hio03QhQqQanExEv_-30YV9w3-H-YPZRcMK8Yb6AEK1-NqHWQkYRlRPkkYfzx-zRvVQSIeAA7D3R3iyE9c3m_QrvWEUVxXYrxXUMS-vc5d8pA-BfmcRNbZ2LvKfdl4il1VM1UyAjJucE"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "Data Engineer (Snowflake & IoT)",
+      "company_name": "Accenture Southeast Asia",
+      "location": "Petaling Jaya, Selangor",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=KCuuuGpA_qrPF_EwAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEwQ7BQBAA0Lj6BKc5CUIrhAMnCRE9SereTDdju6yZZmca9Uu-UrzDG34Hw-0RDeHEPjBRgknJ8r5HfBKM4SK3KSygkBqUMLkGhOEs4iON9o1Zq7s8V42ZV0MLLnPyyoWplj5_SK3_Km0wURvRqFptln3Wsp-tD84RW5cISumsIVSDgwaEwHAlwxjYQ4EfnENJEdlL-gEhx42SrQAAAA&shmds=v1_Ac3VAoz_y1OeBwAB0DsNhflRFkcUVsWIU6XpzZB7u2gJaxScaQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=KCuuuGpA_qrPF_EwAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b1ac08546ce6704928b793c/images/_ffWK136SzhfmAsLNNcTaI2uosVj3DtP7_R1sdXxdXA.jpg",
+      "extensions": [
+        "3 hours ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 hours ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/data-engineer-snowflake-iot-at-accenture-southeast-asia-4499642691",
+      "job_title": "Data Engineer (Snowflake & IoT)",
+      "description": "Job Description\n\n\nWe are seeking an experienced Data Engineer to design, develop, and maintain scalable data pipelines that support data integration, transformation, and analytics.\n\nThe ideal candidate will have strong hands-on experience with Snowflake, SQL, Python, and ETL/ELT development, with the ability to process large volumes of structured and semi-structured data. Experience with IoT platforms, telemetry data, and streaming technologies is an advantage.\n\nKey Responsibilities\n\n\nDesign, develop, and maintain scalable ETL/ELT data pipelines.\nBuild data ingestion solutions integrating multiple data sources, including REST APIs, streaming services, and batch processes.\nDevelop and optimize data transformation and loading processes within Snowflake.\nDesign and implement dimensional and analytical data models.\nEnsure data accuracy, consistency, and reliability through data validation and quality controls.\nOptimize SQL queries, data processing performance, and storage efficiency.\nImplement incremental data loading and Change Data Capture (CDC) strategies.\nProcess large volumes of structured, semi-structured, and time-series data.\nMaintain technical documentation, including data lineage and transformation logic.\nCollaborate with cross-functional teams to support business intelligence, reporting, and analytics requirements.\n\n\nQualifications And Experience\n\n\nMinimum 5 years of experience in Data Engineering or a related field.\nStrong hands-on experience with Snowflake for data warehousing, transformation, and optimization.\nAdvanced proficiency in SQL and query performance tuning.\nProficiency in Python for data processing and automation.\nProven experience designing and developing ETL/ELT pipelines.\nExperience integrating data through REST APIs.\nFamiliarity with JSON and semi-structured data processing.\nExperience with data orchestration tools such as Apache Airflow, Azure Data Factory, Prefect, or Dagster.\nWorking knowledge of Git for version control.\nExperience processing and managing large datasets.\nStrong analytical, troubleshooting, and problem-solving skills.\n\n\nPreferred Qualifications\n\n\nExperience integrating data from industrial IoT platforms such as ThingWorx, Insoft, MachineQ, or similar technologies.\nKnowledge of MQTT, Apache Kafka, or event-driven architectures.\nExperience with dbt for data transformation.\nFamiliarity with cloud storage solutions such as AWS S3, Azure Blob Storage, or Google Cloud Storage.\nUnderstanding of telemetry, sensor monitoring, and time-series data.\nExperience with occupancy analytics, smart buildings, or industrial data solutions.\nKnowledge of data governance, metadata management, and data quality frameworks.\n\n\nWhat We're Looking For\n\nWe are looking for a technically proficient Data Engineer who can build reliable, scalable, and efficient data solutions. The successful candidate should be comfortable working with high-volume datasets, optimizing Snowflake performance, and delivering high-quality data pipelines that support business intelligence and advanced analytics.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-engineer-snowflake-iot-at-accenture-southeast-asia-4499642691?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/data-engineer-snowflake-iot-accenture-petaling-jaya-70215697?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-java-bi-engineer-for-erp-data-integrations--petaling-jaya--e96caa13f4fa3cc3a8275433a5669c0cd?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIChTbm93Zmxha2UgXHUwMDI2IElvVCkiLCJjb21wYW55X25hbWUiOiJBY2NlbnR1cmUgU291dGhlYXN0IEFzaWEiLCJodGlkb2NpZCI6IktDdXV1R3BBX3FyUEZfRXdBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlUVnFRMUpyWTFwWVlqQm9NMDl4UjNObVFXc3hUV1oyVkdGcFEwRlNSVzFRUkRZelpFSm1Ra2R1UjJ4QlFrTlFSMFpoUXpCQ1RuWlVabmxJYW5OWmJFdFZjMG81ZEVkTWNGRXdla2xRVWtFNFVtVmhSemhSVUhCV1pta3pZazlRVmtSNFkyOVVTbmxHWlhsUE1saEVjVVEzWVhZMlJIbDBUVTExYTNKSlJXZFJiMVJ4UzJZU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRIVkRKdFZWZFJiM1UyV1ZOeWExbExUSFZuT0ZGRWF6ZzVTMUZuIiwiZmN2IjoiMyIsImZjX2lkIjoiS0N1dXVHcEFfcXJQRl9Fd0FBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer (7k to 15k)",
+      "company_name": "Randstad Malaysia",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Randstad Malaysia",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=5sRp-biSgIIkLbsWAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WLuwrCQBAAsc0nWG2pokkUgqBtVPDRiH3YJOvlzOX22LtA8mH-n1raDAzMRO9JlOYYEA5WaUskMNu2EBjWWTuHFZy5BE8oVQNs4cSsDE33TQjO75LEexMrHzDoKq64S9hSyUPy4tL_UPgGhZzBQMUmS4fYWbXI72jr71PDDQ2OXiNoC5f-K3DtO9fLEo5Uk6CBB4nowDICP_-SD0gpYDa4AAAA&shmds=v1_Ac3VAoyjnZG4HFyLF6gw0qghHAcY3-8ErBnRIL_Kl6YYNyaCGA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=5sRp-biSgIIkLbsWAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAY1BMVEUgddn___8Aa9cbc9nz9vzu9PwNcNgAbtjH1vM_hd0Aada5zvCPsukAZ9aStOmLsOjY5PcAZNUAYNVwnuPM2vQue9syftulwe2-0vFRi97m7vp3o-RZkuCvyO-euupomOGBqud6eZL2AAAB8UlEQVRIie2W23KjMAyGLR8kwGDMOZx5_6esSJsGk20z7dXObv4ZRmDxGWEZCSFe-uuE8iB84lf3cVXV0V25PHMyP7jr6k5iCkfZJOQSG7jTe0iYwzfkiYP8azAgz1wApvAl-cAdQ1VNfFTl7-TO-SpwN8dlDYRZfSN3rs4w9D-m63Oe9iPaa5ztN3eeJTUDHVHHRj-k9RloiMzvQMRfgr9-4gv8J0CNqH8K0oWLkkW0XMQu9ANQEJdB-jT_n55WEtX-cbhpnpENrNdbVJDIxLiwK3HV-yh870apHdyLZeXltYC-jyYmPYKIk6A-lkIh9S0bvkBYk7gX5HSmENmplIz78ghiOhhwoGEg642GOWl5s3mYLgDRwNtunnYnogc96LBbLVkclwlsM6zFCMIPMotghKkQ0ukC-7ZEGDtoCndqOomQ1TzrZR4yoWCCnFQMKwyT5FATJUd2Om-lSIL-mJqMIpidWaznVs3ghryqU1tzJ2BQeuicdsNMotAnUMBYlDewNzaTFS9O6QCdLnmOotTLZSioDULlSUkPWwS3J-bQpRoqu3mTVLCM4Lcauh6izQT9ce34lS7ejeu2p9fGcvNR38Wzt60i55c48ulWybX2VT4d-yPthyTkhPElKf5BIUX7kNq_yv0MkbeIvJqXXhJvOGwdGLi_5QEAAAAASUVORK5CYII.png",
+      "extensions": [
+        "3 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.randstad.com.my/jobs/data-engineer-7k-to-15k_kuala-lumpur_47870578/",
+      "job_title": "Data Engineer (7k to 15k)",
+      "description": "About the Opportunity\n\nWe are partnering with a leading client to find a skilled Data Engineer who will design, build, and maintain the core data infrastructure supporting business intelligence, analytics, and machine learning initiatives. In this role, you will transform raw data from disparate sources into reliable, accessible, and high-performing data pipelines.\n\n\n\n\nKey ResponsibilitiesPipeline Development: Design, build, and maintain scalable, reliable, and automated ETL/ELT data pipelines to ingest, transform, and load structured and unstructured data.Data Modeling & Warehousing: Architect and optimize data warehouses, data lakes, and dimensional data models to support analytical and reporting workloads.Data Quality & Governance: Implement automated data validation, monitoring, and testing frameworks to ensure data accuracy, completeness, and compliance.Performance Optimization: Tune SQL queries, storage partitioning, and compute resources to improve pipeline throughput and reduce processing latency.Cross-Functional Collaboration: Partner with data analysts, data scientists, and software engineers to understand data requirements and deliver production-ready datasets.\n\nQualifications & SkillsCore Programming: Strong proficiency in Python and advanced SQL for data manipulation, scripting, and pipeline orchestration.Data Warehousing & Cloud: Hands-on experience with modern cloud data platforms (such as Snowflake, BigQuery, Redshift, or Databricks) and cloud ecosystems (AWS, GCP, or Azure).ETL & Orchestration Tools: Familiarity with workflow orchestration and transformation tools (e.g., Apache Airflow, dbt, Prefect, or Dagster).Big Data & Streaming: Experience working with distributed processing frameworks (e.g., Apache Spark) and streaming technologies (e.g., Kafka, Kinesis) is a plus.Data Architecture: Solid understanding of data modeling concepts (star/snowflake schemas), data lakehouse architectures, and version control (Git).\nhow to applyInterested candidate can click on the appropriate link for CV submission. Alternatively, you could email deewen(dot)chua@randstad(dot)com(dot)my for a confidential discussion\nkey responsibilities\n\n\n\n\n\nskills\n\nSQL\n\n\nqualifications\n\nDegree/Diploma\n\n\neducation\n\nBachelor Degree",
+      "apply_options": [
+        {
+          "title": "Randstad Malaysia",
+          "link": "https://www.randstad.com.my/jobs/data-engineer-7k-to-15k_kuala-lumpur_47870578/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Randstad",
+          "link": "https://www.randstad.com/jobs/data-engineer-7k-to-15k_kuala-lumpur_47870578/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/3521363165060555770?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-engineer-7k-to-15k--kuala-lumpur--ef4a554115ef3654b55a21d53275a323f?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-7k-to-15k-randstad-malaysia-kuala-lumpur--techmap_my_4499231936?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyICg3ayB0byAxNWspIiwiY29tcGFueV9uYW1lIjoiUmFuZHN0YWQgTWFsYXlzaWEiLCJodGlkb2NpZCI6IjVzUnAtYmlTZ0lJa0xic1dBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFluRkNNSEF0ZFV0dU5XOHdkRGx3UzNkWk1tSk5WbFZhYlhkaE9UUlJiems1VVdKalpHUklXRXd5Y2xOVlRraHpibFpXYWs0d1dYSnVXVjgwYTBObFl6TmtlV2RrVDA1MVowWTNhbnBGYVMxMlVHNUVZWEpJTkVoVVdUbFhURTUyTTNRMFZYWnFTMWg0YldNMWJEUnJiMmN4UVU0eVdscG1lalV4WDNKUk9IWTVlVWxQZW1VU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRGZW14Q09UaDVVRXhQUlZack5HWkZSamN6UmpOTWFGSlVSekpCIiwiZmN2IjoiMyIsImZjX2lkIjoiNXNScC1iaVNnSUlrTGJzV0FBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer",
+      "company_name": "Accenture",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Accenture",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=D3Ba-ScY2qSwKmFbAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCMBAAUFz7CU43dBJNRHDRSVCEToIfUC7hSCPpXcidUD_Bvxbf8LrvquuvaAg3TpmJGuxgkABK2OIEwnAXSYXW58ms6sl71eKSGlqOLsrshSnI4l8S9N-oEzaqBY3Gw3G_uMpp019iJLZ3I8gMDzIsmRMM-MEtPKkgJ2k_Ze48XowAAAA&shmds=v1_Ac3VAow2m0LU91F2TzNjKQrHF5EOgC-U0aQ8AHnrvRsCu0yAaw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=D3Ba-ScY2qSwKmFbAAAAAA%3D%3D",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.accenture.com/my-en/careers/jobdetails?id=14932074_en",
+      "job_title": "Data Engineer",
+      "description": "About Accenture\n\n\nAccenture is a leading global professional services company that helps the world’s leading organizations build their digital core, optimize their operations, accelerate revenue growth and enhance services—creating tangible value at speed and scale. We are a talent- and innovation-led company with 774,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ecosystem relationships. We combine our strength in technology and leadership in cloud, data and AI with unmatched industry experience, functional expertise and global delivery capability. Our broad range of services, solutions and assets across Strategy & Consulting, Technology, Operations, Industry X and Song, together with our culture of shared success and commitment to creating 360° value, enable us to help our clients reinvent and build trusted, lasting relationships. We measure our success by the 360° value we create for our clients, each other, our shareholders, partners and communities. Visit us at www.accenture.com \n\n\n#LI-GM\n\n\nKey Responsibilities:\n\nBuild and maintain data pipelines based on business and technical requirements. Implement automation and Infrastructure as Code (IaC).Provide data lake support and development for platform upgrades, enhancements, and changes.Assist data owners in escalating data-related issues to third-party providers.Handle Level 2 (L2) and Level 3 (L3) incident management, including response and resolution.Reproduce issues in Test/Dev environments when necessary.Conduct Incident Root Cause Analysis (RCA).Identify and implement viable workarounds and permanent solutions.Collaborate with cross-functional teams, including RDIGTM Data Engineering, Platform Team, and APAC CI Team.Ensure platform availability and monitoring of data pipelines, dbt models, and dashboards.Maintain and update the Knowledge Base (KB).Drive and participate in service improvement initiatives.Manage deployment and release activities.Participate in Agile ceremonies and meet Agile cadence requirements.Support major architectural redesigns and platform migration initiatives.",
+      "apply_options": [
+        {
+          "title": "Accenture",
+          "link": "https://www.accenture.com/my-en/careers/jobdetails?id=14932074_en&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobs.one-Jar.com",
+          "link": "https://jobs.one-jar.com/o/data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Workday",
+          "link": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Petaling-Jaya-Plaza-33/Data-Engineer_14978600?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=24b8569723d27d3d&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/data-engineer-star-media-group-berhad-petaling-jaya-69646285?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Maukerja",
+          "link": "https://www.maukerja.my/job/sOcpFf8OLB-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/5294860171628304959?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Careers-Page.com",
+          "link": "https://www.careers-page.com/oxy/job/V64XR698?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiQWNjZW50dXJlIiwiaHRpZG9jaWQiOiJEM0JhLVNjWTJxU3dLbUZiQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZbXBDY0hacWIwMXFVRnBwWldkbFkzSjFWVlE0Y25wNVUxZDFPVTA1Vm5aMFpERkllR1F6VHpJNE5WWk5lVUV6VDBaaE5HaEtWMVJqZGtGSlJFUk5SVXhhZVZSeWNEWnNZVTF3T1dsWFluQkxTbmxpU2tjd1JIZFhXaTFVTmxSS1EwcEdXRTlOU0MxRGQwa3pSVVJzUkdGWlp6Rk1NMDk2ZVZwcU9VVjJkWE4xVTJGcVUyOFNGMmc0UVdGaE9GZFJUMHB0YkhGMGMxQjNkREpQYlVFd0dpSkJTRTR3UlRkSWMxQnRhblI2WkhSbE1tWjNlRFpXVnpsWmRHdGFiWGsxVERGMyIsImZjdiI6IjMiLCJmY19pZCI6IkQzQmEtU2NZMnFTd0ttRmJBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Senior Data Engineer",
+      "company_name": "Grab",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Grab Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=1gdmjkcyhZgw2wd7AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEvQrCMBAAYFz7CC7e7E8jgouuSqGT0Acol3AkkfQu5G6oz-BLi9_wdd9Nd5iIszR4oCE8OWYmanCCUTwoYQsJhGEQiYW292RW9eacaumjGloOfZDFCZOX1b3F679ZEzaqBY3my_W89pXjfjc09JAZXmRYMkcY8YNHmKggR2k_RcGnNY4AAAA&shmds=v1_Ac3VAozlh7Nh0C-LvROUb8FKW0UnzHs1iZB3i5yXfWTYWj1WaA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=1gdmjkcyhZgw2wd7AAAAAA%3D%3D",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.grab.careers/en/jobs/744000164478620/senior-data-engineer/",
+      "job_title": "Senior Data Engineer",
+      "description": "About Grab and Our Workplace\n\nGrab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.\n\nGet to Know the Team\n\nGrab Data Engineers are key contributors to Southeast Asia's extensive data ecosystem, enabling growth through democratization of data at scale. We maintain Grab's data infrastructure, a dependable and efficient platform that supports internal data processes and company-wide data lake access. Our tech stack leverages industry-leading distributed compute engines like Apache Spark, Trino, and Starrocks, orchestrated by Airflow and backed by AWS S3. Our evolving Data Lake storage architecture utilizes modern open-source formats like Apache Iceberg and Delta in addition to traditional Apache Hive Parquet tables.\n\nFurthermore, our team collaborates closely with Grab's Data Catalog team to offer self-service data lake capabilities powered by Datahub and Grab's AI platforms to ensure a smooth experience for users in their AI development. By abstracting away technical complexity, we empower our users with a unified, friction-free journey from initial idea to actionable insight.\n\nGet to Know the Role\n\nYou will support the mission of the team by maintaining and extending the platform capabilities through implementation of new features and continuous improvements. You will also explore new developments in the industry and integrate them into our ecosystem to the benefit of the data community at Grab.\n\nYou will report to our Data Engineering Manager II, and you will based onsite in our Petaling Jaya office.\n\nThe Critical Tasks You Will Perform\n\nYou will construct scalable data platforms capable of processing high volume, velocity, and variety using open-source engines alongside lakehouse storage formats such as Delta Lake and Apache Iceberg.You will maintain and extend the Python/Go/Scala backend for Grab's Airflow, Spark, Trino, Starrocks and datalake platformYou will modify and extend Python/Scala Spark applications and Airflow pipelines for better performance, reliability, and cost.You will design and implement architectural improvements for new use cases or efficiency.You will follow various testing best practices and SRE best practices to ensure system stability and reliability.What Essential Skills You Will Need\n\nSoftware Engineering, Computer Science, or related undergraduate degree. Proficient in at least one of the following: Python, Go, or Scala and strong appetite to learn other programming languages.+4 years of relevant professional experienceGood working knowledge in 3 or more of the following: Airflow, Spark, relational databases (ideally MySQL), Kubernetes, Starrocks, Trino, and backend API implementation and being passionate about learning the others.Good understanding of lakehouse table formats like Iceberg and Delta lake, how query engines work with it.Proficiency in CI/CD tools (Jenkins, GitLab, etc.) \n\nLife at Grab\n\nWe care about your well-being at Grab, here are some of the global benefits we offer:\n\nWe have your back with Term Life Insurance and comprehensive Medical Insurance.With GrabFlex, create a benefits package that suits your needs and aspirations.Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leaveWe have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hoursWhat We Stand For At Grab\n\nWe are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+      "apply_options": [
+        {
+          "title": "Grab Careers",
+          "link": "https://www.grab.careers/en/jobs/744000164478620/senior-data-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/senior-data-engineer-cfi-financial-group-petaling-jaya-69857658?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/Grab/744000164478620-senior-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/6935341351048125795?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/senior-data-engineer-grab-JV_IC3002296_KO0,20_KE21,25.htm?jl=1010286669485&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Tech Staffing",
+          "link": "https://techstaffing.my/jobs/senior-data-engineer/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-f79b987db905fff3252aceb0d90ba298?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Startup Jobs",
+          "link": "https://startup.jobs/senior-data-engineer-grab-10918410?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkdyYWIiLCJodGlkb2NpZCI6IjFnZG1qa2N5aFpndzJ3ZDdBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlsOVNNbkJUV1hvelpIZ3RNRVowTUc5UmQwOHpNekZGTjBkVFMyVjJXblkxVGpObkxVZDRXbFJHZVVwSmVVNUJTWEI2Vm5CNlltMUVSa3d5VEVreFJFNUxaSEJNTVZVd05VcGpZV05hZGt4R1YydGFkbTFrWVRGU1RIRkNTell4U25oeVQwaGthRmRyTFdkRVRUZE1ZVWhUTjJSeFUweG1NV3gxV2s5bFkwcHZZeTFYUjJVU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRHTlVweVVrMU5hRE5WUkdwS1lYVnhORkpaWVdkWmNHOVRZV3BuIiwiZmN2IjoiMyIsImZjX2lkIjoiMWdkbWprY3loWmd3MndkN0FBQUFBQT09In0="
+    },
+    {
+      "title": "Junior Data Engineer, Semiconductor Operations & AI",
+      "company_name": "Lattice Malaysia",
+      "location": "Malaysia",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=pGPGf15u2zzjiPCEAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_z2LMQrCQBBFsc0RxGIqC9GsCDZaCYoYFAsPECbrsFnZzCw7G4gn8prGxubz4L1ffCZFVfXsJcERM8KJnWeitIQHdd4KP3ubR3mPlDB7YYU5HC6wgkoaUMJkWxCGs4gLNN23OUfdGaMaSqd5vNjSSmeEqZHBvKTR39TaYqIYMFO92a6HMrJbzK6Yx57ghgHf6hE8__kLA2yK5aoAAAA&shmds=v1_Ac3VAoxh_CJYu2FU1jjk0kz0p6cw4pYdJC9pmLHAzHQGQtJgSw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=pGPGf15u2zzjiPCEAAAAAA%3D%3D",
+      "extensions": [
+        "4 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "4 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/4588205610693728449",
+      "job_title": "Junior Data Engineer, Semiconductor Operations & AI",
+      "description": "Lattice Semiconductor is seeking a motivated, detail-oriented junior engineer to join its Foundry Engineering Team in Penang. The role offers fresh graduates and early-career candidates an opportunity to develop data engineering expertise in a semiconductor environment. \n\n You will build and maintain data pipelines and ETL workflows, collaborate on operational data needs, support machine-learning data preparation, and monitor data quality. \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/4588205610693728449?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/junior-data-engineer-semiconductor-operations-ai--malaysia--e17fbe7e74d9d1bf801ac410db84c1903?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/junior-data-engineer-semiconductor-operations-ai-lattice-semiconductor-malaysia--techmap_my_55916213913?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJKdW5pb3IgRGF0YSBFbmdpbmVlciwgU2VtaWNvbmR1Y3RvciBPcGVyYXRpb25zIFx1MDAyNiBBSSIsImNvbXBhbnlfbmFtZSI6IkxhdHRpY2UgTWFsYXlzaWEiLCJodGlkb2NpZCI6InBHUEdmMTV1Mnp6amlQQ0VBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdYcGpkbEExZGtaS1ZUSktkekJOTW5WWU1YQTRUbVZVUVVkMGQyWlFWbkV4UVRCeU9Vd3hNak5TZG1kaFJYWjZPRWhPYjNkSGRuUjBSazVLY1dsTVJpMXNXRkZ1U0cxc2JrdGtURVZzTlhsdk9VZHpWV1pFV1hOdVVteHZjVjloU1U5S1dFVkVWelpFTWxCMlVucHNPVzh0WHpoaVdXeExZVXgwV1dGSmEwUkZORVJyTUc4U0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRHVWkxaGNtaHhkRVZJVlV4RE1FTnJRMlp4WjNwWmRsVmZjVWxuIiwiZmN2IjoiMyIsImZjX2lkIjoicEdQR2YxNXUyenpqaVBDRUFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer (Tableau Tech Lead)",
+      "company_name": "Accenture Southeast Asia",
+      "location": "Petaling Jaya, Selangor",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=J1rtgRRPq1JjQvnVAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXIsQrCQAwAUFz7CU4ZVbQVRRCdCopQHAS7l_QM15MzKZcU6j_5keryhpd9Jtn-hIZwZh-YKMGsxjYSDlCT6-BK-JjDCippQQnTr4ThIuIjTY-dWa-HolCNuVdDCy538iqEqZWxeEqrfxrtMFEf0ajZ7NZj3rNfbEvniG1IBHcZrCNUg1IDQmC4kWEM7KHCNy7hThHZS_oCrA9K9q8AAAA&shmds=v1_Ac3VAozS3011vxXgZSYNd-mriJ5reLXYno5oT9GZLo8LveLBXg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=J1rtgRRPq1JjQvnVAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b1ac08546ce6704928b793c/images/NxUTIK13rkIvB000gC2-4xMUL1oxxsAvSUWdUCUufNI.jpg",
+      "extensions": [
+        "15 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "15 days ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/data-engineer-tableau-tech-lead-at-accenture-southeast-asia-4494911391",
+      "job_title": "Data Engineer (Tableau Tech Lead)",
+      "description": "About Accenture\n\nAccenture is a leading global professional services company that helps the world’s leading organizations build their digital core, optimize their operations, accelerate revenue growth and enhance services—creating tangible value at speed and scale. We are a talent- and innovation-led company with 774,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ecosystem relationships. We combine our strength in technology and leadership in cloud, data and AI with unmatched industry experience, functional expertise and global delivery capability. Our broad range of services, solutions and assets across Strategy & Consulting, Technology, Operations, Industry X and Song, together with our culture of shared success and commitment to creating 360° value, enable us to help our clients reinvent and build trusted, lasting relationships. We measure our success by the 360° value we create for our clients, each other, our shareholders, partners and communities. Visit us at www.accenture.com\n\nJob Summary:\n\nWe are seeking a Tableau Tech Lead with 5–10 years of experience in Business Intelligence, data visualization, and analytics solutions. The role involves leading the design, development, and support of Tableau dashboards and reports, including data modeling, performance optimization, data integration, and complex visualizations. The Tech Lead will provide technical guidance to the team, ensure development best practices and data quality, and support deployment, monitoring, troubleshooting, and L2/L3 production issues.\n\nKey Responsibilities:\n\n\nBuild and maintain data pipelines based on business and technical requirements. \nImplement automation and Infrastructure as Code (IaC).\nProvide data lake support and development for platform upgrades, enhancements, and changes.\nAssist data owners in escalating data-related issues to third-party providers.\nHandle Level 2 (L2) and Level 3 (L3) incident management, including response and resolution.\nReproduce issues in Test/Dev environments when necessary.\nConduct Incident Root Cause Analysis (RCA).Identify and implement viable workarounds and permanent solutions.\nCollaborate with cross-functional teams, including RDIGTM Data Engineering, Platform Team, and APAC CI Team.Ensure platform availability and monitoring of data pipelines, dbt models, and dashboards.\nMaintain and update the Knowledge Base (KB).Drive and participate in service improvement initiatives.\nManage deployment and release activities. \nParticipate in Agile ceremonies and meet Agile cadence requirements. \nSupport major architectural redesigns and platform migration initiatives.\n\n\nKey Requirements:\n\n\n5–10 years of experience in Business Intelligence, data visualization, dashboard development, and analytics, with strong hands-on experience in Tableau.\nStrong hands-on expertise in Tableau Desktop and Tableau Server/Cloud, including dashboard development, publishing, administration, and support.\nHands-on experience with ThoughtSpot for building analytics, visualizations, reports, and self-service BI solutions.\nStrong proficiency in SQL for data analysis, validation, troubleshooting, and query optimization.\nStrong understanding of data visualization principles, data storytelling, dashboard usability, and user experience.\nExperience translating complex business and reporting requirements into scalable visualization solutions.\nStrong knowledge of Tableau data models, calculated fields, parameters, filters, LOD expressions, extracts, and data sources.\nExperience with dashboard and query performance optimization, including troubleshooting slow-performing reports and data refreshes.\nExperience integrating Tableau and ThoughtSpot with various databases, data warehouses, Data Lakes, and cloud-based data sources.\nAbility to establish and enforce visualization standards, development best practices, governance, and dashboard design guidelines.\nExperience ensuring data accuracy, data quality, consistency, and reconciliation across dashboards and reports.\nExperience managing Tableau deployments, releases, version control, environment migration, and production changes.\nHands-on experience with L2/L3 production support, including incident investigation, troubleshooting, root cause analysis (RCA), and implementation of permanent fixes.\nExperience monitoring and resolving dashboard failures, extract or refresh issues, connectivity problems, and performance incidents.\nAbility to lead visualization initiatives and provide technical guidance, code/dashboard reviews, and mentorship to Tableau and BI developers.\nStrong stakeholder management skills with the ability to collaborate with business users, product owners, data engineers, architects, and cross-functional teams.\nExperience maintaining technical documentation, dashboard specifications, support procedures, and knowledge base articles.\nStrong analytical, problem-solving, communication, and leadership skills.\n\n\nYou will also have opportunities to hone your functional skills and expertise in an area of specialization. We offer a variety of formal and informal training programs at every level to help you acquire and build specialized skills faster. Learning takes place both on the job and through formal training conducted online, in the classroom, or in collaboration with teammates. The sheer variety of work we do, and the experience it offers, provide an unbeatable platform from which to build a career.\n\nAccenture is an equal opportunities employer and welcomes applications from all sections of society and does not discriminate on grounds of race, religion or belief, ethnic or national origin, disability, age, citizenship, marital, domestic or civil partnership status, sexual orientation, gender identity, or any other basis as protected by applicable law.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-engineer-tableau-tech-lead-at-accenture-southeast-asia-4494911391?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/data-engineer-tableau-tech-lead-accenture-petaling-jaya-70178998?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/7718169498863271936?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-tableau-tech-lead-accenture-petaling-jaya--techmap_my_70178998?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIChUYWJsZWF1IFRlY2ggTGVhZCkiLCJjb21wYW55X25hbWUiOiJBY2NlbnR1cmUgU291dGhlYXN0IEFzaWEiLCJodGlkb2NpZCI6IkoxcnRnUlJQcTFKalF2blZBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlXeHVTM1ZDZG0xRlZYWnJPRWRXVEZWNlZVVnlNMmh5VG5CV1QxQjVZMFZ1VG1kaFRtcHNlVGxoYkRsV05qUlVRV0Z0ZDJzNWNETmpiWGRrU21aR1QwWlNhVlZ4YTJ0MWNrRnBVVU5hVjFkaVdpMDBiM0IzYTFCU2FtNUNXbGxsZW5WTFVVeFhjM0pDY2toamRuVnNSWGwyYldKU1RVcHJObUkyYW1Gc2FEbE9Na2xtWkZrU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRGTXpVdFZEbHNjbEJ3YzBOZlJrNURWbWxRU0VsWlRWVk1YM0ozIiwiZmN2IjoiMyIsImZjX2lkIjoiSjFydGdSUlBxMUpqUXZuVkFBQUFBQT09In0="
+    },
+    {
+      "title": "AI Data Engineer",
+      "company_name": "Axiom",
+      "location": "George Town, Penang",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=49Aoc_JjHJBW9EMyAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCMBAAUFz7CeJwmyCaiOCiU0ERnRzcyyUcaUp6F3IB8wF-uLq88XWfRbfu73DBinDlEJmowA4e4kAJix9BGG4iIdHyPNaa9WStajJBK9bojZfZCpOTZidx-mfQEQvlhJWGw3HfTOawWfUtygzxt5GUQPCSN2_hSYwcvqGCHoaHAAAA&shmds=v1_Ac3VAozh_r1Ic4slmuan6l4Y27i2zFRjcE5tXzI_BiSwp0PNHg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=49Aoc_JjHJBW9EMyAAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.foundit.my/job/ai-data-engineer-axiom-penang-70173057",
+      "job_title": "AI Data Engineer",
+      "description": "Axiom builds the digital and electrical infrastructure powering the AI era. We design, build and deploy integrated power, thermal and compute solutions that help data centers, utilities and innovators scale faster, operate more efficiently and meet growing demand.\n\nBuilt on decades of manufacturing expertise, global operations and a proven ability to deliver complex systems at scale, Axiom combines innovation with real-world execution. We're helping close the gap between what the future demands and what the world can deliver.\n\nAt Axiom, you'll take on meaningful challenges, be trusted with real responsibility, and work alongside people who value candor, collaboration, and continuous learning.\n\nTo support our continued growth and delivery of high‑quality products, we are seeking an AI Data, Senior Engineer to join our team to be based at Batu Kawan, Penang\n\n What a typical day looks like:\n\n\n\nGood experience in Al algorithms of Classification & Detection, Time-Series & Predictive Models, Anomaly Detection, Reinforcement Learning, Clustering & Recommendation.SQL, Python, Spark, Hadoop, Kafka.Cloud data services (AWS Redshift, Azure Data Factory, GCP BigQuery).Data governance, security, and compliance frameworks.API development and integration with enterprise systems.Strong coding and automation of data workflows\n\nThe experience we're looking to add to our team:\n\nBachelor's in Computer Science, Information Systems, or related field.4–6 years in data engineering, with ETL pipeline development and backend integration.Experience supporting AI/ML workflows with clean, reliable data.Experience supporting AI/ML workflows with clean, reliable data.Proven track record of deploying ML models in production environments.Strong problem‑solving and analytical mindset.Ability to work independently with minimal supervision, or collaboratively in teams.Strong programming and coding discipline across multiple languages.Excellent communication and presentation skills to technical and non‑technical audiences.Teamwork, adaptability, and proactive engagement.Professional documentation and reporting skills.\n\nWhat you'll receive for the great work you provide:\n\nMedical benefits, dental, visionLife InsurancePaid Time OffPerformance Bonus\n\nAL21\n\nAA077\n\nAxiom is an Equal Opportunity Employer and employment selection decisions are based on merit, qualifications, and abilities. We do not discriminate based on: age, race, religion, color, sex, national origin, marital status, sexual orientation, gender identity, veteran status, disability, pregnancy status, or any other status protected by law. We're happy to provide reasonable accommodations to those with a disability for assistance in the application process. Please email [HIDDEN TEXT] and we'll discuss your specific situation and next steps (NOTE: this email does not accept or consider resumes or applications. This is only for disability assistance. To be considered for a position at Axiom, you must complete the application process first).",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/ai-data-engineer-axiom-penang-70173057?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-1431986253976998476?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/ai-data-engineer--george-town--e3f0fef2f244c59c1d129c015a6972512?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "WhatJobs",
+          "link": "https://en-my.whatjobs.com/jobs/ai-data-engineer/george-town?id=27318463&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobby",
+          "link": "https://jobbys.vercel.app/job/331241?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/ai-data-engineer-axiom-penang--techmap_my_69760545?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Expertini Jobs",
+          "link": "https://georgetown.my.expertini.com/job/ai-data-engineer-george-town-axiom-386-5144759/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBSSBEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiQXhpb20iLCJodGlkb2NpZCI6IjQ5QW9jX0pqSEpCVzlFTXlBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlWbHNhVkI2VXkwdGFUUllSbWRJYzAxNWRHUm5jVVZvV25acWRHOVBaMFF4WWpZNVZWa3RUVUZzV1dSQk5EWk5VV1EwWm0wd1pVbDZialpXWDJRMFgwZHNTRGsyYlhac1pXOVVaa2hYVTFCbVZWbHJjbE5VUW10UFdrbzBUMGMwUVhRNFMyZGxjWFZxVDNVd1drMXpNamRmY1dwSGFIZEVNbVpFY2s1T1gyUmFlVzFzT1dZU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRJVGtaNk9XMHhjR3htVWpCaFFXOUpaa0pJTlU5TWRuWjRiVWwzIiwiZmN2IjoiMyIsImZjX2lkIjoiNDlBb2NfSmpISkJXOUVNeUFBQUFBQT09In0="
+    },
+    {
+      "title": "Senior Supply Chain Data Engineer — Remote",
+      "company_name": "TTMS",
+      "location": "Anywhere",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=xccr8RQWnjKXcb8GAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XNOwrCQBCAYWxzBKupRRMRRNAyPsBHY9LLJI6blc3OMrsLSechvI238SRqafNXH_zJa5DkBVnNAkV0zvSQN6gtrDEgbKzSlkjg_XjCmVoOBBPYcwWeUOoG2MKOWRkarpoQnF9mmfcmVT5g0HVac5uxpYq77M6V_-XiGxRyBgNdZvNplzqrRouyPBXwvR4iGoRjbF2UMWzpSoIGShLRgaUHvv2RD9fIuWi-AAAA&shmds=v1_Ac3VAoxZWVEFmP5PHa4pvQBEq0k67E7I4MBs92nomInRVI9uJg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=xccr8RQWnjKXcb8GAAAAAA%3D%3D",
+      "extensions": [
+        "2 days ago",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-907ce6130a03144ea1ad92cf14237d81",
+      "job_title": "Senior Supply Chain Data Engineer — Remote",
+      "description": "TTMS Software is hiring a remote Data Engineer to build and operate Supply Chain data products on Snowflake. You will own dbt transformations and Snowflake objects, build CI/CD and Airflow workflows, write Python integrations, and strengthen data quality and observability.\n\nThe team seeks strong SQL, mid-to-senior Python, analytical gap-analysis skills, and modern warehouse modeling experience. Data Vault 2.0, logistics knowledge and AWS familiarity are useful extras.\n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-907ce6130a03144ea1ad92cf14237d81?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgU3VwcGx5IENoYWluIERhdGEgRW5naW5lZXIg4oCUIFJlbW90ZSIsImNvbXBhbnlfbmFtZSI6IlRUTVMiLCJodGlkb2NpZCI6InhjY3I4UlFXbmpLWGNiOEdBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlWVk5ObWhrYTFOa2F6Uk9hbEYzYkY5eGMweGlYMUpNV0hjelRGcEtWVXhOTlZsMFZXWjFNbEZ3ZGkwNFQyeDZVblI1V0VOcE4yOXdOMEpFYzB4Qk9WRnBaVUowVEVab1gwZ3pPR056VmpGZk5sWkRPVVpsVms0ek1IZEtOMHRhZG5saE4wZE9ZM1l3WmpkNWJXWnNaWFZaWVZOelRsOXdNbFZuU25sdVNWcHNRM2xmVnpRU0YyZzRRV0ZoT0ZkUlQwcHRiSEYwYzFCM2RESlBiVUV3R2lKQlNFNHdSVGRIYlV4SFpIUkxTbkJhU2xwalgzSjRWRVZ3WlhwNFJGRk5iVEZSIiwiZmN2IjoiMyIsImZjX2lkIjoieGNjcjhSUVduaktYY2I4R0FBQUFBQT09In0="
+    },
+    {
+      "title": "Remote Senior Data Engineer — Build Scalable Lakehouse Pipelines",
+      "company_name": "Nitka",
+      "location": "Anywhere",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=OMdDMxmfHItIW4TMAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNMQrCQBBAUWxzBKupRRMRbLQLiiAiwVRWYRKH3TWbnbAzgZQewqN4Ik9ibH714CefWXK_UcdKUFJwHOGAinAMxgWiCN_XG_LB-QeUDXqsPcEFW7I8CEHhevKTE1jBmWsQwthY4AAnZuNpvreqveyyTMSnRhTVNWnDXcaBah6zJ9fyTyUWI_UelarNdj2mfTCL-dVpi-AC5KgDFGhRl9PHcvwBi8pzJ7cAAAA&shmds=v1_Ac3VAozf3CDHE4Z7OtOfo12iVZ1Ub0hTsfjYRaJu5xN3sVHdGQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=OMdDMxmfHItIW4TMAAAAAA%3D%3D",
+      "extensions": [
+        "3 days ago",
+        "RM 290K–RM 456K a year",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "salary": "RM 290K–RM 456K a year",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/remote-senior-data-engineer-build-scalable-lakehouse-pipelines--batu-pahat--ec20742079ffce8060b50d6e86c51bb39",
+      "job_title": "Remote Senior Data Engineer — Build Scalable Lakehouse Pipelines",
+      "description": "Nitka Technologies is seeking an experienced Data Engineer for a long-term project with a California-based leader in event ticket sales across Europe and the USA. The role is fully remote and full-time, with flexible working hours and no time trackers.\n\nYou will build and maintain scalable data pipelines, develop analytics-ready models using medallion architecture, tune Spark workloads, and improve automated data quality and production support.\n\nQualifications\n\n5+ years of data engineering experience.Advanced proficiency in Python, Spark, and SQL.Strong experience with AWS and Databricks.Familiarity with Kafka and modern data stack tools such as dbt and Airflow or equivalent.Deep understanding of dimensional modeling, medallion architecture, and data warehouse design principles.Ability to structure problems to leverage AI assistance and design pipelines that assume AI-assisted development.Knowledge of system topologies such as lambda, kappa, and lakehouse.Strong spoken English at Intermediate level or higher.Responsibilities\n\nLead discovery and requirements-gathering sessions with business stakeholders; document source schemas and define analytics-ready data model specifications.Build, optimize, and maintain end-to-end data pipelines and ETL/ELT frameworks with reusable dbt macros, incremental models, and snapshot patterns.Design data models using medallion architecture, creating foundational tables, star schemas, and reporting marts with SLAs and data quality contracts.Tune Spark jobs and pipeline components to meet SLA requirements by optimizing partitions, reducing shuffle, and improving transformations.Implement automated data quality checks using frameworks such as Great Expectations.Diagnose complex pipeline issues involving Spark UI stages, Kafka consumer lag, and dbt dependency failures, and design mitigations.Create and maintain technical documentation, data model diagrams, and operational runbooks for production support.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/remote-senior-data-engineer-build-scalable-lakehouse-pipelines--batu-pahat--ec20742079ffce8060b50d6e86c51bb39?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-afe1f2fad261c218ce0eabec561fd692?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJSZW1vdGUgU2VuaW9yIERhdGEgRW5naW5lZXIg4oCUIEJ1aWxkIFNjYWxhYmxlIExha2Vob3VzZSBQaXBlbGluZXMiLCJjb21wYW55X25hbWUiOiJOaXRrYSIsImh0aWRvY2lkIjoiT01kRE14bWZISXRJVzRUTUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVdab2FHbEVORzQzVG1kNGNsTXdNVkU0VDJ0U1gwcERVR2xXTm5aUVQzcG1ibWhqVmxKb2JHNDRTM2hyZVZKNE5FbGxkRXhxY0RWS01saFVXbFZwWDJab1IxZFFZbTlFTFZOa1lsTmxOM3BRTFhGNldFWjFiazV2YldKYU1rMVRlRTlsVTFORE4xWkxTRTV4WWxGV1lVRmxjMmxKWTNwSVZ6Z3RZazFYVG5SeE1HSkdYMHNTRjJnNFFXRmhPRmRSVDBwdGJIRjBjMUIzZERKUGJVRXdHaUpCU0U0d1JUZEZTa05yVlRaSVUweFJaVkZQV0Y5RFgzSk9UMXBuVWtaU1JVOVIiLCJmY3YiOiIzIiwiZmNfaWQiOiJPTWRETXhtZkhJdElXNFRNQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Sr Data Engineer",
+      "company_name": "Mastercard",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Hiredly",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=z7fqGUGVjZ64B_QrAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKOwrCQBAAUGxzBKvpBNGsCDaKnR_wU2kfJnHcrGx2lpkJxAN5T7G0edUrPqNichPYoSHskw-JSGAOJ65BCaVpgRMcmX2k8aY1y7p2TjWWXg0tNGXDneNENQ_uxbX-qLRFoRzRqFquFkOZk59ur6hG0qA8ICQ49xgRLn2Xe5nBgR4kGOFOIsFY3sDPv_IFmpw63qgAAAA&shmds=v1_Ac3VAoyue981k9rEwvQbctiGkxouaaVDDr0H5JUfUVsUjbxKYA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=z7fqGUGVjZ64B_QrAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b1ac08546ce6704928b793c/images/D2NyxAZdrfvSIizUMl49LD6qJTVOiHy5swV3gG0A5fU.jpg",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-sr-data-engineer",
+      "job_title": "Sr Data Engineer",
+      "description": "Our PurposeMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a_sustainable_economy where everyone can prosper. We support a wide range of digital payments choices, making transactions_secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest p...",
+      "apply_options": [
+        {
+          "title": "Hiredly",
+          "link": "https://my.hiredly.com/jobs/jobs-malaysia-mastercard-job-sr-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTciBEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiTWFzdGVyY2FyZCIsImh0aWRvY2lkIjoiejdmcUdVR1ZqWjY0Ql9RckFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVd0cFJVSmpkM0Y1V0hkMlMydEpRbkJ6Y1RrM1F6ZFNhMFJHZUMxQldrcG1aRmRrY2tkbldHNWZNRGc1V2w4MmFDMVhYMWRRWVVocmFtWnFUbVF6TTAxM1JWaE1VbXhHT0dsUVdFRjNRM2N6TVVjNWJUQXRjMjF6UlhSa1NVbHVla3cwTW1kelYxOU9iMHB5UVhWRFJVUjJPSEZaVmswNU16UjFSR2RaYmkxWFNqVnBjRTRTRjJnNFFXRmhPRmRSVDBwdGJIRjBjMUIzZERKUGJVRXdHaUpCU0U0d1JUZElSMnh0U201RVdVRnRiRTlFWDNwaWNrOVJTRUpyYW1vM1FsUkIiLCJmY3YiOiIzIiwiZmNfaWQiOiJ6N2ZxR1VHVmpaNjRCX1FyQUFBQUFBPT0ifQ=="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVvd0RDc3dDUVVSRVlsZGxZV1JxVlVOcGEwNTRVaTFDYkdveFJ6WjFibUpTTFhwTmRubFRSMUZZTUVsa2JscGthV2xaU20xb1NVSm5MWFJIZGtsaFVWUXllRlpGWW5CdmJrTndNekJ2ZVVKc1QzWlRVVTFNUWxWSWJrUm5UMjV3WkRnelRrVklaVnBQZG1oalowbHhWRlpVYjFaeVQyRTFlRTlsYm1GeVMyTlJPVXR4UTE5SGNuaDFXSEpSWjJWTFNYSjBVMU5TU0RKU1JYVnZZV00wWTE5dWJHNDBWM1ZRVm1GaGFqVkNORVE0TVRWR2FFSkpNSEJYZEhBemNVaDRSRTlNWVVKZlNrUXRkSEpZUjBscmNVZGhaa0oxYUZOWlJFWlhSM1J5UzNCWVRXcGtUamxzU1RWWFVGSkxMUzF0YnpGeE5VOUZlVTB5UlRCSVJ6TnJVVTB3VkRGMVUyNU5ZMUE1Y1hSa1gweHNZbWhHUkdNMlVtZDBXRkZKVkUxRWVGSlpRMmxzWWxKbFdIRk5PVE5RZGpGWE5sazBSVGxsTFRSME9GRjBaRlZDZUdSUU4wZFBhMmR1TW5SWmMwOXhibmNTRjJnNFFXRmhPRmRSVDBwdGJIRjBjMUIzZERKUGJVRXdHaUpCU0U0d1JUZEdhbmg2VFVka2EwRjRPRlY1YTNSUGJsVnFjazVhWnpST2JrTm4iLCJmY3YiOiIzIn0=",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVvd0RDc3dDUVVSRVlsZGxZV1JxVlVOcGEwNTRVaTFDYkdveFJ6WjFibUpTTFhwTmRubFRSMUZZTUVsa2JscGthV2xaU20xb1NVSm5MWFJIZGtsaFVWUXllRlpGWW5CdmJrTndNekJ2ZVVKc1QzWlRVVTFNUWxWSWJrUm5UMjV3WkRnelRrVklaVnBQZG1oalowbHhWRlpVYjFaeVQyRTFlRTlsYm1GeVMyTlJPVXR4UTE5SGNuaDFXSEpSWjJWTFNYSjBVMU5TU0RKU1JYVnZZV00wWTE5dWJHNDBWM1ZRVm1GaGFqVkNORVE0TVRWR2FFSkpNSEJYZEhBemNVaDRSRTlNWVVKZlNrUXRkSEpZUjBscmNVZGhaa0oxYUZOWlJFWlhSM1J5UzNCWVRXcGtUamxzU1RWWFVGSkxMUzF0YnpGeE5VOUZlVTB5UlRCSVJ6TnJVVTB3VkRGMVUyNU5ZMUE1Y1hSa1gweHNZbWhHUkdNMlVtZDBXRkZKVkUxRWVGSlpRMmxzWWxKbFdIRk5PVE5RZGpGWE5sazBSVGxsTFRSME9GRjBaRlZDZUdSUU4wZFBhMmR1TW5SWmMwOXhibmNTRjJnNFFXRmhPRmRSVDBwdGJIRjBjMUIzZERKUGJVRXdHaUpCU0U0d1JUZEdhbmg2VFVka2EwRjRPRlY1YTNSUGJsVnFjazVhWnpST2JrTm4iLCJmY3YiOiIzIn0%3D&q=data+engineer"
+  }
+}
