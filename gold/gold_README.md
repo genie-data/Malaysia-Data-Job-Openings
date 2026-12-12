@@ -64,9 +64,9 @@ Each tool's regex is run against the lower-cased title and description (`crossJo
 - **Tool percentages use only full-description jobs as the denominator.** Using all postings would understate every tool by roughly a third.
 - Role counts use all kept postings, since a summary still has a usable title.
 
-**2. Reposts (about 11% of kept listings).** The same job is often listed several times: by recruitment agencies, on several boards, or in several cities. One employer listed one job in five cities.
+**2. Reposts (about 12% of kept listings).** The same job is often listed several times: by recruitment agencies, on several boards, or in several cities. One employer listed one job in five cities.
 - `job_key` = hash of normalised company + title (lower-cased, punctuation collapsed). Location is deliberately left out, because the same job is often listed under different cities.
-- All aggregates count **distinct jobs** (`job_key`), not listings: 522 kept listings → 465 jobs (as of 7 Dec 2026).
+- All aggregates count **distinct jobs** (`job_key`), not listings: 587 kept listings → 515 jobs (as of 10 Dec 2026).
 
 **3. Spam sources.** A few listings come from South African template sites and a recruiter post with no content. They are excluded through `config/source_filters.yaml` (`exclude_reason = spam_source`).
 

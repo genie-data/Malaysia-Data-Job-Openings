@@ -3,7 +3,7 @@
 **TL;DR**
 - **Question:** which tools, platforms and clouds do Malaysian employers ask for in data jobs, and how does that differ by role and seniority?
 - **Stack:** SerpApi + GitHub Actions → Databricks lakehouse (Auto Loader, Delta Lake, SCD2 `MERGE`, Unity Catalog), run daily as a Databricks Job with assertions in every layer and failure alerts.
-- **Headline:** across 465 jobs, SQL (68%) and Python (58%) are the baseline and the market is Microsoft-centred (Power BI 37% vs Tableau 20%, Azure 23% vs AWS 16%); only 12% of data engineer jobs are open to juniors.
+- **Headline:** across 515 jobs, SQL (69%) and Python (59%) are the baseline and the market is Microsoft-centred (Power BI 38% vs Tableau 21%, Azure 25% vs AWS 18%); only 12% of data engineer jobs are open to juniors.
 - **Read more:** [Architecture](#architecture) · [Findings](#findings) · [Data engineer deep dive](#data-engineer-deep-dive) · [Trade-offs and risks](#constraints-trade-offs-and-risks)
 
 <img src="docs/charts/top_tools.png" alt="Most-requested tools in Malaysian data job ads" width="640">
@@ -31,7 +31,7 @@ Ingestion runs in GitHub Actions; processing is a medallion lakehouse on Databri
 | 4 | Databricks Job running sync → bronze → silver → gold daily, assertions, run log, failure alerts | ✅ Done (health dashboard [on hold](#on-hold)) |
 | 5 | Findings: charts + written summary, including a data engineer deep dive | ✅ First version (charts refreshed by hand as data grows) |
 
-Data so far: 5 fetches (25 Nov – 7 Dec 2026), **895 raw listings → 543 distinct postings → 522 kept (spam and non-data titles removed) → 465 distinct jobs** (reposts merged), of which 320 have a full description.
+Data so far: 6 fetches (25 Nov – 10 Dec 2026), **1,063 raw listings → 609 distinct postings → 587 kept (spam and non-data titles removed) → 515 distinct jobs** (reposts merged), of which 353 have a full description.
 
 ---
 
@@ -104,19 +104,19 @@ Layer-specific design notes: [`bronze/bronze_README.md`](bronze/bronze_README.md
 
 ## Findings
 
-Based on 465 distinct jobs from 5 fetches (25 Nov – 7 Dec 2026), 320 of them with a full description. Tool percentages are shares of **jobs with a full description** that mention the tool (summaries are too short to list tools; see [design decision 7](#7-about-a-third-of-descriptions-are-summaries)).
+Based on 515 distinct jobs from 6 fetches (25 Nov – 10 Dec 2026), 353 of them with a full description. Tool percentages are shares of **jobs with a full description** that mention the tool (summaries are too short to list tools; see [design decision 7](#7-about-a-third-of-descriptions-are-summaries)).
 
 **Framing:** these numbers measure what companies **ask for in job ads**, not what they actually use, and only what Google Jobs returns for the configured search terms. Two weeks of data is a snapshot, not a trend.
 
 ### All data roles
 
-- **Data engineer is the most advertised role** (147 jobs), ahead of data analyst (99), data scientist (93), analytics engineer (50) and BI developer (42).
-- **SQL (68%) and Python (58%)** are the baseline for every data role.
-- **The market is Microsoft-centred:** Microsoft tools appear in half of all jobs. Power BI (37%) is well ahead of Tableau (20%), and Azure (23%) is ahead of AWS (16%) and GCP (11%).
-- **Each role has a clear profile:** data analysts are asked for Power BI (58%) and Excel (53%); data scientists for Python (85%) and GenAI (36%); analytics engineers for SQL (82%), Spark (42%) and Databricks (33%); BI developers for SQL (86%), Power BI (61%) and Tableau (54%).
-- **"Analytics engineer" titles look like data engineering:** they mention Spark (42%) and Databricks (33%) at least as often as data engineer titles do (35% and 32%).
+- **Data engineer is the most advertised role** (169 jobs), ahead of data analyst (110), data scientist (101), analytics engineer (53) and BI developer (43).
+- **SQL (69%) and Python (59%)** are the baseline: each appears in at least 4 in 10 jobs for every role in the heatmap below.
+- **The market is Microsoft-centred:** Microsoft tools appear in half of all jobs. Power BI (38%) is well ahead of Tableau (21%), and Azure (25%) is ahead of AWS (18%) and GCP (13%).
+- **Each role has a clear profile:** data analysts are asked for Power BI (58%) and Excel (49%); data scientists for Python (86%) and GenAI (34%); analytics engineers for SQL (82%), Spark (39%) and Databricks (33%); BI developers for SQL (86%), Power BI (64%) and Tableau (54%).
+- **"Analytics engineer" titles look like data engineering:** they mention Spark (39%) and Databricks (33%) about as often as data engineer titles do (38% and 32%).
 - **Entry-level titles are scarce:** where a title states a level, senior titles outnumber intern/junior roughly 4 to 1.
-- **Recruitment agencies post a lot:** Michael Page, Hays, Randstad and Robert Walters are among the 15 biggest posters, next to Mastercard, Luxoft, EY, Grab and Shopee.
+- **Recruitment agencies post a lot:** Michael Page, Randstad, Hays and Robert Walters are among the 15 biggest posters, next to Mastercard, Luxoft, EY, Grab and Shopee.
 
 ![Most-requested tools](docs/charts/top_tools.png)
 ![Jobs by role and seniority](docs/charts/roles_seniority.png)
@@ -126,13 +126,13 @@ Based on 465 distinct jobs from 5 fetches (25 Nov – 7 Dec 2026), 320 of them w
 
 ### Data engineer deep dive
 
-147 distinct data engineer jobs, 96 with a full description.
+169 distinct data engineer jobs, 111 with a full description.
 
-- **Only 12% are open to juniors** (17 of 147): 9 have an intern or junior title, and 8 have no level in the title but ask for 2 years of experience or less. A third have a senior or lead title, and another 27% have no level in the title but ask for 3+ years. See [design decision 12](#12-junior-friendly-reading-the-level-beyond-the-title) for how this is measured.
-- **Pay:** 48 of 147 ads show a salary, and none of them is an intern or junior role, so entry-level pay can't be measured yet. Senior titles have a median of **RM 11.8k a month** (12 ads); jobs with no level in the title have a median of **RM 9.3k** (36 ads). Means and ranges are printed in the notebook.
-- **Core stack:** SQL (78%), Python (52%), Azure (46%), Spark (35%), Databricks (32%), CI/CD (31%) and AWS (30%). For data engineers, Azure is the main cloud, well ahead of AWS (30%) and GCP (21%).
-- **Rising and falling skills (early signal only):** comparing jobs posted before 28 Nov with jobs posted from 28 Nov, Microsoft Fabric rose (+12 percentage points), and GCP, Kafka, AWS, Airflow, Synapse, BigQuery and Kubernetes fell, all passing a significance test. With 48 jobs per half and the falls moving together, this most likely reflects a few employers posting several similar ads (e.g. a GCP + Kafka stack) rather than a market shift. Fabric up and Synapse down does match Microsoft moving Synapse users to Fabric, but it is too early to call.
-- **Location:** almost half are in Kuala Lumpur (70), then Petaling Jaya (19); only 3% are marked work-from-home.
+- **Only 12% are open to juniors** (21 of 169): 12 have an intern or junior title, and 9 have no level in the title but ask for 2 years of experience or less. A third have a senior or lead title, and another 27% have no level in the title but ask for 3+ years. See [design decision 12](#12-junior-friendly-reading-the-level-beyond-the-title) for how this is measured.
+- **Pay:** 58 of 169 ads show a salary, and none of them is an intern or junior role, so entry-level pay can't be measured yet. Senior titles have a median of **RM 11.7k a month** (16 ads); jobs with no level in the title have a median of **RM 10.0k** (42 ads). Means and ranges are printed in the notebook.
+- **Core stack:** SQL (78%), Python (54%), Azure (48%), Spark (38%), AWS (36%), Databricks (32%) and CI/CD (30%). Azure is the main cloud for data engineers, ahead of AWS (36%) and GCP (25%).
+- **Rising and falling skills: no reliable trend yet.** This compares jobs posted before 28 Nov (48) with jobs posted from 28 Nov (63). Of the 12 biggest changes, only Docker, Kubernetes and Synapse pass the significance test, each down 12 percentage points. One fetch earlier, GCP, Kafka, AWS, Airflow and BigQuery also passed as falling; they no longer do, and Microsoft Fabric's rise has dropped out of the 12 biggest changes. Results that flip with one more fetch most likely reflect a short window and employers posting batches of similar ads, so the three remaining falls shouldn't be read as a market shift either.
+- **Location:** 44% are in Kuala Lumpur (75), then Petaling Jaya (21); only 4% are marked work-from-home.
 
 ![Data engineer jobs open to juniors](docs/charts/de_junior_friendly.png)
 ![Data engineer pay by seniority](docs/charts/de_pay.png)
@@ -236,7 +236,7 @@ Tool statistics looked low, and 64 postings matched no tool at all, including pl
 
 ### 8. Reposts: count jobs, not listings
 
-The same job is often listed several times: by recruitment agencies, on several boards, or in several cities (one employer listed one job in five cities). In gold, a `job_key` (normalised company + title) merges these. Today **522 kept listings → 465 jobs (about 11% reposts)**, and every aggregate counts distinct jobs.
+The same job is often listed several times: by recruitment agencies, on several boards, or in several cities (one employer listed one job in five cities). In gold, a `job_key` (normalised company + title) merges these. Today **587 kept listings → 515 jobs (about 12% reposts)**, and every aggregate counts distinct jobs.
 
 ### 9. Roles: title rules first, description scoring deferred
 
@@ -267,8 +267,8 @@ About 60% of data engineer titles don't state a level, so title-based seniority 
 | Unstable `job_id` | Every row | Decode and use `htidocid` |
 | Job-board metadata noise | 4 of 5 early "changes" | Narrower hash, sticky salary/schedule |
 | Aggregator summaries | ~31% of jobs | `has_full_description`; tool % denominator = full descriptions |
-| Reposts | ~11% of kept listings | `job_key`; aggregates count distinct jobs |
-| Spam sources and non-data titles | 21 of 543 postings | `config/source_filters.yaml` and the `non_data` title rule |
+| Reposts | ~12% of kept listings | `job_key`; aggregates count distinct jobs |
+| Spam sources and non-data titles | 22 of 609 postings | `config/source_filters.yaml` and the `non_data` title rule |
 | Salary shown | ~22% of raw listings | Parsed only in `findings_charts`; findings show `n` next to every pay figure |
 | Non-Malaysian job with a Malaysian location | ≥1 | Not filterable cheaply; documented (US$ salaries are skipped) |
 
@@ -333,7 +333,7 @@ pytest -v
 - **Summaries.** About a third of jobs can't contribute to tool statistics.
 - **Rule-based labels.** Role labels are not yet checked against a hand-labelled sample.
 - **Levels and pay are heuristics.** Years of experience and salaries are read from text with regexes. Only about a third of data engineer ads show a salary, and no entry-level one does yet.
-- **Trends.** The window is two weeks. The rising/falling test treats every job as independent, so a few employers posting many similar ads can look like a market shift.
+- **Trends.** The window is two weeks. The rising/falling test treats every job as independent, so a few employers posting many similar ads can look like a market shift; one extra fetch was enough to overturn most of the earlier "significant" changes.
 - **Deduplication.** Some title variants of the same job are not merged.
 
 ---
@@ -352,7 +352,7 @@ pytest -v
 | Monthly trend charts (`agg_tools_by_month`) | Needs at least 3 months of data to mean anything | Around March 2027 |
 | Company-aware trend test | The current test counts jobs, so one employer's batch of similar ads can look significant | Before relying on the rising/falling skills chart |
 | Salary and years-of-experience parsing in gold | Currently computed only inside `findings_charts` | When another notebook or a dashboard needs pay or levels |
-| Description-based role scoring for `unclear` titles | Only 23 jobs (5%) are `unclear` | If the `unclear` share grows |
+| Description-based role scoring for `unclear` titles | Only 26 jobs (5%) are `unclear` | If the `unclear` share grows |
 | Hand-labelled evaluation of the role rules | Time | Before making stronger role-level claims |
 | Automating `findings_charts` | Writing PNGs from the Job would edit the prod folder | A route that doesn't touch prod (e.g. write to a Volume, commit from GitHub Actions) |
 | Fetching on days 29–31 | 10 runs × 24 calls fits the 250-search free tier | A bigger SerpApi quota |
