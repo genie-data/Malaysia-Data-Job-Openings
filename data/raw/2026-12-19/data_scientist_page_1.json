@@ -1,0 +1,461 @@
+{
+  "search_metadata": {
+    "id": "6b261d0c4188d5d5e2fbcdcb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/7I4HPXFNq4vO8aO53OeCMOflFVo58pyWgu6jhn1Y0Hk/6b261d0c4188d5d5e2fbcdcb.json",
+    "markdown_endpoint": "https://serpapi.com/searches/7I4HPXFNq4vO8aO53OeCMOflFVo58pyWgu6jhn1Y0Hk/6b261d0c4188d5d5e2fbcdcb.md",
+    "created_at": "2026-12-19 05:58:36 UTC",
+    "processed_at": "2026-12-19 05:58:36 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=data+scientist&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/7I4HPXFNq4vO8aO53OeCMOflFVo58pyWgu6jhn1Y0Hk/6b261d0c4188d5d5e2fbcdcb.html",
+    "total_time_taken": 0.52
+  },
+  "search_parameters": {
+    "q": "data scientist",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvO21RwVWWgzpM32btC-D4S7l84c4dmvPrZSUIHvkpCmKqdV6A8To5wJGzVEtEb-kQTmpGN5tN5M6UOvc7Ue8Yy5qUwHXEhPBSVWDPVyk9TIoBQxslp6HyWVWS6IOB8QvCb0rpHA",
+        "q": "data scientist remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvO21RwVWWgzpM32btC-D4S7l84c4dmvPrZSUIHvkpCmKqdV6A8To5wJGzVEtEb-kQTmpGN5tN5M6UOvc7Ue8Yy5qUwHXEhPBSVWDPVyk9TIoBQxslp6HyWVWS6IOB8QvCb0rpHA&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQxKsJKAB6BAgZEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbyT2W-ZyUIdqv7s2sE-FvO21RwVWWgzpM32btC-D4S7l84c4dmvPrZSUIHvkpCmKqdV6A8To5wJGzVEtEb-kQTmpGN5tN5M6UOvc7Ue8Yy5qUwHXEhPBSVWDPVyk9TIoBQxslp6HyWVWS6IOB8QvCb0rpHA"
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltjtsEL84p3gLmJ83JRTLcJIUN09mzDr-BP9v6tgafE3arjUEE38B37DCX8iFtVOl7s5UYinuqZxRjqtQMe4E6C76QNFfHX0IOD5fIYii_uaXUtnUWfPBhPttdbuEg00qSuLrla74oBZFHhIpNQ5HTXFJ4640VVtmmIlDAUE22E8PrlPfBvWWkom_SLXEn-VWAWwH0PJHvLKg9ONDoFztNXLCWRhnn0PniI6Ppfuhe838RAGNnnAY4OojynCUUbM6uMAjIMZP1djTEjca_n5J_j8UvMzmw",
+            "q": "data scientist full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltjtsEL84p3gLmJ83JRTLcJIUN09mzDr-BP9v6tgafE3arjUEE38B37DCX8iFtVOl7s5UYinuqZxRjqtQMe4E6C76QNFfHX0IOD5fIYii_uaXUtnUWfPBhPttdbuEg00qSuLrla74oBZFHhIpNQ5HTXFJ4640VVtmmIlDAUE22E8PrlPfBvWWkom_SLXEn-VWAWwH0PJHvLKg9ONDoFztNXLCWRhnn0PniI6Ppfuhe838RAGNnnAY4OojynCUUbM6uMAjIMZP1djTEjca_n5J_j8UvMzmw&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGxAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltjtsEL84p3gLmJ83JRTLcJIUN09mzDr-BP9v6tgafE3arjUEE38B37DCX8iFtVOl7s5UYinuqZxRjqtQMe4E6C76QNFfHX0IOD5fIYii_uaXUtnUWfPBhPttdbuEg00qSuLrla74oBZFHhIpNQ5HTXFJ4640VVtmmIlDAUE22E8PrlPfBvWWkom_SLXEn-VWAWwH0PJHvLKg9ONDoFztNXLCWRhnn0PniI6Ppfuhe838RAGNnnAY4OojynCUUbM6uMAjIMZP1djTEjca_n5J_j8UvMzmw"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltirnwNZY7Rrp-zJSFoZEG8v34q6TcFERZgELGiK57yuObhHcLV-e0U4R9FHZ9Igj1WipBBDLhiGxVxNEFDa9NKmgoQHk-VYZpqmxfxOM7QOafbnNmAJcCcITjeoudGJyPmX5tK1vuv6Z3XdaJ7WkAM3VOIMDGQCZcyrl1cVKmjgdT3nT8025qrG33CgpvAQ3ulPGVlTTWdII8_L5Ip-bJaWK0EUQYmos609lQAS6cblTILXQzgs2Ve1fRvHfpndlkR_m7yZnBumUXQIzmUrpfJ4BqKFWg",
+            "q": "data scientist part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltirnwNZY7Rrp-zJSFoZEG8v34q6TcFERZgELGiK57yuObhHcLV-e0U4R9FHZ9Igj1WipBBDLhiGxVxNEFDa9NKmgoQHk-VYZpqmxfxOM7QOafbnNmAJcCcITjeoudGJyPmX5tK1vuv6Z3XdaJ7WkAM3VOIMDGQCZcyrl1cVKmjgdT3nT8025qrG33CgpvAQ3ulPGVlTTWdII8_L5Ip-bJaWK0EUQYmos609lQAS6cblTILXQzgs2Ve1fRvHfpndlkR_m7yZnBumUXQIzmUrpfJ4BqKFWg&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGxAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbb6KNt_G7wH5SHNkj2MnKaJKMws60Q95ioz0YkZRltirnwNZY7Rrp-zJSFoZEG8v34q6TcFERZgELGiK57yuObhHcLV-e0U4R9FHZ9Igj1WipBBDLhiGxVxNEFDa9NKmgoQHk-VYZpqmxfxOM7QOafbnNmAJcCcITjeoudGJyPmX5tK1vuv6Z3XdaJ7WkAM3VOIMDGQCZcyrl1cVKmjgdT3nT8025qrG33CgpvAQ3ulPGVlTTWdII8_L5Ip-bJaWK0EUQYmos609lQAS6cblTILXQzgs2Ve1fRvHfpndlkR_m7yZnBumUXQIzmUrpfJ4BqKFWg"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-T-J1k82qDHlBxF381CRmIZAfUxYlz3-pMls8eFS55UPwMw3A1XBaNQAuNQiBwnI8knh6TH2cvPASuPcoPtdDcKYPzy3ZOKBgLrYUctrl1lfQPkYqwgu2uWY03vc93ek5AdXpH5GJ23P5KtAn59G3eYzKzygpC9R9wc-PRxlU9Nx4Qz54RaX0Ap56NbpFslUOhkmkj2PyCkOnVrK7QUbQ0gRUQcyCgOER9IokC4IJs0Rqv2FL0nFmYxvPUbynvvLkPv2lw3anpncfGzyKB9Q0DR6OlPh",
+            "q": "data scientist contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-T-J1k82qDHlBxF381CRmIZAfUxYlz3-pMls8eFS55UPwMw3A1XBaNQAuNQiBwnI8knh6TH2cvPASuPcoPtdDcKYPzy3ZOKBgLrYUctrl1lfQPkYqwgu2uWY03vc93ek5AdXpH5GJ23P5KtAn59G3eYzKzygpC9R9wc-PRxlU9Nx4Qz54RaX0Ap56NbpFslUOhkmkj2PyCkOnVrK7QUbQ0gRUQcyCgOER9IokC4IJs0Rqv2FL0nFmYxvPUbynvvLkPv2lw3anpncfGzyKB9Q0DR6OlPh&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGxAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXuYMy1M9lf56zrgdC3jKx-T-J1k82qDHlBxF381CRmIZAfUxYlz3-pMls8eFS55UPwMw3A1XBaNQAuNQiBwnI8knh6TH2cvPASuPcoPtdDcKYPzy3ZOKBgLrYUctrl1lfQPkYqwgu2uWY03vc93ek5AdXpH5GJ23P5KtAn59G3eYzKzygpC9R9wc-PRxlU9Nx4Qz54RaX0Ap56NbpFslUOhkmkj2PyCkOnVrK7QUbQ0gRUQcyCgOER9IokC4IJs0Rqv2FL0nFmYxvPUbynvvLkPv2lw3anpncfGzyKB9Q0DR6OlPh"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-Qce3n4SowispfJrD4zQH2Jep3k3mvg8E1Nb5NiWhip3YByGT7oCi51yKJrENxHpR3pI14hEMGvIQLFEvp0t9xhmOU4nzihPxt5FoQGD_1aXWOYuXg_aZPYIvgOajOX3YtDJ4cCQU7jXHF5MjthiZ3QueCBlgWhV3tsD_3Hd7pRyNSkpcYih0tBjVFDzcGEYoORkpgjYtk3TRSAhuhxhHjmy8ZQhbSWQnM_-3iTVlGB18Gj31iAnmxOsuzZuJ_-X00W__nupW3qqrmve-B8aoSHzyf0HUi9MZu0o979BVvkF8vCmSUQ",
+            "q": "data scientist internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-Qce3n4SowispfJrD4zQH2Jep3k3mvg8E1Nb5NiWhip3YByGT7oCi51yKJrENxHpR3pI14hEMGvIQLFEvp0t9xhmOU4nzihPxt5FoQGD_1aXWOYuXg_aZPYIvgOajOX3YtDJ4cCQU7jXHF5MjthiZ3QueCBlgWhV3tsD_3Hd7pRyNSkpcYih0tBjVFDzcGEYoORkpgjYtk3TRSAhuhxhHjmy8ZQhbSWQnM_-3iTVlGB18Gj31iAnmxOsuzZuJ_-X00W__nupW3qqrmve-B8aoSHzyf0HUi9MZu0o979BVvkF8vCmSUQ&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGxAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXCBUnuwzDra6pxDjDbDj-Qce3n4SowispfJrD4zQH2Jep3k3mvg8E1Nb5NiWhip3YByGT7oCi51yKJrENxHpR3pI14hEMGvIQLFEvp0t9xhmOU4nzihPxt5FoQGD_1aXWOYuXg_aZPYIvgOajOX3YtDJ4cCQU7jXHF5MjthiZ3QueCBlgWhV3tsD_3Hd7pRyNSkpcYih0tBjVFDzcGEYoORkpgjYtk3TRSAhuhxhHjmy8ZQhbSWQnM_-3iTVlGB18Gj31iAnmxOsuzZuJ_-X00W__nupW3qqrmve-B8aoSHzyf0HUi9MZu0o979BVvkF8vCmSUQ"
+        }
+      ]
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C6_4CS-BmZjWL0epVDijvEI4lD0zgeW_UQk82S9HhYbVPOLrj4CMw87z1G9JHL9HnlkO-2XdYi-WwDXWd9vWsQqpFKT1zaD8T1mFKWMAIrQ_kvUpZ4aKnQ7n0XPt4_GEH0VQ40yntP84qPhPV1ct-H-9z-JMHJAy9qRUh27z40gI3y8OJ8NSea9d-MpCYEs5PqJ5i4ONiKmwXEsSCEBAU4dppQPcqEax7DssQBIq2Ml3_Vngbsze0mq72RXLpiDSwcpmE_ZXHaKiVhd1VfnAAbtJCxYl4UQDjQNX0yLt98UzkQyK_X1jEHLEgeyln0v_E3cTjBA",
+            "q": "data scientist since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C6_4CS-BmZjWL0epVDijvEI4lD0zgeW_UQk82S9HhYbVPOLrj4CMw87z1G9JHL9HnlkO-2XdYi-WwDXWd9vWsQqpFKT1zaD8T1mFKWMAIrQ_kvUpZ4aKnQ7n0XPt4_GEH0VQ40yntP84qPhPV1ct-H-9z-JMHJAy9qRUh27z40gI3y8OJ8NSea9d-MpCYEs5PqJ5i4ONiKmwXEsSCEBAU4dppQPcqEax7DssQBIq2Ml3_Vngbsze0mq72RXLpiDSwcpmE_ZXHaKiVhd1VfnAAbtJCxYl4UQDjQNX0yLt98UzkQyK_X1jEHLEgeyln0v_E3cTjBA&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGhAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXDuR0ZyvcfMFSEK9JPdR8C6_4CS-BmZjWL0epVDijvEI4lD0zgeW_UQk82S9HhYbVPOLrj4CMw87z1G9JHL9HnlkO-2XdYi-WwDXWd9vWsQqpFKT1zaD8T1mFKWMAIrQ_kvUpZ4aKnQ7n0XPt4_GEH0VQ40yntP84qPhPV1ct-H-9z-JMHJAy9qRUh27z40gI3y8OJ8NSea9d-MpCYEs5PqJ5i4ONiKmwXEsSCEBAU4dppQPcqEax7DssQBIq2Ml3_Vngbsze0mq72RXLpiDSwcpmE_ZXHaKiVhd1VfnAAbtJCxYl4UQDjQNX0yLt98UzkQyK_X1jEHLEgeyln0v_E3cTjBA"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84TrUouKqqKFYH_rD-B3kU0i5M98wANkSmdQsio1329GAmHs5TJI0oztZATVZgOqN81U3OYnCuHFH_SM0lO6o58blZqjqIKXdZaNiMlsiZxZP1fwziPc7v2z5gRpbgv3EpNvCtE5iNUbWrzof3MGAOk9A-zu2aTSSGixRo5UN4Qw3YL6ikMWcAIArk4zcXo_F5ffQtcvur_6Me-YXXb6_jeapYbTaueRZ5-uEhIC2QzVKjuMJIypWjDnRYgHwX-pyhLL_Vk4r9tgkpgLy_9oh8a8PGoKMfjEUWixxvFqt2flS9gH-BqjwHIUPLONm40txDAc2f4U",
+            "q": "data scientist in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84TrUouKqqKFYH_rD-B3kU0i5M98wANkSmdQsio1329GAmHs5TJI0oztZATVZgOqN81U3OYnCuHFH_SM0lO6o58blZqjqIKXdZaNiMlsiZxZP1fwziPc7v2z5gRpbgv3EpNvCtE5iNUbWrzof3MGAOk9A-zu2aTSSGixRo5UN4Qw3YL6ikMWcAIArk4zcXo_F5ffQtcvur_6Me-YXXb6_jeapYbTaueRZ5-uEhIC2QzVKjuMJIypWjDnRYgHwX-pyhLL_Vk4r9tgkpgLy_9oh8a8PGoKMfjEUWixxvFqt2flS9gH-BqjwHIUPLONm40txDAc2f4U&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGhAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXfBRaI2gQoAYnaCdGfwN84TrUouKqqKFYH_rD-B3kU0i5M98wANkSmdQsio1329GAmHs5TJI0oztZATVZgOqN81U3OYnCuHFH_SM0lO6o58blZqjqIKXdZaNiMlsiZxZP1fwziPc7v2z5gRpbgv3EpNvCtE5iNUbWrzof3MGAOk9A-zu2aTSSGixRo5UN4Qw3YL6ikMWcAIArk4zcXo_F5ffQtcvur_6Me-YXXb6_jeapYbTaueRZ5-uEhIC2QzVKjuMJIypWjDnRYgHwX-pyhLL_Vk4r9tgkpgLy_9oh8a8PGoKMfjEUWixxvFqt2flS9gH-BqjwHIUPLONm40txDAc2f4U"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rFNUC5BK1y2QvB45N4JYp6HaxVoQpHQvBWr3tOKBeArze1qoCEAdg9KV8XBU1B--Hr56L-Ei1uud66FmMpqCLKvrlfMCiE1AMj6UtuXaNAwPgZGAAulto5hSgUL_Ofco5UegQWmSZZXJ-Fw-ty4XbaDpC8wlSFIMSaMrnXKrk_q-RvoehAhH-b1uefvBaVuvzJY1lqfRIInSCzGO0ur5bel2iqFygz26XNPi2mE_xc1k2DCT6as5kanmvgpoGUDf3WUBH1BLcdVxCR2kj8Kb_T5YTfQoGSS3rKLNQtrOv9SgF3Hc6qehCjEUt3Iq1w8QPfKYZvA",
+            "q": "data scientist in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rFNUC5BK1y2QvB45N4JYp6HaxVoQpHQvBWr3tOKBeArze1qoCEAdg9KV8XBU1B--Hr56L-Ei1uud66FmMpqCLKvrlfMCiE1AMj6UtuXaNAwPgZGAAulto5hSgUL_Ofco5UegQWmSZZXJ-Fw-ty4XbaDpC8wlSFIMSaMrnXKrk_q-RvoehAhH-b1uefvBaVuvzJY1lqfRIInSCzGO0ur5bel2iqFygz26XNPi2mE_xc1k2DCT6as5kanmvgpoGUDf3WUBH1BLcdVxCR2kj8Kb_T5YTfQoGSS3rKLNQtrOv9SgF3Hc6qehCjEUt3Iq1w8QPfKYZvA&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGhAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXZc90SgsydrRVdi6C8O48rFNUC5BK1y2QvB45N4JYp6HaxVoQpHQvBWr3tOKBeArze1qoCEAdg9KV8XBU1B--Hr56L-Ei1uud66FmMpqCLKvrlfMCiE1AMj6UtuXaNAwPgZGAAulto5hSgUL_Ofco5UegQWmSZZXJ-Fw-ty4XbaDpC8wlSFIMSaMrnXKrk_q-RvoehAhH-b1uefvBaVuvzJY1lqfRIInSCzGO0ur5bel2iqFygz26XNPi2mE_xc1k2DCT6as5kanmvgpoGUDf3WUBH1BLcdVxCR2kj8Kb_T5YTfQoGSS3rKLNQtrOv9SgF3Hc6qehCjEUt3Iq1w8QPfKYZvA"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-gxN_Ztu98r-KpSOKfr--SsbM8crhviX86aScybG1Nnk_Kh51VzpeXoQR_M4jY4gUPdvnO96ooJ4CQhbGvACYRiYaKThn07eqb82fhaNDxGjyLNpbFSdL-A_YLX9nhkwQDY8-dB_wPxgLJEqyxnPMyxyESrIqnGTbYySWzwFDzH-HroWcD32m517gTbPi_8HjgbxJa6TpDOSEtNXHBmficbxV6mbX5UK1hBcKLP4VimyNhIgGMDJ2PCsw3wlA_fdLRHRWlyA_kgap3-cinQkeCaIFKiOrJL_6eJzJC-bYYxnsk3MzElIj54o6PAl2A92Uz0QKgHo",
+            "q": "data scientist in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=756e177afbe83749&gl=my&hl=en&sxsrf=AKL5yDiH-wu1EZwzvM4L2jhPYWZE4zW07Q:1797659916846&q=data+scientist+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-gxN_Ztu98r-KpSOKfr--SsbM8crhviX86aScybG1Nnk_Kh51VzpeXoQR_M4jY4gUPdvnO96ooJ4CQhbGvACYRiYaKThn07eqb82fhaNDxGjyLNpbFSdL-A_YLX9nhkwQDY8-dB_wPxgLJEqyxnPMyxyESrIqnGTbYySWzwFDzH-HroWcD32m517gTbPi_8HjgbxJa6TpDOSEtNXHBmficbxV6mbX5UK1hBcKLP4VimyNhIgGMDJ2PCsw3wlA_fdLRHRWlyA_kgap3-cinQkeCaIFKiOrJL_6eJzJC-bYYxnsk3MzElIj54o6PAl2A92Uz0QKgHo&udm=8&sa=X&ved=2ahUKEwiq3ZSG5d6YAxWGrYkEHXzEPIgQkbEKegQIGhAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=data+scientist+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXbIEvcxnWqAX6eFrAu91-gxN_Ztu98r-KpSOKfr--SsbM8crhviX86aScybG1Nnk_Kh51VzpeXoQR_M4jY4gUPdvnO96ooJ4CQhbGvACYRiYaKThn07eqb82fhaNDxGjyLNpbFSdL-A_YLX9nhkwQDY8-dB_wPxgLJEqyxnPMyxyESrIqnGTbYySWzwFDzH-HroWcD32m517gTbPi_8HjgbxJa6TpDOSEtNXHBmficbxV6mbX5UK1hBcKLP4VimyNhIgGMDJ2PCsw3wlA_fdLRHRWlyA_kgap3-cinQkeCaIFKiOrJL_6eJzJC-bYYxnsk3MzElIj54o6PAl2A92Uz0QKgHo"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "Data Scientist (Analytics), Financial Services",
+      "company_name": "Grab",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Grab Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=uXyCp324N2flaulGAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNMQrCQBBAUWxzBBunVImJCDZaCWoglZADhNll2KysM2FnkORA3lNtfvl-8VkUtysaQucjsUU1WF8Y02zR66aEe2RkHzFBR_kdPSnsoBUHSpj9AMLQiIREy_NgNuqprlVTFdTwJ1ReXrUwOZnqpzj9p9cBM40JjfrDcT9VI4ftqsnoIDI8yDBFDtDijOVvmpCD5C-WM1gYqAAAAA&shmds=v1_Ac3VAoyHY7ghDeVV_We3KnVIOCaGD2ig6J-tP4uXaZz9ql-RsA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=uXyCp324N2flaulGAAAAAA%3D%3D",
+      "extensions": [
+        "1 day ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "1 day ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/",
+      "job_title": "Data Scientist (Analytics), Financial Services",
+      "description": "About Grab and Our Workplace\n\nGrab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.\n\nWhy This Role\n\nMost early-career analytics roles hand you a dashboard queue, or ask you to build pipelines. We instead will hand you real questions about how millions of people borrow, pay and save.\n\nGrab Financial Services runs payments, lending, insurance and the digital banks as one team. We serve people across Southeast Asia that traditional banks often overlook. Your work will shape products they use every day.\n\nYou'll also learn analytics the way it's done now, in an AI-first world. Our analysts work alongside AI agents every day. Agents take the first pass at queries and analysis. You'll learn to direct them, check them and build with them from day one. Few teams anywhere work this way yet!\n\nGet To Know The Team\n\nFS Analytics partners with Product, Business, Risk, Design and Engineering across Grab Digital Banks. We sit inside the decisions, not downstream of them. You'll learn from senior analysts who have done this across Grab, and you'll get real ownership early.\n\nGet To Know The Role\n\nYou will use data to understand user needs and be the de-facto Voice of the Customer (users, businesses, merchants, agents) across Digital banks. You will use data to unveil insights to help scale our products. You will promote data-driven decision-making within Grab digital banks and partner with Product Managers, Business Owners, UX Designers, and Engineers to design analytical projects that inform the Product roadmap. You will provide expertise and produce data-driven hypotheses to solve important Product and Business problems, and guide our Financial Services strategies forward.\n\nYou will report into the Senior Analytics Manager and work onsite at our office in Petaling Jaya, Malaysia.\n\nWhat You'll Do\n\nDeliver reliable analysis: Take clearly defined problems and deliver accurate answers with minimal guidance.Learn the experimentation craft: Help design, run and read A/B tests with support from senior analysts. Build your judgement on how to interpret experiment results.Reporting: Build and maintain dashboards, metric definitions and the data your partners rely on. Accuracy is non-negotiable.Work AI-first: Use AI tools every day to write SQL and Python, explore data and speed up your work. Check what they give you before anyone else sees it. Automate the repetitive parts of your job.Keep partners in the loop: Share progress, changes and findings early. Explain what the data says in plain language and with enough context to act on.Own your growth: Ask for feedback, act on it and pick up our best practices quicklyWhat We're Looking For\n\n0 to 3 years in analytics, data science or a related role. Strong internships or research projects count.A degree in Statistics, Economics, Mathematics, Engineering, Computer Science or a related field.Solid SQL and working Python.A good grasp of statistics and hypothesis testing. Hands-on A/B testing experience is a plus.You already work with AI. You use AI tools in your daily work and can show us something you built or automated with them. A side project counts!Clear communication. You can explain an analysis to someone who isn't a data person.Curiosity and a fast learning curve. You ask good questions and don't stay stuck for long.Nice to have: an interest in fintech, lending or banking. Experience with a visualisation tool.\n\nHow We Work\n\nWe get it done: A good answer this week beats a perfect one, and then we iterate.We're comfortable with ambiguity: Not every question is clean. We flag what's unclear, make a sensible call and keep moving.We're proactive. We don't wait to be told. If something looks off, we raise it.Attitude matters as much as output. Outcomes aren't always in our control. Ownership, effort and how we treat each other are.We share freely. Data, code, prompts and lessons. Nobody gatekeeps.Life at Grab\n\nWe care about your well-being at Grab, here are some of the global benefits we offer:\n\nWe have your back with Term Life Insurance and comprehensive Medical Insurance.With GrabFlex, create a benefits package that suits your needs and aspirations.Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leaveWe have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hoursWhat We Stand For At Grab\n\nWe are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+      "apply_options": [
+        {
+          "title": "Grab Careers",
+          "link": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Startup Jobs",
+          "link": "https://startup.jobs/data-scientist-analytics-financial-services-grab-11084583?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/Grab/744000167822079-data-scientist-analytics-financial-services?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-7144167905441375442?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-scientist-analytics-financial-services-grab-petaling-jaya--fj-2525396047?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAoQW5hbHl0aWNzKSwgRmluYW5jaWFsIFNlcnZpY2VzIiwiY29tcGFueV9uYW1lIjoiR3JhYiIsImh0aWRvY2lkIjoidVh5Q3AzMjROMmZsYXVsR0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWW5ONFRuVXlPVjlvVEdwRmRqSldkalpQWlZSWkxXTnFWVUZEWkdOWlN6VkVSM0JKUVVOUE5uZDNNME0xTlVSa1pVWTBiRGd6TmtWV1VWbGhkbUp2UWxGS1EyOWlTRU5yUzIwNVVGOXFVa2sxYWtoWVptOUZMVVEyZG5OeVUxUkJjRlJOWm5BNGVtSTNaVmRQTjNkbFZIZ3hNalpOUVdoUlNuUTNlVkpyYW5wWU5HZzNZVjhTRjBSQ01HMWhObkZ1VFRSaVluQjBVVkJmU1dwNmQxRm5HaUpCU0U0d1JUZElUMUpVWDNRelpUUnZTblJwUjJsNU1GVk9Wa1V6ZVdFNGJrTlIiLCJmY3YiOiIzIiwiZmNfaWQiOiJ1WHlDcDMyNE4yZmxhdWxHQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "AVP/VP, Credit Risk Data Scientist",
+      "company_name": "OCBC Malaysia",
+      "location": "Anywhere",
+      "via": "Workday",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=ClFrNAk_Vn113K2vAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_z3GsQrCQAwAUFz7BzplFu2J4KBOWkEQxKLQtaRnuEbPS2ky1O_wh8XF5fGyzyhb76rSVeUMip7ubHBlfcIBDeHmmZKxGszhJA0oYe9bkARHkRBpsm3NOt04pxrzoIbGPvfycpKokcE9pNEftbbYUxfRqF6uFkPepTAdX4p9AWeM-FZG4PT_F0hM27aWAAAA&shmds=v1_Ac3VAowI0ClDfa8iFuHITxAsxpJ-IYgReuRB5S6jovSG2ZVQ6g&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=ClFrNAk_Vn113K2vAAAAAA%3D%3D",
+      "extensions": [
+        "2 days ago",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://ocbc.wd102.myworkdayjobs.com/en-US/External/job/AVP-VP--Credit-Risk-Data-Scientist_JR00013327",
+      "job_title": "AVP/VP, Credit Risk Data Scientist",
+      "description": "WHO WE ARE: As Singapore’s longest established bank, we have been dedicated to enabling individuals and businesses to achieve their aspirations since 1932. How? By taking the time to truly understand people. From there, we provide support, services, solutions, and career paths that meet their individual needs and desires. Today, we’re on a journey of transformation. Leveraging technology and creativity to become a future-ready learning organisation. But for all that change, our strategic ambition is consistently clear and bold, which is to be Asia’s leading financial services partner for a sustainable future. We invite you to build the bank of the future. Innovate the way we deliver financial services. Work in friendly, supportive teams. Build lasting value in your community. Help people grow their assets, business, and investments. Take your learning as far as you can. Or simply enjoy a vibrant, future-ready career. Your Opportunity Starts Here. Why Join Be a pioneer in leveraging data science to strengthen OCBC’s credit risk management. As a Senior Analyst, you will build and deploy cutting-edge models to predict and mitigate credit losses, directly impacting the bank’s financial health. Enjoy the challenge of working with large datasets, innovative technologies, and a team of talented professionals. It’s a unique opportunity to shape the future of risk management at a leading Asian bank. How you succeed You’ll succeed by applying your data science expertise to solve complex credit risk problems. This requires a deep understanding of statistical modelling, machine learning techniques, and credit risk principles. Proactively identify opportunities to improve model performance and collaborate with stakeholders to implement your solutions. Continuously learn and adapt to the evolving data science landscape. What you do Develop, implement, and maintain machine learning credit risk models supporting the Consumer, Small Business and Wholesale segments of the Group Monitor, back-test and report performance of the models to ensure adherence to performance standards and early detection of weaknesses. Develop and maintain user requirements, parameters and configurations of systems housing the models. Develop in-depth expertise in credit risk modelling methodologies Work closely with independent model validators to ensure compliance to model governance framework and timely closure of validation findings. Engage with auditors and regulators to ensure compliance with relevant requirements. Engage with various stakeholders to develop analytical solutions using model outputs in credit decisioning, business strategies, allowance, and capital assessment. Drive the automation and optimisation of the bank’s existing processes and workflows to improve operational efficiency, minimise manual effort, reduce processing errors, and enhance overall productivity. Who you work with Group Risk Management works independently to protect, build, and drive our businesses. The team supports good decision-making with strong risk analysis and plays a crucial role in sharpening our competitive edge. Optimising risk-adjusted returns, seeking best-in-class practices, protecting the group from unforeseen losses, keeping risk within appetite, embracing change and managing growth in one of the world’s strongest banks. Who you are Degree in Quantitative discipline, such as Data Science, Statistics, Mathematics or Computer Science. Working experience in credit analysis/modelling or credit risk management of Consumer, Small Business and/or Wholesale portfolios. Proficiency in common machine learning tools and frameworks (Scikit-Learn / Tensorflow / PyTorch). Experience with big data technologies such as Hadoop, Hive, Trino and Spark Familiar with the use of CI/CD and DevOps tools such as Jira, Jenkins and Git. Experience in production deployment and maintenance of machine learning solutions. Analytical and independent thinker with strong written and verbal communication skills. Ability to interact and communicate effectively with senior management. Willing to take on new challenges and work in a fast-paced environment. At least 2-7 years of relevant experience in a related area. What we offer: Competitive base salary. A suite of holistic, flexible benefits to suit every lifestyle. Community initiatives. Industry-leading learning and professional development opportunities. Your wellbeing, growth and aspirations are every bit as cared for as the needs of our customers. Let’s build the bank we need for the future we want. Find the best version of yourself in a friendly, supportive team. Build lasting value in your community. Help people grow their assets, business, and investments. Take your learning as far as you can. Or simply enjoy a vibrant, future-ready career. Your Opportunity Starts Here Introduce yourself to our recruiters and we'll get in touch if there's a role that seems like a good match. As the longest established Singapore bank, formed in 1932 from the merger of three local banks, we have grown from strength to strength to become a regional financial services group. With a deep history in Asia, we offer the most comprehensive coverage across ASEAN and Greater China, complemented with a presence in the leading economies of New York, London and Sydney. We are the second largest financial services group in Southeast Asia by assets with one of the world’s highest credit rating (Aa1 by Moody’s and AA- by both Fitch and S&P). We offer private banking services through our wholly-owned subsidiary, Bank of Singapore, which operates on a unique open-architecture product platform to source for the best-in-class products to meet its clients’ goals. Our insurance subsidiary, Great Eastern Holdings, is the oldest and most established life insurance group in Singapore and Malaysia.",
+      "apply_options": [
+        {
+          "title": "Workday",
+          "link": "https://ocbc.wd102.myworkdayjobs.com/en-US/External/job/AVP-VP--Credit-Risk-Data-Scientist_JR00013327?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-scientist-credit-cards-payments-at-we%2B-asia-4494312571?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/data-scientist-credit-cards-payments-we-asia-malaysia-69927935?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Simplify",
+          "link": "https://simplify.jobs/p/9de8f351-2f1f-4f1f-9734-e87b94aff7b4/AVPVP-Credit-Risk-Data-Scientist?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Foundit",
+          "link": "https://www.foundit.in/job/data-scientist-credit-cards-payments-we-asia-malaysia-69927935?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-scientist-credit-cards-payments-we-asia-federal-territory-of-kuala-lumpur--t7xk-972152941?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/8629978411420352512?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/avp-vp-credit-risk-data-scientist--malaysia--e909267589b38bbf3d5e4abcb063244c7?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBVlAvVlAsIENyZWRpdCBSaXNrIERhdGEgU2NpZW50aXN0IiwiY29tcGFueV9uYW1lIjoiT0NCQyBNYWxheXNpYSIsImh0aWRvY2lkIjoiQ2xGck5Ba19WbjExM0sydkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWWxrMk5VRmpkRUZGUTNGeVZqVldVSFJXVjJoM1ZIbGxka293Y2t0NFNHMUxkV1ZsUjI1dWNuaE1TemhwU1RWQmVIVTNSWFJYWjJkT2JXaHJSRlpIV2xkUlRuazFWRWRMZFRkRGEyZEpTRWMyWlVRdGFtNXdNMGhyVTJ0NGJWaEJWM1JVVmxabWRrMXFRbmhKYlhjd2MxSlRNRkpsTkZvM1pIUk1Ta3d0TTJwT1RXSmZhRlFTRjBSQ01HMWhObkZ1VFRSaVluQjBVVkJmU1dwNmQxRm5HaUpCU0U0d1JUZEZMVE5RYzJKWmRsSXhUamd0YWtSNVNHSmtOVWxvZFdkM1ZXbG4iLCJmY3YiOiIzIiwiZmNfaWQiOiJDbEZyTkFrX1ZuMTEzSzJ2QUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Data Scientist - AI & ML",
+      "company_name": "Ambition",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=-AAK5KgXOW9PKGXlAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WMMQrCQBAAsc0TrLayEM2JYGOqgChqrLQPe3FNTi63x-0G4pv8pFraDFMMk70nmdmhIlwbR0GdKCyhPMIMLtXXTmxBCFPTAQc4MLeepkWnGmVrjIjPW1FU1-QN94YDWR7Nk638UEuHiaJHpXq9WY15DO28KHvr1H1vLsB5QI9QDX0c0gL2dKeEHm6UklNOL-DHX_IBMzxRD64AAAA&shmds=v1_Ac3VAoxUjRt2COwubGigaj5i7tOC_ESwuCPXRnUmLvZM6lnapw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=-AAK5KgXOW9PKGXlAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b261d0c4188d5d5e2fbcdcb/images/98gdsmNtf0zD9k4j5NqElN3lQgXRI7kAKKqSTc7C4Ic.jpg",
+      "extensions": [
+        "8 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "8 days ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/data-scientist-ai-ml-at-ambition-4501086632",
+      "job_title": "Data Scientist - AI & ML",
+      "description": "Turn Data into Decisions - Data Scientist | Kuala Lumpur\n\nOur client is a large, established organisation investing in enterprise AI at scale. This is a genuine opportunity to join a team where models don't just get built - they get deployed, adopted, and drive real business outcomes.\n\nWhy Apply?\n\nYou'll work at the intersection of data science and business strategy, partnering with engineers, domain experts, and senior stakeholders to solve meaningful problems. If you want your work to matter - and to play a role in building lasting AI capability within a major organisation - this role is worth exploring.\n\nThe Role\n\nWhat you'll be working on:\n\nDefining the right analytical approach for complex business problems, from statistical modelling to ML and optimisationCarrying out end-to-end model development, from exploratory analysis and feature engineering through to validationDesigning and running experiments to demonstrate measurable business impactWorking closely with ML Engineers to bring validated models into productionTracking model performance and recommending updates when drift or business changes occurTranslating complex findings into clear narratives for a range of audiencesContributing to shared analytical assets and data science standards across the enterpriseWhat We're Looking For\n\nThe essentials:\n\nA degree in a quantitative discipline such as Data Science, Statistics, Mathematics, Computer Science or Engineering3-7+ years of hands-on experience in data science, machine learning or advanced analyticsStrong proficiency in Python or R, alongside SQL, statistics, feature engineering and model evaluationExperience in model explainability, optimisation and experimental designAbility to communicate complex insights clearly to both technical and non-technical audiencesA collaborative approach and genuine curiosity about how data can drive business outcomesReady to put your skills to work on meaningful challenges? Apply now to take the next step in your data science career.\n\nJTK Number: JTKSM 995 | Company Registration Number: 201301019088 (1048918-T)",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-scientist-ai-ml-at-ambition-4501086632?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/retail-ai-data-scientist-computer-vision-ml-solutions--kuala-lumpur--e5bb33ac056bb7450e83f9d7d914f5894?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/2927693543910670336?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kuala Lumpur Jobs Expertini",
+          "link": "https://kualalumpur.my.expertini.com/job/retail-ai-data-scientist-computer-vision-ml-solutions-kuala-lumpur-always-marketing-malaysia-386-5003561/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAtIEFJIFx1MDAyNiBNTCIsImNvbXBhbnlfbmFtZSI6IkFtYml0aW9uIiwiaHRpZG9jaWQiOiItQUFLNUtnWE9XOVBLR1hsQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVzAxVkhoeGJHWmhNWGh3VVRaNlpuUkdORlJCZWxKUFEwdHhYMHRWVlZKblNtOHhSRmxzTkZsRmFESXlWR041Tm5kVU9TMU1kVkpMVlVGR1dXNW1Ua3B4Tkc0MVVuZG5aV2RHZUUxWVp6RjBSR3RrZWt0SVdYQXlSM2hpY1dsME1rZENZWFV5VlhwWFMxOWtRMHhpVlhOaVJUbFlTR0pQWWpabFYycEJlRjlPTFRaeVpGOFNGMFJDTUcxaE5uRnVUVFJpWW5CMFVWQmZTV3A2ZDFGbkdpSkJTRTR3UlRkRmEwbzBWalJTVDA1c2JXdzJhekEwWVRSdVNIZHZOSFkwWW1WQiIsImZjdiI6IjMiLCJmY19pZCI6Ii1BQUs1S2dYT1c5UEtHWGxBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Generative AI & Credit Analytics Data Scientist — Hybrid",
+      "company_name": "Experian Plc",
+      "location": "Cyberjaya, Selangor",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=KpcvZnMVjNeYM3NRAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMMWoCURAGYGw9gtUPgRSiuyLYxEpUTFJFPIDMew67T54zy5sh7HY5hFfJhTxJTPOV3_h3ND4eWLiQp2_G5gOv2Ba-JMdGKA-eomFHTjjFxOLJHI-fO96HUNIFc3xqgDGV2EIFB9Um82Tdunf2VtdmuWrMn3msot5qFQ7a11cN9s_ZWircZXI-L1eLvuqkmb7s-45LIsFXjkiC7RC4XGmgGU6cSRotf3uFvNG4AAAA&shmds=v1_Ac3VAowgeo6E_eaF0eM7l6udcw0tQZ2rXAENtmQmWfaNkp2QdA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=KpcvZnMVjNeYM3NRAAAAAA%3D%3D",
+      "extensions": [
+        "3 days ago",
+        "RM 60K–RM 96K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "3 days ago",
+        "salary": "RM 60K–RM 96K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/generative-ai-credit-analytics-data-scientist-hybrid--cyberjaya--ef9be0b02e2daf241f0b484975b024ee6",
+      "job_title": "Generative AI & Credit Analytics Data Scientist — Hybrid",
+      "description": "Experian is seeking an early-career Data Scientist to help create the next generation of AI-enabled credit analytics and decisioning solutions. Working with experienced credit-risk and analytics professionals, you will prototype business use cases with bureau data, machine learning and Generative AI.\n\nThe role focuses on LLMs, RAG, AI agents, Python and SQL, alongside statistical models for credit scoring and portfolio monitoring. A relevant quantitative bachelor's or master's degree is required.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/generative-ai-credit-analytics-data-scientist-hybrid--cyberjaya--ef9be0b02e2daf241f0b484975b024ee6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJHZW5lcmF0aXZlIEFJIFx1MDAyNiBDcmVkaXQgQW5hbHl0aWNzIERhdGEgU2NpZW50aXN0IOKAlCBIeWJyaWQiLCJjb21wYW55X25hbWUiOiJFeHBlcmlhbiBQbGMiLCJodGlkb2NpZCI6IktwY3Zabk1Wak5lWU0zTlJBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlsSktVWFl4ZEZOSVVWbHRjRzl3YzBOTFJUUm1XblpQUTFaQlQwRktRa0puVmtOTmJVUmpjSGRXVEhKZlNVcDJYMjQyY0dsbU5Xc3pTMVZVVTJobVMxQlNOV014VkU1b2MxaENSRXhPVGpOdlJrbFhNMVpHYVRsaWF5MUdWSEo1UW5vNVJYcHliRWM0UzBkMk4zZFhlVTFvV1hsclFteHdMVjk2TkZsV2MxUlVjV3BZTkhZU0YwUkNNRzFoTm5GdVRUUmlZbkIwVVZCZlNXcDZkMUZuR2lKQlNFNHdSVGRHVTFWU1dteERYMmhmTWxOb1dqRnZia1pRYUVVNVIzbHRlbXBSIiwiZmN2IjoiMyIsImZjX2lkIjoiS3BjdlpuTVZqTmVZTTNOUkFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Scientist – AI/ML & Video Analytics",
+      "company_name": "nHRMS - n Human Resources & Management Systems",
+      "location": "Anywhere",
+      "via": "Jobgether",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=BdJFYAQyUr095-3GAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWOPQrCQBBGsfUIVlNZCGZFsNEqIPiDaQzYymQdkpXNTMiMYDrv4HU8jSdxbV7x8fh4489onG_REEofiC2owff1hvzgihNM4RJuJJAzxsGCV5jDUSpQwt43IAw7kTrSZNOYdbp2TjVmtRomOfPSOmGq5OnuUukfV22wpy6i0XW5WjyzjuvZmvfnokzXDPtHiwxnUnn0njQFFMhYU5vSoBzUqFUInNaIgwb8AUf8376_AAAA&shmds=v1_Ac3VAozrWEV5WWRwYbfVGGM7VaHDy9CCQPuqNHhTvBFZpKMX4A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=BdJFYAQyUr095-3GAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b261d0c4188d5d5e2fbcdcb/images/lOA3yRXj4Yz1cV_dOGo_pj6zA7x4fC4oCJarnoKXdXs.jpg",
+      "extensions": [
+        "2 days ago",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://jobgether.com/offer/6b233b7229a150d73576b6dc-data-scientist---ai-ml-video-analytics-malaysia-remote",
+      "job_title": "Data Scientist – AI/ML & Video Analytics",
+      "description": "This is a fully remote job, the offer is available from: Malaysia\n\n This is a remote position.\n\n\nData Scientist, AI/ML & Video Analytics | Malaysia (Remote) | 4–5 years\n\n\nAbout the opportunity\nOur client, a fast-growing global Data & AI consulting organisation, is looking for a hands-on Data Scientist to build AI models that understand video and digital content.\n\n\nWhat you'll do\n• Build AI/ML models for video analytics and content intelligence\n• Turn large video, image and unstructured datasets into insights\n• Apply machine learning, deep learning and computer vision to business problems\n• Work with cross-functional teams on scalable AI solutions\n\n\nWhat you'll bring\n• 4–5 years in Data Science, AI/ML or Applied Machine Learning\n• Hands-on experience in video analytics, computer vision or video content understanding\n• Strong Python, with PyTorch, TensorFlow or similar frameworks\n• Strong analytical and communication skills\n• Highly preferred: experience in social media, short-form video, digital media or recommendation platforms\n\n\nApply or refer: krishna@nhrms.com\n\n\nThis offer from \"nHRMS - n Human Resources & Management Systems\" has been enriched by Jobgether.com and got a 0% flex score.",
+      "apply_options": [
+        {
+          "title": "Jobgether",
+          "link": "https://jobgether.com/offer/6b233b7229a150d73576b6dc-data-scientist---ai-ml-video-analytics-malaysia-remote?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCDigJMgQUkvTUwgXHUwMDI2IFZpZGVvIEFuYWx5dGljcyIsImNvbXBhbnlfbmFtZSI6Im5IUk1TIC0gbiBIdW1hbiBSZXNvdXJjZXMgXHUwMDI2IE1hbmFnZW1lbnQgU3lzdGVtcyIsImh0aWRvY2lkIjoiQmRKRllBUXlVcjA5NS0zR0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVhkR2VWbHBjalk1UldzelNGQlRVMjVyT1RsSlVEUTBRbkJrU2xaSVlYbHRNVkE0WmxnNVUzVmtOa2hDWjBGb1prcE1kVU5WTld4aVdsbGlVSEI1ZFUxck5EWkhVQzAwUm1kbU5raDZValJwZDJoT1ZFaFFaMUJmVDAwdGNtdEZZV0Y0WDFWcWRIbDNVazloTkVzemQyc3hWMGxLVEZCclpVeG9MUzFsTFV3NFdFOURaMWdTRjBSQ01HMWhObkZ1VFRSaVluQjBVVkJmU1dwNmQxRm5HaUpCU0U0d1JUZEZhRnBhTWxweU9HbGZkVnBIWkRkb09WWldkV2RWVTBoVVF6bG4iLCJmY3YiOiIzIiwiZmNfaWQiOiJCZEpGWUFReVVyMDk1LTNHQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Data Scientist (8K to 15k)",
+      "company_name": "Randstad Malaysia",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Randstad Malaysia",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=7sbI2TA--ZzNeOnbAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WLwQqCQBBA6eondJpjRWkGQdRVCrIu1V1GnXRr3ZGdEfTH-r7s2OXBg_eCzySIE1SEe2HIqRGF2S4FZYi37zms4Mw5CKEvamAHJ-bK0vRQq7ayjyIRG1aiqKYIC24idpRzH704lx8yqdFTa1Ep22zXfdi6apHc0JXjU8IVLQ5iEIyDtBsFLl3Tdn4JRyrJo4UHeW-U_QD8_Eu-iJgcC7kAAAA&shmds=v1_Ac3VAoxy92HoF8XQgYRGuNsQVJVpr1ZliYDSXVcJ5DyUA7cdgQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=7sbI2TA--ZzNeOnbAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAY1BMVEUgddn___8Aa9cbc9nz9vzu9PwNcNgAbtjH1vM_hd0Aada5zvCPsukAZ9aStOmLsOjY5PcAZNUAYNVwnuPM2vQue9syftulwe2-0vFRi97m7vp3o-RZkuCvyO-euupomOGBqud6eZL2AAAB8UlEQVRIie2W23KjMAyGLR8kwGDMOZx5_6esSJsGk20z7dXObv4ZRmDxGWEZCSFe-uuE8iB84lf3cVXV0V25PHMyP7jr6k5iCkfZJOQSG7jTe0iYwzfkiYP8azAgz1wApvAl-cAdQ1VNfFTl7-TO-SpwN8dlDYRZfSN3rs4w9D-m63Oe9iPaa5ztN3eeJTUDHVHHRj-k9RloiMzvQMRfgr9-4gv8J0CNqH8K0oWLkkW0XMQu9ANQEJdB-jT_n55WEtX-cbhpnpENrNdbVJDIxLiwK3HV-yh870apHdyLZeXltYC-jyYmPYKIk6A-lkIh9S0bvkBYk7gX5HSmENmplIz78ghiOhhwoGEg642GOWl5s3mYLgDRwNtunnYnogc96LBbLVkclwlsM6zFCMIPMotghKkQ0ukC-7ZEGDtoCndqOomQ1TzrZR4yoWCCnFQMKwyT5FATJUd2Om-lSIL-mJqMIpidWaznVs3ghryqU1tzJ2BQeuicdsNMotAnUMBYlDewNzaTFS9O6QCdLnmOotTLZSioDULlSUkPWwS3J-bQpRoqu3mTVLCM4Lcauh6izQT9ce34lS7ejeu2p9fGcvNR38Wzt60i55c48ulWybX2VT4d-yPthyTkhPElKf5BIUX7kNq_yv0MkbeIvJqXXhJvOGwdGLi_5QEAAAAASUVORK5CYII.png",
+      "extensions": [
+        "12 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "12 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.randstad.com.my/jobs/data-scientist-8k-to-15k_kuala-lumpur_47870612/",
+      "job_title": "Data Scientist (8K to 15k)",
+      "description": "About the OpportunityOur client is looking for a skilled Data Scientist to uncover actionable insights, build predictive models, and design data-driven solutions that solve complex business problems. In this role, you will apply advanced statistical methods and machine learning techniques to large datasets to guide strategic decision-making and product innovation\n\nJob Desription\n\nProgramming & Data Manipulation: Strong proficiency in Python (Pandas, NumPy, SciPy) or R for exploratory data analysis, feature engineering, and model development.Machine Learning & Statistical Modeling: Solid foundation in supervised and unsupervised learning algorithms (regression, classification, clustering, time-series forecasting, recommendation systems) and statistical inference.Database Querying: Advanced SQL skills for extracting, joining, and aggregating large datasets across relational databases and cloud data warehouses.Experimentation & Hypothesis Testing: Hands-on experience designing, executing, and analyzing A/B tests and causal inference experiments to measure product or business impact.Model Evaluation & Deployment: Practical understanding of model validation techniques, bias-variance trade-offs, and packaging models for production environments (e.g., REST APIs, batch scoring).Stakeholder Communication: Ability to translate complex statistical outputs and model predictions into clear, actionable business recommendations for non-technical leaders.\nQualifications & SkillsProgramming & Data Manipulation: Strong proficiency in Python (Pandas, NumPy, SciPy) or R for exploratory data analysis, feature engineering, and model development.Machine Learning & Statistical Modeling: Solid foundation in supervised and unsupervised learning algorithms (Scikit-learn, XGBoost, LightGBM) and statistical inference.Database Querying: Advanced SQL skills for extracting, joining, and aggregating large datasets across relational databases and cloud data warehouses.Experimentation & Hypothesis Testing: Hands-on experience designing, executing, and interpreting A/B tests and causal inference experiments.Model Evaluation & Deployment: Practical understanding of cross-validation, evaluation metrics, version control (Git), and packaging models for production (e.g., REST APIs, batch scoring).Communication & Problem-Solving: Proven ability to frame ambiguous business problems as data science tasks and present findings clearly to cross-functional stakeholders.\nhow to apply\n\nInterested candidate can click on the appropriate link for CV submission. Alternatively, you could email deewen(dot)chua@randstad(dot)com(dot)my for a confidential discussion\n\n \nexperience\n\n4 years\n\n\nskills\n\nPython, SQL, R, Scikit-learn\n\n\nqualifications\n\nBachelor\n\n\neducation\n\nBachelor Degree",
+      "apply_options": [
+        {
+          "title": "Randstad Malaysia",
+          "link": "https://www.randstad.com.my/jobs/data-scientist-8k-to-15k_kuala-lumpur_47870612/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Randstad",
+          "link": "https://www.randstad.com/jobs/data-scientist-8k-to-15k_kuala-lumpur_47870612/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/2640597414150016310?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-scientist-8k-to-15k--kuala-lumpur--ef31f98fcb6d43f470ecf33c0ba0da1f1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobstore",
+          "link": "https://www.jobstore.com/my/job/l42881608/data-scientist-8k-to-15k-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/9120970414045003776?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kuala Lumpur Jobs Expertini",
+          "link": "https://kualalumpur.my.expertini.com/job/data-scientist-8k-to-15k-kuala-lumpur-randstad-malaysia-4cb6f5318f6caa6713e3dc5f91df1dc6/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCAoOEsgdG8gMTVrKSIsImNvbXBhbnlfbmFtZSI6IlJhbmRzdGFkIE1hbGF5c2lhIiwiaHRpZG9jaWQiOiI3c2JJMlRBLS1aek5lT25iQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZbGt5VlVsd1pIQkhUVkJIY0dwUWNUSnRVV0V0U0dkR2JtNWtaM3BrWm5WMFZqTm9SSEpKVjFCVGIzZExiRGc1TUZKQmFXOWlibUYwTmpOdWNrWTJiblJmU201UVRUTjRWMkYwWVMxdFR6RkpiVVJ2V1U5c1NHOHRWR1pSVG5SeWJtOXNja3BRUkRjd1ZUbE1hMFIxY0ZGSWVIUkxOREZPTVRoU05WTjNPV2N3TUZVMU1UZ1NGMFJDTUcxaE5uRnVUVFJpWW5CMFVWQmZTV3A2ZDFGbkdpSkJTRTR3UlRkSGR6SllNM05qUzNGSlgxRTBTbWQ2WW1KclVXWjRYMUpXWTJWbiIsImZjdiI6IjMiLCJmY19pZCI6IjdzYkkyVEEtLVp6TmVPbmJBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Supervisor, Machine Learning (AI Scientist)",
+      "company_name": "Gen",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=LMq379GChnaGA61CAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WOsQ6CMBBA48onON2oRsGY6KCTDhIVJ9xJqSetKXdNrxj8NP9OHF3e8t7wks8oOZSdx_CywmEOV6WNJYQCVSBLDUz2Jyi1RYpW4hQWcOYaZLDaABPkzI3D8c7E6GWbZSIubSSqaHWquc2YsOY-e3ItP1RiVEDvVMRqtV72qadmtsmRwBJcOuUUFF3ru-HkiHcMysENQ7CRwxv48Zd8Ad0XQVG8AAAA&shmds=v1_Ac3VAoxDi61yCl87fVxryDg7B47Npn-zzAPm08dtM-KISxRxmA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=LMq379GChnaGA61CAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b261d0c4188d5d5e2fbcdcb/images/IgxRwcnGtm_LpJ08FdRS5w1buN773tYA8vPjrQuL8nI.jpg",
+      "extensions": [
+        "20 hours ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "20 hours ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/supervisor-machine-learning-ai-scientist-at-gen-4502516074",
+      "job_title": "Supervisor, Machine Learning (AI Scientist)",
+      "description": "About The Role\n\nWe’re looking for a Senior AI Scientist to turn complex business problems into practical AI/ML solutions that create measurable value.\n\nYou’ll partner with Product, Engineering, and business stakeholders to identify high-impact opportunities, frame problems, and choose the right approach—from analysis and experimentation to machine learning and AI solutions. You’ll help deliver and evaluate solutions in practice while raising the team’s capability through mentoring, technical leadership, and knowledge sharing across teams.\n\nResponsibilities\n\nLead, coach, and develop a high-performing machine learning and AI team, fostering a culture of ownership, technical excellence, and continuous learning.Partner with stakeholders to identify important problems and define clear measures of success. Analyze complex or imperfect data and choose an approach that balances value, quality, complexity, maintainability, cost, and delivery speed. Design, develop, evaluate, and deploy models and other AI/ML solutions. Explore and test new methods when evidence suggests they could improve outcomes. Work with engineers and other teams to deliver solutions that are reliable, maintainable, and useful in practice. Measure real-world performance and improve solutions based on evidence, customer feedback, and business impact. Establish effective practices for experimentation, evaluation, documentation, deployment, monitoring, and responsible AI. Provide technical leadership through design discussions, reviews, and decisions that shape the direction of AI/ML work. Strengthen the team through mentoring, peer feedback, technical discussions, and targeted knowledge sharing. \n\nWhat We’re Looking For\n\nDemonstrated senior-level experience applying machine learning, AI, statistics, or a related discipline to real-world problems.A track record of delivering measurable customer, business, or operational impact. Experience taking solutions from experimentation through implementation and into production. Strong programming and data analysis skills, including Python and SQL or equivalent tools. Practical experience with classical ML using tools such as scikit-learn or XGBoost; deep learning using PyTorch or TensorFlow; or using GenAI frameworks, LLM APIs, or transformer models. A good understanding of experimentation, evaluation, deployment, monitoring, and continuous improvement. Sound technical judgement and the ability to make effective decisions when working with ambiguity and competing priorities. The ability to communicate complex ideas clearly and collaborate with technical and non-technical stakeholders. Experience mentoring, coaching, or supporting the development of other scientists or engineers. \n\nWhat’s Next\n\nTalent Acquisition Screening Call\n\nTechnical Team - Zoom Interview\n\nFinal Interview with Hiring Manager",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/supervisor-machine-learning-ai-scientist-at-gen-4502516074?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTdXBlcnZpc29yLCBNYWNoaW5lIExlYXJuaW5nIChBSSBTY2llbnRpc3QpIiwiY29tcGFueV9uYW1lIjoiR2VuIiwiaHRpZG9jaWQiOiJMTXEzNzlHQ2huYUdBNjFDQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXVlZuWW5OVWQxQkdOM28xTWtwUWR6Wk9XV3RwYUhBd1IwTm5WMlY1YTB4Q09HUk5VREF6VVY5d2RuQmpNR2xxZG1oRkxYTkxXamhFTkhKV1V6TmpWRGhRUlV0MFkzSllZWFpzU21JMlJVcHJUWGRvY2kxclRHMUdNekpVTlZZMVlsSlNORnBVZW1kZmQyZ3libnBVUkVSRU5FSk5ZalpyYTE5alZuazVORmxpZWtKQ2QyOFNGMFJDTUcxaE5uRnVUVFJpWW5CMFVWQmZTV3A2ZDFGbkdpSkJTRTR3UlRkRmMyUm9TMGg1UTA1aE1YUTBOR2QyVGxGTVJXNXdhbTlKVERCQiIsImZjdiI6IjMiLCJmY19pZCI6IkxNcTM3OUdDaG5hR0E2MUNBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "AI Data Scientist, Marketplace Supply Optimization",
+      "company_name": "Grab",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=MzDKLJAuMZkS2MB-AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMQQrCMBAA8doneHHPUhsRvOhJEEoLotAHlE1Y0miaDckKrT_yl9bLwMAwxXdVNJcGrigInXEUxGUp4YbpRRI9GoLuHaOf4R7Fje6D4jjADlrWkAmTGWDxmtl6Wp8HkZhPSuXsK5tliU1leFQcSPOknqzzH30eMNGyF-oPx_1UxWC3mzqhBhfgQYLeBQstzlhCRx6D5fQDSJHPX6wAAAA&shmds=v1_Ac3VAoxkV6okcqHfdfhYS5ppGXpm2D2zwZlvL0fvVO6fsK2vZw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=MzDKLJAuMZkS2MB-AAAAAA%3D%3D",
+      "extensions": [
+        "1 day ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "1 day ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/5057478554201977829",
+      "job_title": "AI Data Scientist, Marketplace Supply Optimization",
+      "description": "Grab is hiring a Data Scientist in Petaling Jaya, Selangor, on a two-year fixed-term contract. The role focuses on driver-facing challenges, using big data and data science to improve supply repositioning, activation and incentives across Grab’s marketplace. \n\n You will work with stakeholders to define problems, analyse data, build and deploy scalable solutions, run experiments and monitor system health. The position is based onsite, with insurance and flexible benefits. \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/5057478554201977829?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/ai-data-scientist-marketplace-supply-optimization--petaling-jaya--efe4d5cd24439ab0020bce88ae68d63c2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBSSBEYXRhIFNjaWVudGlzdCwgTWFya2V0cGxhY2UgU3VwcGx5IE9wdGltaXphdGlvbiIsImNvbXBhbnlfbmFtZSI6IkdyYWIiLCJodGlkb2NpZCI6Ik16REtMSkF1TVprUzJNQi1BQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlVWXhYMWhKYlVaMWEySjNiV3R0VjFwdGVuZGZZVTVGY25KSWFreHFSa2xyVEVGWVEyZG5MVU0yY2s5NU5qbEpaRTR6Y0hkWVFtd3dOV3AxT0dWM2VFUk1VMU5OUmxZMWJ6VTRia3hLWVUweE9XUTRUVW90UlZaQlFVcHVOUzFwTWs5WFpuRm5SVmRKT1VOMWRITllWV2xKUWpOamMwRmFhVFl3UmxWQlNYcGtWRTh5YzNRU0YwUkNNRzFoTm5GdVRUUmlZbkIwVVZCZlNXcDZkMUZuR2lKQlNFNHdSVGRJWDJScWNsQXRURmcyUkZWNGVHODJUazFNWmxsalFuUm9ORGhuIiwiZmN2IjoiMyIsImZjX2lkIjoiTXpES0xKQXVNWmtTMk1CLUFBQUFBQT09In0="
+    },
+    {
+      "title": "Analyst, Risk Data Scientist",
+      "company_name": "TNG Digital",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "TNG EWallet",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=zsUwDyCbLZjMbTwhAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKwQqCQBCAYbr6CJ3mHKZRdCkIAkmo6FDeZbRJt9adZWcEfa2esDp2-S_fH70n0Wrv0I6iMVyNvCBDRbjVhpwaUZjDkSsQwlC3wA5y5sbSdNuqetmkqYhNGlFUUyc1dyk7qnhIn1zJL6W0GMhbVCqX68WQeNfMdsUlh8w0RtGCcXDq0SKc-873IYYD3Sl8oaAQjHIYgR9_ywfa_SJ5tQAAAA&shmds=v1_Ac3VAow_ddvSNtNHZRdaeOgf5z6t_qHoX7Q-KZuS9JgEOZuWBA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=zsUwDyCbLZjMbTwhAAAAAA%3D%3D",
+      "extensions": [
+        "18 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "18 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.tngdigital.com.my/careers/job/1101/",
+      "job_title": "Analyst, Risk Data Scientist",
+      "description": "A Risk Data Scientist in Fraud & Payment Risk is responsible for building and maintaining data-driven solutions to identify, analyze, and mitigate fraud and credit risks across TNGD’s e-wallet platform. This role combines traditional data science with active use of AI-powered tools to accelerate modelling, analysis, and decision-making.\nBuild Models and Algorithms:\nDesign and calibrate risk rules and decision frameworks for fraud and credit risk mitigation across e-wallet products, including merchant risk monitoring and BNPL onboarding assessments.\nLeverage AI-powered tools (e.g., LLM assistants, AI code copilots, generative AI) as part of the day-to-day analytics and modelling workflow — from exploratory data analysis and feature engineering to report generation and documentation.\nData Analysis and Risk Assessment:\nAnalyze large-scale transaction datasets to uncover fraud patterns, merchant risk indicators, and anomalous user behaviours using SQL-based analytics on cloud data platforms.\nApply statistical methods to quantify risk exposure, measure fraud impact, and establish data-driven thresholds for automated decisioning.\nProcess Improvement:\nContinuously improve fraud detection pipelines — from data ingestion and feature engineering to rule calibration and decisioning — ensuring detection methods remain effective against evolving fraud tactics.\nCollaboration and Mentoring:\nCollaborate with risk operations, engineering, product, and BI teams to integrate detection solutions into production workflows and align risk strategies with business objectives.\nContribute to team knowledge development through mentoring junior colleagues on analytical methods, AI-augmented workflows, and code review best practices.\nPropose data-backed strategies and rule enhancements to strengthen fraud and payment risk posture across the platform.\nPartner with engineering teams to operationalize models and rules, ensuring reliable deployment and minimal false-positive impact.\nInnovation and Learning:\nStay current with advancements in fraud detection, machine learning, and AI tooling — including emerging fraud techniques and new AI/ML applications relevant to fintech risk.\nProactively identify opportunities to apply AI-driven approaches and automation to enhance existing fraud prevention and risk assessment workflows.\nReporting and Communication:\nProduce clear, actionable reports and dashboards to communicate risk findings, model performance, and strategy recommendations to stakeholders and senior management.\nTranslate analytical insights into concrete recommendations that influence risk strategy decisions and regulatory compliance.",
+      "apply_options": [
+        {
+          "title": "TNG EWallet",
+          "link": "https://www.tngdigital.com.my/careers/job/1101/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBbmFseXN0LCBSaXNrIERhdGEgU2NpZW50aXN0IiwiY29tcGFueV9uYW1lIjoiVE5HIERpZ2l0YWwiLCJodGlkb2NpZCI6InpzVXdEeUNiTFpqTWJUd2hBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFlreHFhbWg1VjNKV1NHOHdTa3hJVVVwWlVqRmhiVU5EVmpCU1ptcDNjVlZPVUdaR2JsaG1Na3RhUW10dFN6QnVTRUpaU1ZGS2NsZDZUSFUyYkVnMVR5MU5OVVZrYkZGcFFVbDJabXhEUkhkbFJIRTVlRmQzVW1nMWNIcFdaelZEV20xNWIwSmlRVEpKVkhGMlIxRjJSV2xmZDFoV1gyZFVkV1J5WlhwbGJYcHFMVWxJYzNJU0YwUkNNRzFoTm5GdVRUUmlZbkIwVVZCZlNXcDZkMUZuR2lKQlNFNHdSVGRHTWxKbFltZFpZWEJXZVhONlRrMDRTemMzUkhaTVZtRmtTRkZuIiwiZmN2IjoiMyIsImZjX2lkIjoienNVd0R5Q2JMWmpNYlR3aEFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Scientist, DAI Data Science",
+      "company_name": "CIMB Group Malaysia",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+scientist&htidocid=ctBV4rcfO_M3wB1zAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WKuwrCQBAAsc0nWG0tMRFBBK18YIiaSnvZnGtyct4etxuIP-e3qZXYDMwwyWuQzLeoCCdjyasVTWG7KuHXDMEY9lyDEEbTAnsomBtHw2WrGmSR5yIua0RRrckMP3L2VHOf37mWLy7SYqTgUOkynU36LPhmtNuU1RqKyF2ACh0-xSJYD4fuI3DsHqGLKezoShEdnClGqxyfwLe_5Q2qkIZewQAAAA&shmds=v1_Ac3VAoyCs4KS29nlEB48kvvYjGwKAS5L9nFyqcJoCE2H3LeLLQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+scientist&htidocid=ctBV4rcfO_M3wB1zAAAAAA%3D%3D",
+      "extensions": [
+        "7 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "7 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-9fd5053735687ee76e953e6a71cd00a6",
+      "job_title": "Data Scientist, DAI Data Science",
+      "description": "Data Scientist, DAI Data Science - Retail Model Development MY\ndata-scientist Mid (2-5 yrs) Full-time Malaysia\n\nThis role involves developing analytical capabilities and data science algorithms to support targeted marketing and process optimization. It focuses on building predictive and AI systems integrated with the bank's products and functions.\n\nWhat they look for\nData Science Machine Learning Statistical Analysis Predictive Modeling AI Systems Data Analysis Algorithm Development Targeted Marketing Process Optimization Banking\n\nRequirements\nThe candidate is expected to apply machine learning techniques and conduct statistical analysis to solve complex business problems. The position requires expertise in developing high-quality data science models within a banking environment.\n\nThis role is responsible for developing analytical capabilities and data science algorithms to enable targeted marketing, process optimization and support for other functional areas of the bank. It focuses on applying machine learning techniques, conducting statistical analysis and building high-quality predictive and AI systems integrated with the bank’s products and functions\n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-9fd5053735687ee76e953e6a71cd00a6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFNjaWVudGlzdCwgREFJIERhdGEgU2NpZW5jZSIsImNvbXBhbnlfbmFtZSI6IkNJTUIgR3JvdXAgTWFsYXlzaWEiLCJodGlkb2NpZCI6ImN0QlY0cmNmT19NM3dCMXpBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdXbDZjamx3UWw5WFoxWnJYMUZJY1hNMFJXVTVlR1ZtWkhKRmRIRnlVekZrZGs1aVMzQlZTR2RvY1VGUk1sRm9ZMlJ4VkVwUkxTMVpjak5vTm1GRWJtUjRZMlpVVG5wWVFsaG9hVlV3WkhoSVVFMXRaalpXYXpneVNHWlRhVW90TkdkZlFYRlNSREYyZG1NMFMxQllWekV4TFV4TFQzbGFWVmRLYVU1d2JHMWlOMHBwTTNvU0YwUkNNRzFoTm5GdVRUUmlZbkIwVVZCZlNXcDZkMUZuR2lKQlNFNHdSVGRIYXpaTk5UWTFNRmh0ZFdkdlVsQlFXVzlOYTNVMWVFYzVlVUZuIiwiZmN2IjoiMyIsImZjX2lkIjoiY3RCVjRyY2ZPX00zd0IxekFBQUFBQT09In0="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxZbEZsU21wb2FFeFhjamRITTJNeVNFOUZaekZoZWs5UlUwMTBaWFJpWW5kRGRubzRTVTFzVUVsTE5YZHFjWFZ1ZG1GSFdVOWlNWFJwTlZSUlRsUkpTVWRVVGtwVU1HRXdiVzh3UWxwUVZrRk9abEY1Wm1aR1UwYzVOVWs0TW5ONFoycGtZelJRY201bmVuaE1jV2M1YkhoM1ZqbHdOWHBzY21waGVXZzVSM1kyT1RSZldHOUNSMmhrV21kdVZEQlhlVUZ3UkZwTlZtaFJkR3N0VmpoRVRrbzFNelZJTjBablgyaG9SVEZRWTBGbWJUTmpiVEYwVVdablZHaEhUVXRTVWtjeFoweHhhMEo1V2tWUVgySkdTMlJ2U25KYVEzcERPR3RmV0ROS1FUVk5YMjE1Ulhkck4yTnlRVVZ5VlhScllsazBOelZuWHpWd1oxWTBWVGQxYWw5WVNWTm5aVGxzVXpCTFIwMXROMU5mYmtGUmFWZHFhbWxOTVZkTE1YWndkbVpsYVhsU09FRlFjbk5uWDJSc1FqSkhlalYzYm1GR1NGSktObVJLZGw5UmJsVkNRekU0U25GTkxXSkViVFZYTFhoVmFVMHRRMlpaZDNVd1owcFZUVEpNVWpWRFZFSmpja0ozV0hSSldGVnNPRTUwU2xSaWVGbGFiVTlRT0hoSWIyMVRXbkU0U0UxRFNGRTBOemRPZVdvd1RrNUxOVjlUU210VVIyaHNTVmRQTmkwMFkwdERSa04wYVVKUmVubEVNbHBWZEVwbFpITTJlVlJFV0MxYWFuTkJOamhJTjAxcVlXczJXaTAyV1ZWRVZGOVNRWHBTT0daaVZuY1NGMFJDTUcxaE5uRnVUVFJpWW5CMFVWQmZTV3A2ZDFGbkdpSkJTRTR3UlRkRmQzRk9NRE10UzBjd1duaFFZVWxEZERKcWFsVllRbUZLYzBwUiIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVxSUVDdUlEUVVSRVlsZGxZbEZsU21wb2FFeFhjamRITTJNeVNFOUZaekZoZWs5UlUwMTBaWFJpWW5kRGRubzRTVTFzVUVsTE5YZHFjWFZ1ZG1GSFdVOWlNWFJwTlZSUlRsUkpTVWRVVGtwVU1HRXdiVzh3UWxwUVZrRk9abEY1Wm1aR1UwYzVOVWs0TW5ONFoycGtZelJRY201bmVuaE1jV2M1YkhoM1ZqbHdOWHBzY21waGVXZzVSM1kyT1RSZldHOUNSMmhrV21kdVZEQlhlVUZ3UkZwTlZtaFJkR3N0VmpoRVRrbzFNelZJTjBablgyaG9SVEZRWTBGbWJUTmpiVEYwVVdablZHaEhUVXRTVWtjeFoweHhhMEo1V2tWUVgySkdTMlJ2U25KYVEzcERPR3RmV0ROS1FUVk5YMjE1Ulhkck4yTnlRVVZ5VlhScllsazBOelZuWHpWd1oxWTBWVGQxYWw5WVNWTm5aVGxzVXpCTFIwMXROMU5mYmtGUmFWZHFhbWxOTVZkTE1YWndkbVpsYVhsU09FRlFjbk5uWDJSc1FqSkhlalYzYm1GR1NGSktObVJLZGw5UmJsVkNRekU0U25GTkxXSkViVFZYTFhoVmFVMHRRMlpaZDNVd1owcFZUVEpNVWpWRFZFSmpja0ozV0hSSldGVnNPRTUwU2xSaWVGbGFiVTlRT0hoSWIyMVRXbkU0U0UxRFNGRTBOemRPZVdvd1RrNUxOVjlUU210VVIyaHNTVmRQTmkwMFkwdERSa04wYVVKUmVubEVNbHBWZEVwbFpITTJlVlJFV0MxYWFuTkJOamhJTjAxcVlXczJXaTAyV1ZWRVZGOVNRWHBTT0daaVZuY1NGMFJDTUcxaE5uRnVUVFJpWW5CMFVWQmZTV3A2ZDFGbkdpSkJTRTR3UlRkRmQzRk9NRE10UzBjd1duaFFZVWxEZERKcWFsVllRbUZLYzBwUiIsImZjdiI6IjMifQ%3D%3D&q=data+scientist"
+  }
+}
