@@ -1,0 +1,358 @@
+{
+  "search_metadata": {
+    "id": "6b2e1b5640fad465cd11f00b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oPGyCUA1dhFbUlbysMA3tzQVKD7O0mkWszfLr-arzwo/6b2e1b5640fad465cd11f00b.json",
+    "markdown_endpoint": "https://serpapi.com/searches/oPGyCUA1dhFbUlbysMA3tzQVKD7O0mkWszfLr-arzwo/6b2e1b5640fad465cd11f00b.md",
+    "created_at": "2026-12-25 07:29:26 UTC",
+    "processed_at": "2026-12-25 07:29:26 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=analytics+engineer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/oPGyCUA1dhFbUlbysMA3tzQVKD7O0mkWszfLr-arzwo/6b2e1b5640fad465cd11f00b.html",
+    "prettify_html_file": "https://serpapi.com/searches/oPGyCUA1dhFbUlbysMA3tzQVKD7O0mkWszfLr-arzwo/6b2e1b5640fad465cd11f00b.prettify",
+    "total_time_taken": 1.89
+  },
+  "search_parameters": {
+    "q": "analytics engineer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my",
+    "next_page_token": "eyJmYyI6IkVvd0RDc3dDUVVSRVlsZGxZamMxV0d0UFFuQlVhMHBEZG5SR1RrUlNURWhZVTBab1YzY3liV0pHWmxCR00xaDZkREp2WVROdVNGTm1TMHhyWlRSdlQybGhUbEo0VWxwcVJEaDJOSEJ6V2pCVVlrNXNUVkpxYURONVMyNUlSbWxZY0RkeFJHSnpNM05oYjBWd1dscGpjMmhLWldGbU0xSnBaV3d5Vmt4UmMzWm1NSE4zWm1nMGFrcHBNemx6YjJKdlRYb3pka3BoZWxWRVpWRjJTekJDYkdoWlVUQlpSRFZTYlRsbmRGaDNWbVpLYjNaRFNYY3hUbVI2ZHpGS1MxQk1VRzF5WTNKUE5VTkRRMEp4TUUxdGF6QmpOblJVTURGVGJUVTJPV1phVFVsV1owdE5NbFEzWlcwdFNsQjBVazVoV1VwZlIxaE9XREJUUzNSNVl6RlpXR1JhZG01TFpHZGxNbFphYkhSTFpGUklNVVpzY1U4ek1tWkVlbmRSTFdkb1VqbFJZa2RGV2xCeFdVTnJZa2xNYkhkUmJuZzRhak5pY0VWZllWVnFVRGN3U1d0blNsWm5WSHByVVU1bVFWUlNkMnNTRjFWNGMzVmhMVTlUU1hKbE1YQjBVVkJ0ZFRaaU1GRk5HaUpCU0U0d1JUZEhkbTVHTVRaWFNsZHJlV2QyZGxSVk1GWTFiblZmUWtGalgwUkIiLCJmY3YiOiIzIn0="
+  },
+  "jobs_results": [
+    {
+      "title": "Lead Data Engineer, Metrics Platform",
+      "company_name": "Grab",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Grab Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=QE7NEkE3HxAkX4cJAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMsQrCQAwAUFz7CS5mltoTwcWuSqEoFPyAkqvxenJNyiVD_RZ_Vl3e-IrPqqivhA84oyFcOEQmyiXcyHIcFLqE9pQ8wQ5a8aCEeRhBGBqRkGhdj2aznpxTTVVQQ4tDNcjkhMnL4l7i9U-vI2aafxv1h-N-qWYO202T0UNk6MgwRQ7Q4htLuFNCDpK_JbnA3p4AAAA&shmds=v1_Ac3VAowGBu49NCaHL1TpfSTX0DuznJACAbuyHSf4pCTmpmXceA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=QE7NEkE3HxAkX4cJAAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.grab.careers/en/jobs/744000156249489/lead-data-engineer-metrics-platform/",
+      "job_title": "Lead Data Engineer, Metrics Platform",
+      "description": "About Grab and Our Workplace\n\nGrab is Southeast Asia's leading superapp. From getting your favourite meals delivered to helping you manage your finances and getting around town hassle-free, we've got your back with everything. In Grab, purpose gives us joy and habits build excellence, while harnessing the power of Technology and AI to deliver the mission of driving Southeast Asia forward by economically empowering everyone, with heart, hunger, honour, and humility.\n\nGet to Know the Team\n\nThe Metrics Platform team is a team within Grab's Data Technology organization, with members across Singapore, Indonesia, Thailand, Vietnam and Malaysia. We build the central platform for metrics that enables Grabbers across the company to define, serve, discover, and consume trusted business and product metrics at scale. Our platform is an important foundational layer for Grab's AI-powered data ecosystem. By making metrics reliable, reusable, discoverable, and served across teams, we help power better analytics, experimentation, automation, and AI-assisted data workflows across Grab.\n\nGet to Know the Role\n\nThe Lead Data Engineer role in the Metrics Platform team is a hybrid data and software engineering role. You will be an important member of the team that designs, builds, and operates Grab's metrics platform across metric serving, ingestion, metadata, query generation, platform APIs and several cross platform integrations. You will be responsible from technical design and implementation to rollout and production operations. You will contribute hands-on while guiding engineering quality through design reviews, operational improvements, and collaboration with partner teams.\n\nYou will report to the Senior Data Engineering Manager and will be based onsite at our office in Petaling Jaya.\n\nThe Critical Tasks You Will Perform\n\nYou will lead major platform initiatives that help teams model, publish, discover, and consume trusted metrics and data products across Grab.You will shape technical direction with the engineering manager and team, balancing user needs, reliability, scalability, cost, and delivery constraints.You will design and implement platform services, APIs, metadata systems, query generation, and tooling, establishing patterns that other engineers can extend and operate.You will turn ambiguous requirements into clear technical designs and delivery plans, coordinating dependencies and rollout decisions across teams.You will lead technical collaboration with engineering, analytics, and data science teams to onboard use cases and establish reusable integration patterns.You will strengthen engineering standards through design and code reviews, mentoring, testing practices, documentation, and self-serve workflows.You will guide the operation and evolution of metrics serving infrastructure, including Apache Pinot, StarRocks, data ingestion systems and pipelines, and related cloud services.You will lead investigations into reliability, performance, and correctness issues, driving improvements that prevent recurrence.You will guide responsible use of AI-powered tools, ensuring generated code, queries, and outputs meet engineering and data quality standards.You will use AI-powered coding, analytics, and data engineering tools responsibly to accelerate development, debugging, documentation, testing, and data investigation.What Essential Skills You Will Need\n\nBachelor's degree or higher in Computer Science, Information Technology, Data Science, Analytics, Engineering, or a related technical field.5+ years experience in data engineering, software engineering, or platform engineering, with demonstrated technical leadership of complex production systems.Strong proficiency in at least one programming language such as Go, Python, Scala, Rust or Java.Experience designing and operating APIs, services, metadata systems, automation, tests, and monitoring.Experience designing ETL/ELT pipelines, data models, analytical storage systems, and data quality processes.Ability to evaluate architectural trade-offs across correctness, reliability, performance, scalability, maintainability, and cost.A track record of leading initiatives across teams, resolving technical ambiguity, and taking systems through rollout and production operations.Ability to mentor engineers, explain technical decisions clearly, and build agreement with stakeholders. \n\nLife at Grab\n\nWe care about your well-being at Grab, here are some of the global benefits we offer:\n\nWe have your back with Term Life Insurance and comprehensive Medical Insurance.With GrabFlex, create a benefits package that suits your needs and aspirations.Celebrate moments that matter in life with loved ones through Parental and Birthday leave, and give back to your communities through Love-all-Serve-all (LASA) volunteering leaveWe have a confidential Grabber Assistance Programme to guide and uplift you and your loved ones through life's challenges.Balancing personal commitments and life's demands are made easier with our FlexWork arrangements such as differentiated hoursWhat We Stand For At Grab\n\nWe are committed to building an inclusive and equitable workplace that provides equal opportunity for Grabbers to grow and perform at their best. We consider all candidates fairly and equally regardless of nationality, ethnicity, race, religion, age, gender, family commitments, physical and mental impairments or disabilities, and other attributes that make them unique.",
+      "apply_options": [
+        {
+          "title": "Grab Careers",
+          "link": "https://www.grab.careers/en/jobs/744000156249489/lead-data-engineer-metrics-platform/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/lead-data-engineer-metrics-platform-at-grab-4479989178?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Startup Jobs",
+          "link": "https://startup.jobs/lead-data-engineer-metrics-platform-grab-10511374?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=3cf3734f9238631e&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/8535117626257059829?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/Grab/744000156249489-lead-data-engineer-metrics-platform?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/view?id=642551524435633253&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobs",
+          "link": "https://my.jobsora.com/job-56032662621?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJMZWFkIERhdGEgRW5naW5lZXIsIE1ldHJpY3MgUGxhdGZvcm0iLCJjb21wYW55X25hbWUiOiJHcmFiIiwiaHRpZG9jaWQiOiJRRTdORWtFM0h4QWtYNGNKQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVkJqVUhSUGRITm9TbnAwWVZkQmRGWlRaRlZzUVdab1QybDVVVWgxUzNaaGJWOUJZVEpSWkZoWmJrSldORWd3YjNOYWNXcFlObEV0U0hGWFdYQXdjRzVOVTJac2QxaG9PRGhzWTFkb2IwSlZkWFpvYUhOT2IyUk9jVVpwYmxWd2VuSndkVXBwUzNOTGNrZERUMFZVVFhGMVExTXRkMUZzU0RKTWFVUlVNMkpsUzI4MVdEa1NGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSWVTMHhhRkJ2VTBvMWFrVTJjMUI2Um5CVE4ybFFhbUkxVkc5UiIsImZjdiI6IjMiLCJmY19pZCI6IlFFN05Fa0UzSHhBa1g0Y0pBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Engineer",
+      "company_name": "Mercedes-Benz Malaysia",
+      "location": "Puchong, Selangor",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=SGAQp3fjr8rXxvG4AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEsQrCMBAAUFz7CU43OKlNRHCxmyiCUBD8gHKNRxKJdyEXofoVfrL4htd8Z83iiBXhxD4yUYEWLjKCEhYXQBjOIj7RvAu1Zt1bq5qM14o1OuPkaYVplMk-ZNR_gwYslBNWGra7zWQy--Wqp-LoTtoeiD_QY8K3RoTIcH25IOzXcKOE7KX8AL2_fIyTAAAA&shmds=v1_Ac3VAow-CLW1G_axJNCUPEuAa5qHWH6f9KrG90D2rHNbANbTkQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=SGAQp3fjr8rXxvG4AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b2e1b5640fad465cd11f00b/images/YeTP2OZcKXLmItmmfu6RkPnJUHj9GiYgzo744Cz3Ao0.jpg",
+      "extensions": [
+        "22 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "22 days ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/data-engineer-at-mercedes-benz-malaysia-4498113706",
+      "job_title": "Data Engineer",
+      "description": "About Us \n\n\n\n\nMercedes-Benz Tech Malaysia (MBTMY), established in 2003, is a global technology hub within the Mercedes-Benz Group. We play a key role in the company’s digital transformation by delivering innovative digital solutions across the entire value chain.\n\n\n\n\nWith over 300 technology professionals, MBTMY contributes to a wide range of areas including software engineering, data and analytics, cybersecurity, cloud infrastructure, DevOps and artificial intelligence. From enhancing in-car digital experiences to improving global vehicle sales platforms and advancing AI and security initiatives, our teams help drive high-impact technology solutions for Mercedes-Benz worldwide. Our culture is built on agility, collaboration and continuous learning.\n\n\n\n\nWe provide an environment where innovation can flourish, supported by strong technical leadership, cross-functional teamwork and a shared commitment to quality and excellence. We also offer flexible hybrid work arrangements, allowing team members to balance remote work with in-person collaboration at our vibrant Wisma Mercedes-Benz office in Puchong. A space designed to inspire creativity, innovation and meaningful connection.\n\n\n\n\nJob Description\n\n\n\n\nDesign, develop, and maintain scalable Data Engineering solutions on Microsoft Azure.Build and optimize data pipelines using Azure Databricks, Azure Data Factory and Azure Data Lake Storage.Develop robust ETL/ELT pipelines to process structured, semi-structured and unstructured datasets.Implement data models, data quality frameworks and governance controls to support enterprise analytics and reporting.Collaborate with business stakeholders, analysts and product teams to understand requirements and translate them into scalable technical solutions.Develop and maintain Power BI datasets, reporting layers and analytical data products.Build and support CI/CD pipelines using Azure DevOps and GitHub.Monitor, troubleshoot and optimize data platform performance, reliability and scalability.Implement security best practices including Azure Key Vault integration, role-based access controls and data governance standards.Contribute to system architecture design, documentation and technical knowledge sharing.You build it, you test it, you run it.\n\n\nQualifications\n\n\n\n\nMinimum 5 years of working experience in Data Engineering, Data Platform Engineering or related fields.For senior positions, minimum 7 to 10 years of relevant experience preferred.Degree in Computer Science, Information Technology, Data Engineering, Data Science or related discipline.\n\n\nExperience\n\n\n\n\nExperience working in Agile/Scrum environments.Experience with Azure Data Platform technologies.Experience developing enterprise-grade ETL/ELT pipelines.Experience supporting data warehouse, data lake and analytics platforms.Experience working with source control tools such as GitHub or Azure Repos.Experience with Jira and Confluence.\n\n\nSpecific Knowledge / Skills\n\n\n\n\nStrong analytical and problem-solving skills.Passionate about improving data quality, platform reliability and scalability.Strong stakeholder management and communication skills.Ability to work independently while collaborating across multiple teams.Product-oriented and results-driven mindset.\n\n\nKnowledge and Skills\n\n\n\n\nData Engineering\n\n\n\n\nStrong SQL and Python/PySpark development.Experience building and supporting ETL/ELT pipelines.Data modelling experience including Star Schema, Snowflake Schema and Medallion Architecture.Experience with batch and streaming data processing.Experience developing data quality, validation and monitoring frameworks.\n\n\nCloud & Platform\n\n\n\n\nMicrosoft AzureAzure DatabricksAzure Data FactoryAzure Data Lake Storage (ADLS)Azure Synapse Analytics (nice to have)Azure Key VaultAzure DevOps PipelinesGitHub Actions\n\n\nDatabricks & Big Data\n\n\n\n\nApache Spark / PySparkDelta LakeDatabricks WorkflowsUnity Catalog (nice to have)Hive Metastore (nice to have)\n\n\nVisualization & Reporting\n\n\n\n\nPower BIDAXData Analytics and Reporting\n\n\nDevOps & Engineering\n\n\n\n\nGitHub / Azure ReposCI/CDDockerTerraform (nice to have)Databricks CLI / Azure CLI (nice to have)\n\n\nNice to Have\n\n\n\n\nFastAPIRedisNATSKusto Query Language (KQL)Azure Log AnalyticsPowerShell / Bash\n\n\nDisclaimer: This posting is for multiple project opportunities. Depending on project requirements, the role may be offered as direct employment or as an external contractor position under our partnered agencies. Contract type will be determined based on project needs.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-engineer-at-mercedes-benz-malaysia-4498113706?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Hiredly",
+          "link": "https://my.hiredly.com/jobs/jobs-malaysia-prudential-plc-job-data-engineer-2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-engineer--puchong--e75326e0d50a58eee25856b9ee4eb3785?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-inter-island-group-puchong--techmap_my_4494470491?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobpd",
+          "link": "https://www.jobpd.com/en/job/data-engineer-puchong-2026052009414739?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiTWVyY2VkZXMtQmVueiBNYWxheXNpYSIsImh0aWRvY2lkIjoiU0dBUXAzZmpyOHJYeHZHNEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWWtaRU9Xa3RhaloyT0VFMlIzcFdhR0Z4WlRWM2QwUkxWVGxzTlV3NE16aHRiRzB0UXpSU1l6RnZYMG94VlUxeVVGZHFTVGMxVjJOdFh6Wm9kbUp0YWtOMWMzbHZUVGN3ZG10aFkxaFpRMm8xVTJOaFUycHVPRk5qVjNwUlpTMXRTVEk0VEZWc2FXZGFabFJrY1RKQlRHbFRaVlV5U2toRFJqUk9MVlpXY0dwbU1VNTBUVk1TRjFaNGMzVmhYemM1UVRscGVUVk9iMUJvU3pKcU5rRlJHaUpCU0U0d1JUZElaME01Y0V0c1VtaFJjRmh0YmxWT1J6a3hOMFZPVGxCaVNsSlIiLCJmY3YiOiIzIiwiZmNfaWQiOiJTR0FRcDNmanI4clh4dkc0QUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Senior Data Analytics Engineer: Power BI",
+      "company_name": "Coherent",
+      "location": "Ipoh, Perak",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=H72UX_wLbOUXoI--AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLvQrCMBAAYFz7AoLTzaKJCC51EP-QOhV8gHItRxKNdyEXsD6Jr6su3_ZVn0m1uxEHyXDCgrBnjO8SBoUzu8BEuYZWXpTh0MASrtKDEubBgzBcRFyk2daXkrS2VjUapwV_3wzytMLUy2jv0uufTj1mShELdevNajSJ3Xx6FE-ZuEBgaJL4BbSU8fEFj_427JoAAAA&shmds=v1_Ac3VAoyN4hGevqNKjA2fuIe35x9CSgE-7QHyB4ww03xm8xx-rg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=H72UX_wLbOUXoI--AAAAAA%3D%3D",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-5213b494876b5111ac5f697b379decba",
+      "job_title": "Senior Data Analytics Engineer: Power BI",
+      "description": "Coherent is seeking an Analytics Engineer in Ipoh, Malaysia, to partner with operations, engineering, and QA to define reporting requirements and turn data into actionable insights. You will build and maintain ETL/ELT pipelines, develop Power BI semantic models, dashboards, and DAX measures, and automate recurring reporting using Python, SQL, and Power Automate.\n\nThe role emphasizes collaboration, data quality, and scalable production solutions.\n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-5213b494876b5111ac5f697b379decba?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBBbmFseXRpY3MgRW5naW5lZXI6IFBvd2VyIEJJIiwiY29tcGFueV9uYW1lIjoiQ29oZXJlbnQiLCJodGlkb2NpZCI6Ikg3MlVYX3dMYk9VWG9JLS1BQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdsUTVZVXh5TlVoQ2NIZzRibEpFYld4dmQwVkNWWGxWTURkWWMzbzBOMnRTTm1ZeWNtbHZOM0ZLTFVsVllWbHdUa05zV1ZwTlpVSm1jREJXZUVZNGNWRjFNRU4xT1MxbVNrYzRNV0V3VWxSV1MyWmxWbkZQZEVob2NVeGpRbTFVTlVKMlYxQlBVbmRDUVhkUVNGVlhWbEV6YzJGdWVFVnZhR2RYY1dGdmFtVXROVVJsVEZBU0YxWjRjM1ZoWHpjNVFUbHBlVFZPYjFCb1N6SnFOa0ZSR2lKQlNFNHdSVGRIUTNOeFJIaEdVRkZsVW5salgxbElVSGhPUVdKQmN6WjBibVpSIiwiZmN2IjoiMyIsImZjX2lkIjoiSDcyVVhfd0xiT1VYb0ktLUFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer II",
+      "company_name": "Vistra",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Vistra Jobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=VvRM5oblpNzXER9TAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKvQrCQAwAYFz7CE7ZBNGeCA7q6g9VR3EtaY3Xk-vlSFLQx_FNxdHlm77iMyomOzSEffIhEQlUFczhxA0oobQdcIIjs4803nZmWTfOqcbSq6GFtmy5d5yo4Zd7cqM_au1QKEc0qperxavMyU_Xt6AmCCHBecCIcBn6PMgMDnQnwQhXEgnG8gZ-_JUvqDXeJ6QAAAA&shmds=v1_Ac3VAoyhTrM7dcHT-XlykC8R9An6b40c4LFe4_YbvqIDbQP2yw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=VvRM5oblpNzXER9TAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAZlBMVEX___8AAKlgYMfa2vQAAKwFBbW_v-mmptpRUcO0tON3d81VVcTm5vePj9fPz-8AALE8PLxMTMTHx-udndtbW8arq9vt7foyMruGhtTf3_UmJrhycssREbV-ftGmpt_7-_9qasogILlrxUgrAAABFUlEQVRIie2S25KDIAxAE4gKUsV6QS2tuv__kxt0HdiH_gHngTCRw5BEgEwmk8l84WnaEIR6QKN42zajEGpXIjDq0nBYeoAHb_pUHNCGYFHCiCVsePJAJCJEPYUVcQPJCXSpOdPCa8GiYLEgvUopd7kOdKwSKhyca-iHxZcnk4or4hpFS3q_8hprXiucwhHL4huIDyR8qIuiR35aMUWRaq0PFCwWXIf91x_LJdwiNHPBxbRR5ItI7KcIHX1SsUSC9y0GDqyi6PVIB1ziVVbEkH_9iY47I7tEDDVa_nCKsNCcii60-hrHcU7D7kH0p1hdT5L32IbU7IUw1w_gefx-O3MqHClVeH5tNqdEyLbmCZlMJpP5wi9CyQvfBwgL_QAAAABJRU5ErkJggg.png",
+      "extensions": [
+        "7 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "7 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://jobs.vistra.com/global/en/job/18093/Data-Engineer-II",
+      "job_title": "Data Engineer II",
+      "description": "Job Overview\n\nWe are seeking a Data Engineer who will design, build, and maintain robust data pipelines and analytics infrastructure to support data-driven decision making across the organization. Working with modern data technologies including Python, AWS serverless services, MySQL databases, and analytics tools, this role ensures reliable data flow from various sources to analytical systems. The ideal candidate combines strong technical skills in data engineering with experience in cloud-native architectures to deliver scalable, cost-effective data solutions that enable business intelligence and advanced analytics.\n\nKey Responsibilities\n\nDesign and implement scalable ETL/ELT pipelines using AWS services including AWS Glue, Lambda, S3, and Step Functions to process structured and unstructured data from multiple sources.\n\nBuild and optimize data integration processes connecting MySQL databases, APIs, and external data sources to analytical systems and data warehouses.\n\nDevelop automated data quality monitoring, validation, and cleansing processes to ensure data accuracy, completeness, and consistency across all data pipelines.\n\nCreate and maintain data models, schemas, and documentation to support analytics teams, data scientists, and business stakeholders in accessing and understanding data.\n\nImplement real-time and batch data processing solutions using serverless architectures, optimizing for performance, scalability, and cost-effectiveness.\n\nCollaborate with development teams to integrate data collection points into Next.js applications and Node.js services, ensuring seamless data capture from user interactions and system events.\n\nBuild and maintain data analytics APIs and services that provide clean, transformed data to business intelligence tools, dashboards, and reporting systems.\n\nMonitor data pipeline performance, troubleshoot issues, and implement proactive alerting and logging mechanisms using AWS CloudWatch and other monitoring tools.\n\nDesign and implement data backup, archival, and disaster recovery strategies to ensure data availability and business continuity.\n\nWork with data analysts and business stakeholders to understand reporting requirements and translate them into efficient data processing workflows.\n\nRequired Qualifications\n\nBachelor’s degree in Computer Science, Data Engineering, Mathematics, or a related technical field.\n\n4-6 years of hands-on data engineering experience with strong proficiency in Python for data processing, transformation, and pipeline development.\n\nExtensive experience with AWS data services including AWS Glue, Lambda, S3, Athena, Redshift, and Kinesis for building serverless data pipelines.\n\nStrong SQL skills and experience with MySQL database design, optimization, and administration including performance tuning and query optimization.\n\nExperience with data pipeline orchestration tools such as Apache Airflow, AWS Step Functions, or similar workflow management systems.\n\nProficiency in data formats including JSON, CSV, Parquet, and Avro, with understanding of when to use each format for optimal performance.\n\nKnowledge of data warehousing concepts, dimensional modeling, and analytics best practices for supporting business intelligence requirements.\n\nExperience with version control systems, CI/CD pipelines, and infrastructure as code practices for deploying and managing data infrastructure.\n\nBonus Qualifications\n\nAWS certifications such as AWS Certified Data Analytics Specialty or AWS Certified Solutions Architect.\n\nExperience with streaming data technologies including Apache Kafka, AWS Kinesis, or real-time data processing frameworks.\n\nKnowledge of machine learning workflows and experience building data pipelines that support ML model training and inference.\n\nFamiliarity with business intelligence tools such as Tableau, Power BI, or AWS QuickSight for creating data visualizations and dashboards.\n\nExperience with containerization technologies like Docker and orchestration platforms for deploying data processing applications.\n\nUnderstanding of data governance, privacy regulations, and security best practices for handling sensitive data in cloud environments.\n\nExperience with NoSQL databases such as DynamoDB, MongoDB, or Elasticsearch for handling unstructured data and high-volume analytics workloads.",
+      "apply_options": [
+        {
+          "title": "Vistra Jobs",
+          "link": "https://jobs.vistra.com/global/en/job/18093/Data-Engineer-II?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Hiring Cafe",
+          "link": "https://hiringcafe.com/job/data-engineer-ii-vistra-kuala-lumpur-kuala-lumpur-g7obmn9ynv6xep5u?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4073-7403f015591ba13236e274b0f0141bfb?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-ii-vistra-kuala-lumpur--ss-my-1xq4990?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIElJIiwiY29tcGFueV9uYW1lIjoiVmlzdHJhIiwiaHRpZG9jaWQiOiJWdlJNNW9ibHBOelhFUjlUQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXa0Z3YmtkcldUbGhVVGhCVHpSeVJYSnJkbXRRT1hOakxWWnlPSFZoVURWT1F6aGFlRWxXWlV0T1MwWkhPRXhYUTNOaFptcGtNV3RHTTFaVU0yZHlaVmh1UkVVemVqWmlZV3hqTldrMGJVaEZURnBRTW1ST2VWODBaMFZQUkRaa1ltZHBWM1JaVGxWblZqSkVRbTlJTVdWdlNWWlBYelEwUVROUlFqWlRTRkEwWnpoYVRUZ1NGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSVVtRldSRFZuZW5GWldVOVRkRVEwZWpKdFJFNUlkV0pPWVZOQiIsImZjdiI6IjMiLCJmY19pZCI6IlZ2Uk01b2JscE56WEVSOVRBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Analytics Engineer [Remote] - up to RM 12k",
+      "company_name": "Randstad Malaysia",
+      "location": "Subang Jaya, Selangor",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=6rHozW7XETk45WCbAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMwQqCQBBA6eondJqzlJbQpU4eIhC86DFCZnVYrXVGdlbQf-ojs8uDd3gv-u6iPGd0axhahTvbgYk8PCsaJdALjjBPEASqEs7ZZ9NCDCihb3sQhoeIdbS_9SFMek1TVZdYDbjdklbGVJiMLOlbjP7RaI-eJoeBmuxyWpKJbRxXyN3WdFCiw1UHhIGhng2yhQJXPEBNbhPxP01VIryvAAAA&shmds=v1_Ac3VAowKXzSyMm8Jjj-QbE-rr3LXYskjlio92W5keVoXKjOT3w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=6rHozW7XETk45WCbAAAAAA%3D%3D",
+      "extensions": [
+        "2 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/-3573372492596898976",
+      "job_title": "Analytics Engineer [Remote] - up to RM 12k",
+      "description": "Remote Working  Global Presence  Open Communication Culture  about the company  Randstad has partnered with a growing organisation within the Data, AI and software solutions space, on a global scale. Your future employers emphasize on utilizing modern technology in offering solutions that are scalable, secure and priotizes value creating for their users. \n\n key responsibilities: \n\n Pipeline & Model Development: Design, build, and maintain scalable data pipelines and data models using SQL, Python, and dbt. \n\n Large-Scale Data Management: Process, transform, and optimize massive datasets efficiently within a Databricks environment. \n\n Data Quality & Governance: Implement testing and validation frameworks within dbt to ensure data accuracy, reliability, and consistency across all reporting layers. \n\n Performance Optimization: Identify bottlenecks in existing data workflows and rewrite complex queries to improve compute efficiency and reduce costs. \n\n Cross-Functional Collaboration: Partner with data engineers, analysts, and business stakeholders to translate complex business requirements into well-defined data models. \n\n requirements:  Experience: 3+ years of professional experience in Analytics Engineering, Data Engineering, or a heavily technical Data Analyst role. \n\n SQL Mastery: Advanced proficiency in writing complex, highly optimized SQL queries. \n\n Modern Data Stack: Deep, hands-on experience using dbt for data modeling, testing, and deployment. \n\n Programming: Strong proficiency in Python for data manipulation and automation. \n\n Platform Expertise: Proven experience working with Databricks (Spark, Delta Lake) to handle large-scale data processing. \n\n nice to haves:  Previous experience working across regional markets or dealing with multi-regional datasets. \n\n A self-starter mentality with the ability to manage projects independently and proactively identify areas for improvement. \n\n Excellent verbal and written communication skills, with the ability to explain complex technical concepts to non-technical stakeholders. \n\n experience \n\n3 years \n\n skills \n\n SQL, Python, Snowflake \n\n qualifications \n\n no additional qualifications required \n\n education \n\n Vocational/Professional Qualification \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-3573372492596898976?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBbmFseXRpY3MgRW5naW5lZXIgW1JlbW90ZV0gLSB1cCB0byBSTSAxMmsiLCJjb21wYW55X25hbWUiOiJSYW5kc3RhZCBNYWxheXNpYSIsImh0aWRvY2lkIjoiNnJIb3pXN1hFVGs0NVdDYkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsV1V0WE1GTXlRV1JsWVdOeWNUVllURlJ1VFdSdWNHOTVSVmRDVjJsamVHdzNVVXRqU2tzd1NuWmxNV1J3ZDBwSE5WSkxUVmhCUmtnNGNYWmpZVEJzYlZKT1VtOUZSMFJVZFU5aVZUTmtRemQ2YXpoTFpGOU5NbWhtTlMxclkxb3lXV1l4VkRkNFpWazNUbVIwWkhaQ2JHOXVNelZtVTNGZlpWUjNkRlY0WlRWWVRGQklOa2dTRjFaNGMzVmhYemM1UVRscGVUVk9iMUJvU3pKcU5rRlJHaUpCU0U0d1JUZElNR041VnprdFdtNW5ielJyVW1OaGJGTnRZVkJwY0ZZelpXOW4iLCJmY3YiOiIzIiwiZmNfaWQiOiI2ckhvelc3WEVUazQ1V0NiQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Analytics Engineer — Hybrid Role Driving High-Impact Data",
+      "company_name": "GTS Consulting",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "BeBee",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=IsPnrwdPhzY-zJEoAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WNPU7DQBBGRZsjUH11RGyERANVlEDCTxXSR2NnWC9a76xmxlHccQiOxgk4SZKS5lVP701-ryabeaY0emwNTznEzKz4-_7Bemw07rGRxFhqPMQcsI6hm730hVrHkpwww6s0MCZtO0jGSiQkvn7s3Is91LVZqoI5nfNVK30tmRs51l_S2AU760i5JHLe3d3fHquSw3S-2n5gIdmG5JdpzHgbKBHeh74MeoNn3rNSwpZVo4uOkM9_ygl0Qj-x1wAAAA&shmds=v1_Ac3VAox-e_PP0bP4li_wqDbBS9ujFnqCOWyK7PTb7JOOXjdNBA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=IsPnrwdPhzY-zJEoAAAAAA%3D%3D",
+      "source_link": "https://bebee.com/my/jobs/analytics-engineer-hybrid-role-driving-high-impact-data-gts-consulting-kuala-lumpur--techmap_my_54778379026",
+      "job_title": "Analytics Engineer — Hybrid Role Driving High-Impact Data",
+      "description": "Job description\n   \n  \n  \n   \n    Remote: Hybrid\n   \n  \n  \n   GTS Consulting seeks an Analytics Engineer / Data Engineer to design data models, schemas, and pipelines while developing custom analytical logic and algorithms that drive commercial decisions. You will bridge Product, backend engineering, and data teams to interpret complex datasets.\n\n\n   The role involves transforming data to support business goals, testing algorithms, and collaborating with senior data leaders in a hybrid Kuala Lumpur office environment.\n\n #J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/analytics-engineer-hybrid-role-driving-high-impact-data-gts-consulting-kuala-lumpur--techmap_my_54778379026?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBbmFseXRpY3MgRW5naW5lZXIg4oCUIEh5YnJpZCBSb2xlIERyaXZpbmcgSGlnaC1JbXBhY3QgRGF0YSIsImNvbXBhbnlfbmFtZSI6IkdUUyBDb25zdWx0aW5nIiwiaHRpZG9jaWQiOiJJc1BucndkUGh6WS16SkVvQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXbWxGTkZOcmRHRTNabWg0WjNsVGRYQkhWWEpLVW01bGFHeG9lazVMVjBrNE5UbFlPVGx3UzNwYWNYaHdRbEJXY2tWclVXTkhiVXcwV2s5dWRHd3lRVUY0UzJ4d1RtVTJTbVI2WTFSdk9HWmlSRWxqVEd0blJIVmpZbkZZVVhwVFVFWnljakZsUzFwM0xVaEJjMHcxTkZsVU1rMDBkMVpFYUhCalZIUldkazA0TkRNelJXRVNGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSFZVVlRVSFZUWW1oQ1FVNVJObWhhU1ZkS1RtRTRkM0p3UzNKQiIsImZjdiI6IjMiLCJmY19pZCI6IklzUG5yd2RQaHpZLXpKRW9BQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Analytics Engineer",
+      "company_name": "Coherent Corp. Malaysia",
+      "location": "Ipoh, Perak",
+      "via": "Hcwp.fa.us2.Oraclecloud.com",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=Rx13ee5LrGil1Ab4AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQrCMBAAUFz7CU43OYgmIrjoJFVEQfAPyrUcSTTehdwN7Yf4v-ryttd8Zo07oSEcGfNkaVA4c0hMVGENN-lBCesQQRguIiHT_BDNiu69V80uqOFvuUHeXph6Gf1Tev3TacRKJaNRt91tRlc4LBetRKrEBq3U4uCOGSdNCInhWiSu4EEVX18Tz7wbmAAAAA&shmds=v1_Ac3VAox9C1ns3ZqEcX5MfjD5PmM4CXRsBhS4jYVFVYzLVO8mGA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=Rx13ee5LrGil1Ab4AAAAAA%3D%3D",
+      "extensions": [
+        "22 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "22 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_7009/job/2016490/?ref=https%25253A%25252F%25252Fwww.interviewpal.com",
+      "job_title": "Data Analytics Engineer",
+      "description": "Data Analytics Engineer\n\n \n\nPrimary Duties & Responsibilities\n\nPartner with business operations, engineering, quality, and other stakeholders to define reporting requirements, KPI definitions, business rules, and acceptance criteria.Extract, transform, validate, and integrate data from databases, files, APIs, and enterprise or manufacturing systems.Design and maintain ETL/ELT pipelines, SQL queries, Python scripts, data models, and scheduled data-processing workflows.Develop, publish, and support Power BI semantic models, reports, dashboards, DAX measures, Power Query transformations, row-level security, and refresh schedules.Automate recurring reporting and business processes using Python, SQL, Power Automate, and other approved technologies.Build and test proof-of-concepts and convert successful concepts into maintainable production solutions.Monitor data pipelines and dashboard refreshes; investigate failures, reconcile discrepancies, and perform root-cause analysis.Apply source control, peer review, testing, controlled deployment, and change-management practices.Communicate findings, recommendations, limitations, and business impact to technical and non-technical stakeholders.Maintain technical designs, data dictionaries, lineage, business rules, operating procedures, and user documentation.\n Education & Experience\n\n \n\nA bachelor’s degree in Bachelor’s or Master’s degree in Computer Science, Data Science, Software Engineering, or related fields. or its equivalents with at least 2-5 years of relevant work experience in analytics engineering, BI, data engineering, or software development experience. Fresh graduates may be considered when they demonstrate strong SQL, Python, Power BI, and relevant project or internship experience. For fresh graduates, CGPA 3.0 or above is preferred; for experienced applicants, demonstrated professional outcomes may substitute for the academic threshold.\n Skills\n\nStrong statistical/analytical and problem-solving skill, attention to detail and accuracyHigh degree of comfort with large data sets, finding insights into unstructured data, and rapidly evolving project focusStrong SQL and relational database skills.Proficiency in Python for data processing and automation.Hands-on Power BI experience, including Power Query, DAX, data modeling, and report development.Understanding of ETL/ELT, dimensional modeling, data validation, and production support.Experience with RPA tools like UiPath, Automation Anywhere, Power Automate and/or Power Apps is beneficialKnowledge of Microsoft Fabric, Azure Data Factory, Azure SQL, Databricks, or an equivalent data platform is beneficial.Knowledge of software programming patterns, paradigms & development methodologies Understand Web development, database design, and service-oriented architecture will be an advantageREST API, JSON, Git, and CI/CD exposure. C#/.NET or JavaScript for application integration.Manufacturing or semiconductor analytics; MES, ERP, quality, equipment, or engineering data.Working knowledge of statistics, R, or machine learningStrong communication skills, both written and verbalGood team player, self-motivated and capable of working independently with minimal supervisionSelf-started, Keen and willing to learn new knowledge \n\nSuccess Measures\n\nReliable and accurate data pipelines, semantic models, and dashboards.Reduced manual reporting effort and improved process cycle time through automation.Consistent KPI definitions, data-quality controls, and documented data lineage.Timely delivery, production stability, stakeholder adoption, and measurable business value. \n\nCore Behaviors\n\nActs with integrity and protects confidential or sensitive information.Works collaboratively, takes ownership, and communicates progress and risks early.Demonstrates curiosity, attention to detail, and willingness to learn new technologies and domain knowledge.\n Working Conditions\n\n \n\nThis role is 100% onsite\n Culture Commitment\n\nEnsure adherence to company’s values (ICARE) in all aspects of your position at Coherent Corp.:\n\nIntegrity – Create an Environment of Trust\n\nCollaboration – Innovate Through the Sharing of Ideas\n\nAccountability – Own the Process and the Outcome\n\nRespect – Recognize the Value in Everyone\n\nEnthusiasm – Find a Sense of Purpose in Work\n\n \n\nCoherent Corp. is an equal opportunity/affirmative action employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.",
+      "apply_options": [
+        {
+          "title": "Hcwp.fa.us2.Oraclecloud.com",
+          "link": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_7009/job/2016490/?ref=https%25253A%25252F%25252Fwww.interviewpal.com&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-analytics-engineer-at-coherent-corp-4497136865?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/2924216840859739996?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-analytics-engineer--ipoh--ecaa7b932fde00f9ef16d338b4b90296d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=b913c637065ebf00&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobstore",
+          "link": "https://www.jobstore.com/my/job/l42591775/data-analytics-engineer-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.in/job-listing/jv?jl=1010361183127&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.nl/job-listing/jv?jl=1010361183127&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5dGljcyBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkNvaGVyZW50IENvcnAuIE1hbGF5c2lhIiwiaHRpZG9jaWQiOiJSeDEzZWU1THJHaWwxQWI0QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVWhPZFU5bWFqSTJaVFYwUkVVMU4yZE5SbFJZTVZWNlEwMXhZbk4xUWkxM1drNUNkbTU2YjNabk0wUTRVVGhaVUZSaGJWaFJSMDFFTTIxNE9FeFNRWEIyTFV0cmR6Tk5lbU5pYVZaMU5Ea3RjRmhqY2xweFNrZzVWbEJoVFRKT2RGbEZXVVZUZVU5eVZsQkljRTFVWW01UE5YTndRbGxCYVdSbE1XWlVja054TTNWUVZ6WVNGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkRlgzTnpUalZUU1UxT1QyMVZSMDQ1YkV4elVVaFVia2R1VW1GQiIsImZjdiI6IjMiLCJmY19pZCI6IlJ4MTNlZTVMckdpbDFBYjRBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Head of Data Analytics Engineer",
+      "company_name": "ADI Group",
+      "location": "Shah Alam, Selangor",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=J1SLbwjcUo_5Q0RTAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQrCMBAGYFz7CE7_LNqIoINOhUrVtQ9QrvVMKmku5CLUJ_F11eXbvuKzKA4XpjvkgZoyoQrk33kcFOdgx8CcsMFNeihTGhwkoBGxnpcnl3PUozGqvrSa6bfKQSYjgXuZzVN6_dOpo8TRU-Zut9_OZQx2haq-oknyihgDWkcOladpjZY9BSvpC_qcvPWaAAAA&shmds=v1_Ac3VAox5GTVlFhABRzOmot0V6OLWbOHlSNWYDRqYE8i3so0TSQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=J1SLbwjcUo_5Q0RTAAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-4073-c0af8449978f6aaf99fe72027da54718",
+      "job_title": "Head of Data Analytics Engineer",
+      "description": "Role Overview:\n\nAs a Data Analytics Engineer, you will be a key player in our organization, driving transformative initiatives in data analysis, data engineering, and/or machine learning. Your primary responsibility will be to gather business intelligence from diverse sources, analyze complex datasets, and formulate strategic recommendations to drive business growth and enhance operational efficiency.\n\nYou are driven to:\n\nTransform data into reusable analytics assets datasets, reports, pipelines, and notebooks in the curated layer of the Lakehouse and Data Warehouse.In Microsoft Fabric:Ingest data with shortcuts, pipelines, or dataflows.Transform data with dataflows, procedures, and notebooks.Store data in the Lakehouse and Data Warehouse.Build reusable data models, and maximise the value of data through visualization and reporting in Power BICreate AI/ML models and experiments and store results in the Lakehouse.Requirements:\n\nWhat you'll need to succeed:\n\nCandidates with the following certifications have advantage:Microsoft Certified: Power BI Data Analyst AssociateMicrosoft Certified: Fabric Analytics Engineer Associate (preferred)Bachelor's/Master's Degree in Science, Technology, Engineering, or Mathematics (STEM) or equivalent.4-6 years of proven experience in business intelligence, data analytics, and data engineering roles.Strong commercial awareness with expertise in stakeholder management.Experience with role-based access control (RBAC), data security, and governance.Experience in machine learning, artificial intelligence, and computer vision will be an added advantage.Candidate must be willing to be based at HQ, Shah Alam.",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4073-c0af8449978f6aaf99fe72027da54718?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kariaa",
+          "link": "https://www.kariaa.com/jobs/head-of-data-analytics-engineer-2d3e3dca-fa30-52c5-92d6-5ea49d679ba7?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJIZWFkIG9mIERhdGEgQW5hbHl0aWNzIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiQURJIEdyb3VwIiwiaHRpZG9jaWQiOiJKMVNMYndqY1VvXzVRMFJUQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXbFZIV0ZveGVYVjZRa1k0YlVsbFpTMWtjakpuVms5R1N6ZzBkWE0wYm5wUVgwSTJNbkZrYVhOZlJWVkdVelE0T0dOaFRHOURNV1Z3U0Rob2VXUlljMUozY1ZkR1lWWllNbWMzYm1sc2JVSTBkRlEwWHpacldrTjBlWGRMT1hwb1ExQXpjemhoYlZoUFVIRnBjMjh3V25wdVJHRlNWVWxtWkRGak0yZFVRMTlRZWtKQ05sRVNGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSFQwRXphbWRJUjB0eFdFUkVhVlE1YVZwUVRqaEhiVmx2UkhSQiIsImZjdiI6IjMiLCJmY19pZCI6IkoxU0xid2pjVW9fNVEwUlRBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Engineer - Platform & Analytics",
+      "company_name": "Zurich Insurance",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=1F1eTct2-PCXnGQCAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WMuwrCQBAAsc0nWG1lIZqIYKOV-MJHYWFlI5u4SU4uu2H3DuLX-WvG0maKYZjkM0hWWwwIO64cEylM4eoxlKINjGDN6N_BFdbrk-RghFrUIAwHkcrTcFWH0Noyy8x8WlnAPk4LaTJhyqXLXpLbDw-rUantz_SYL2Zd2nI13tyjun53ZIuKXBA4hnNEj3CJTRt1Ant6kqKHG6m6IPoGKf-SLwAbXjvCAAAA&shmds=v1_Ac3VAoyFQQnLyjqsC_ADPzKsbqPaIRbd6qaZS7I_2cQVIx_E-w&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=1F1eTct2-PCXnGQCAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b2e1b5640fad465cd11f00b/images/-zqmo3t2G9tDQxGALnuw7fj2gmZOS-1ncJTJPEu0QjQ.jpg",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=9fb096dc3d4378d4",
+      "job_title": "Data Engineer - Platform & Analytics",
+      "description": "About the Role\n\n\n \n\n \n\n   We are looking for a Data Engineer – Platform & Analytics to join our regional edge platform data team supporting digital business across Asia-Pacific. This role sits within a technical team closely aligned with application development and is responsible for delivering end-to-end data solutions, including application databases, data lakehouse platforms, data pipelines, data sharing, and business reporting.\n\n\n\n \n\n   The successful candidate will play a key role in supporting and enhancing our data ecosystem while partnering with business stakeholders, application teams, and regional data consumers to deliver reliable, scalable, and high-quality data solutions.\n\n\n \n\n \n\n\n Key Responsibilities\n\n\n \n\n \n\n   Data Platform & Engineering\n\n\n \n  Design, develop, and maintain data pipelines and ETL/ELT processes.\n  Support and optimize cloud-based data platforms, databases, and data lakehouses.\n  Build scalable data integration solutions across multiple source systems.\n  Ensure data quality, reliability, monitoring, and operational excellence across data assets.\n  Manage data ingestion, transformation, and data delivery processes.\n \n \n\n \n\n\n Database Administration & Support\n\n\n \n  Support application databases and perform database troubleshooting.\n  Assist with database performance tuning, access management, and operational support.\n  Implement data security, governance, and compliance requirements.\n  Support deployment, release activities, and production issue resolution.\n \n \n\n \n\n\n Analytics & Reporting\n\n\n \n  Collaborate with business stakeholders to understand reporting requirements.\n  Develop and support dashboards, reports, and analytical datasets.\n  Translate business requirements into scalable data models and reporting solutions.\n  Enable self-service reporting through well-structured and governed datasets.\n \n \n\n \n\n\n Platform Governance & Continuous Improvement\n\n\n \n  Contribute to data standards, best practices, and solution standardization initiatives.\n  Implement monitoring, alerting, and operational controls for data solutions.\n  Support automation and AI-driven opportunities to improve delivery efficiency.\n  Participate in architecture reviews and platform improvement initiatives.\n \n \n\n \n\n\n Required Skills & Experience\n\n\n \n\n \n\n\n Technical Skills\n\n\n \n  Strong SQL development and query optimization skills.\n  Experience with relational databases such as PostgreSQL, Oracle, SQL server\n  Experience building and maintaining ETL/ELT pipelines.\n  Experience with cloud data platforms such as AWS, Azure, or Databricks.\n  Familiarity with data warehouse concepts and dimensional modelling.\n  Experience with reporting and visualization tools such as Power BI.\n  Exposure to version control tools such as Git.\n \n \n\n \n\n\n Preferred Skills\n\n\n \n  Experience with Databricks, Delta Lake, and Spark.\n  Experience with AWS services such as Glue, S3, Lambda, and IAM.\n  Knowledge of data governance, security, and access control practices.\n  Familiarity with CI/CD and DevOps practices.\n  Experience using AI-assisted development tools such as GitHub Copilot.\n \n \n\n \n\n\n Qualifications\n\n\n \n  Bachelor's degree in Computer Science, Information Technology, Data Engineering, or a related field.\n  3–7 years of experience in data engineering, database development, or analytics engineering.\n  Experience working in Agile delivery environments is preferred.\n \n \n\n \n\n\n Key Competencies\n\n\n \n  Strong problem-solving and analytical skills.\n  Ability to manage multiple priorities and deliver under tight timelines.\n  Excellent stakeholder management and communication skills.\n  Strong ownership mindset and accountability.\n  Continuous learning attitude with a willingness to explore new technologies and AI capabilities.\n  Ability to work independently while collaborating effectively across regional teams.\n \n \n\n \n\n\n What You'll Gain\n\n\n \n  Exposure to regional APAC data initiatives.\n  Opportunity to work across data engineering, platform operations, and analytics.\n  Hands-on experience with modern cloud and data technologies.\n  Opportunities for career growth through role ownership and specialization.\n  Involvement in strategic data and AI initiatives supporting business transformation.\n \n \n\n \n\n\n You are the heart & soul of Zurich!\n\n\n \n\n \n\n\n At Zurich, we like to think outside the box and challenge the status quo. We take an optimistic approach by focusing on the positives and constantly asking What can go right?\n\n\n \n\n \n\n\n We highly value the experience and know-how of our employees and offer a wide range of opportunities across business areas to encourage you to apply for new opportunities within Zurich when you are ready for your next career step.\n\n\n \n\n \n\n\n Let’s continue to grow together!\n\n\n \n\n \n\n\n Location(s): MY - Kuala Lumpur \n\n   Schedule: Full Time \n\n   Recruiter name: Caroline Louis",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=9fb096dc3d4378d4&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com/job-listing/data-engineer-platform-analytics-zurich-insurance-JV_IC2986682_KO0,32_KE33,49.htm?jl=1010212039612&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com.br/job-listing/jv?jl=1010212039612&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Simplify",
+          "link": "https://simplify.jobs/p/33563179-3840-4835-a238-74837d373ead/Data-Engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com.hk/job-listing/data-engineer-platform-analytics-zurich-insurance-JV_IC2986682_KO0,32_KE33,49.htm?jl=1010212039612&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://nl.glassdoor.be/job-listing/jv?jl=1010212039612&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-engineer-platform-analytics-zurich-insurance-company-ltd-kuala-lumpur--fj-2281705607?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-data-engineer-qlik-replicate-data-integration--kuala-lumpur--eea9f37892440b81908234724ee4b32ac?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIC0gUGxhdGZvcm0gXHUwMDI2IEFuYWx5dGljcyIsImNvbXBhbnlfbmFtZSI6Ilp1cmljaCBJbnN1cmFuY2UiLCJodGlkb2NpZCI6IjFGMWVUY3QyLVBDWG5HUUNBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFltdFhXbkZZWkU1dFRsOW5Uak4wWlRkRlltWjVWMXBEVTFSaFlXTnlkRGc0T0VvdE4wbDFNRWhWU0U1WmRVeGZSMjB4YlRGRWJqRTVUMDluTVROUGIya3dUVTUwUmtVek1XMXJkblpSVlZFemEzTnlPWE4xZWpsT1RuUjBSMHRJTWpJd1RtNUNRbU5pWmsxd05taERWME5HV2tkNE1rcDZaRzFJT0V4SFUxbHlSbEZsVWxvU0YxWjRjM1ZoWHpjNVFUbHBlVFZPYjFCb1N6SnFOa0ZSR2lKQlNFNHdSVGRJZEdoa1VVWlFaQzFqVlVoeFduRnhhV014YjFkQmNWUkVRbDlCIiwiZmN2IjoiMyIsImZjX2lkIjoiMUYxZVRjdDItUENYbkdRQ0FBQUFBQT09In0="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxXV3hsUlVWaVJraHRNVzFzTkV4d2VIRldabk53T0RoTE9HMVFjME5tZEVoS1NTMTRUemhrV2pkTk5rZGFaVXRxVjNZdFUzWjBjbEkzZFZFdFUzZHlOek4wTlZSa1dYRjBZVjgxWmtJdE1XbHhOWFozU205eVozVlVSMkZYV2w5eVZpMUZWR3hGYlhSVVFuZGhPRk5UY2xGeGVGOWhiVXBwTUZkVFVUQmpOWFJNZDNOck1WWlNhRUZOVkZabE5UTjZMVGgxTUd4Sk56WnNTRzl1WmpsS2NsY3hSazlETW1wUFRtWmhjbHBZZVZCSFpHOVRXWFJHZHpGc1JVdG9iamRsWTFoR1ZWcDRkMEV0WnpOek1uWkVlR3BJUW10UlVHaHRSVTUyUWtoc09IVjBhVVV4TUdOUVV5MVdUMnRTWkc1VmFFaFNXbFJsTjNWa01XNUZNRUpxTkV4V1JGUnVSelJPWXpkc1p6Tm5RMEl6VlhOSVVHdzFURFpZVFZReWRuaGxVRUZmY2pWZllYcFhjWE5CTTNoak1Xc1NGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSFNUbERUM1J0VDFGU1RqbHJjMnMxT1c1VlVXeDNVMlpsTFVWMyIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxXV3hsUlVWaVJraHRNVzFzTkV4d2VIRldabk53T0RoTE9HMVFjME5tZEVoS1NTMTRUemhrV2pkTk5rZGFaVXRxVjNZdFUzWjBjbEkzZFZFdFUzZHlOek4wTlZSa1dYRjBZVjgxWmtJdE1XbHhOWFozU205eVozVlVSMkZYV2w5eVZpMUZWR3hGYlhSVVFuZGhPRk5UY2xGeGVGOWhiVXBwTUZkVFVUQmpOWFJNZDNOck1WWlNhRUZOVkZabE5UTjZMVGgxTUd4Sk56WnNTRzl1WmpsS2NsY3hSazlETW1wUFRtWmhjbHBZZVZCSFpHOVRXWFJHZHpGc1JVdG9iamRsWTFoR1ZWcDRkMEV0WnpOek1uWkVlR3BJUW10UlVHaHRSVTUyUWtoc09IVjBhVVV4TUdOUVV5MVdUMnRTWkc1VmFFaFNXbFJsTjNWa01XNUZNRUpxTkV4V1JGUnVSelJPWXpkc1p6Tm5RMEl6VlhOSVVHdzFURFpZVFZReWRuaGxVRUZmY2pWZllYcFhjWE5CTTNoak1Xc1NGMVo0YzNWaFh6YzVRVGxwZVRWT2IxQm9TekpxTmtGUkdpSkJTRTR3UlRkSFNUbERUM1J0VDFGU1RqbHJjMnMxT1c1VlVXeDNVMlpsTFVWMyIsImZjdiI6IjMifQ%3D%3D&q=analytics+engineer"
+  }
+}
