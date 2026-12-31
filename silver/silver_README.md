@@ -39,21 +39,35 @@ Dates are processed oldest first, and only dates greater than `max(last_seen)` i
 processed. For each date:
 
 - **Not seen before:** insert as a new current version.
-- **Seen, same `row_hash`:** just update `last_seen`.
+- **Seen, same `row_hash`:** update `last_seen`, set `missed_fetches = 0` and `is_active = true`.
 - **Seen, different `row_hash`:** close the old version (set it as no longer current) and insert
   a new current version. This is done with the *union trick*: the incoming rows are unioned
   with a second copy that has a null merge key, so a single `MERGE` can both update the old row
   and insert the new one.
-- **`WHEN NOT MATCHED BY SOURCE`:** a current posting missing from this fetch gets
-  `is_active = false`.
+- **`WHEN NOT MATCHED BY SOURCE`:** a current, active posting missing from this fetch:
+  - **complete fetch:** `missed_fetches + 1`, and `is_active = false` when it reaches 3
+    (`MAX_MISSED_FETCHES`);
+  - **incomplete fetch:** no change (the clause is left out of the `MERGE`).
+
+New rows and new versions start with `missed_fetches = 0`.
+
+**Complete vs incomplete fetch.** A fetch is incomplete if any search term saved fewer than half
+its usual pages. Usual = the median pages for that term over up to 5 previous fetches. A term
+with no files in a fetch counts as 0 pages, and the first fetch (no history) counts as complete.
+Pages are counted from `source_file` in the **full** bronze table, not only the new dates,
+because the median needs history.
 
 Two flags matter: `is_current` marks the latest *version* of a posting, `is_active` marks
-whether the posting was still *present* in the latest fetch.
+whether the posting is probably still *open*: it has not been missing from 3 complete fetches
+in a row.
 
 ### Result
 
 On the 25 and 28 November replay: 297 distinct postings, 297 current versions, 197 still
-active, and one extra version (an `htidocid` collision, `INX65`).
+active (old one-miss rule), and one extra version (an `htidocid` collision, `INX65`).
+
+Replay of 25 November to 28 December with the missed-fetches rule: 920 distinct postings, 342
+active (160 under the old one-miss rule). Incomplete fetches: 1, 4, 7, 13 and 16 December.
 
 ## Design choices
 
@@ -90,6 +104,13 @@ concerns so they can change without rebuilding history.
 not a content change, so it flips a flag rather than adding a version. This also gives posting
 duration for later analysis.
 
+**Inactive after 3 missed complete fetches, not 1.** Google's results vary between fetches, so
+many postings missing from one fetch are still open. Under the old one-miss rule only 160 of 920
+postings were active on 28 December; with 3 misses it is 342. Fetches where a term saved far
+fewer pages than usual are skipped for counting, because fewer pages means fewer postings were
+shown at all. The trade-off: a closed posting stays active for about 9 more days (3 fetches
+at one every 3 days), longer if incomplete fetches fall in between.
+
 ## Known limitations
 
 - **Late-arriving batches** (older than `max(last_seen)`) are skipped by the loop. Fixing this
@@ -101,13 +122,32 @@ duration for later analysis.
 - **Incremental runs:** section 2 parses only bronze fetch dates newer than `max(last_seen)`.
   With nothing new, the notebook exits early with `dbutils.notebook.exit("no new data")`,
   which counts as a successful run.
+- **`is_active` lags reality** by up to 3 complete fetches (see design choices). It is a best
+  estimate of "still open", not a live status.
+- **Removing a search term** from `config/search_terms.yaml` makes it count as 0 pages, so the
+  next few fetches are marked incomplete until its old pages drop out of the 5-fetch median.
+
+## Rebuilding from bronze
+
+Needed when `row_hash` / `dedup_key` change, or when silver gains a column (such as
+`missed_fetches`): `CREATE TABLE IF NOT EXISTS` does not add columns to an existing table, and
+section 6 fails with "rebuild it from bronze" until you do.
+
+1. Pause the Job's schedule so it does not run mid-rebuild.
+2. Pull the latest code into the prod Git folder.
+3. Keep a copy: `CREATE TABLE workspace.jobs.silver_postings_backup DEEP CLONE workspace.jobs.silver_postings`.
+4. `DROP TABLE workspace.jobs.silver_postings`.
+5. Run `silver_postings` top to bottom: it recreates the table and replays every fetch date
+   in bronze, oldest first. Section 8 must pass.
+6. Run `gold_postings`, `gold_tools` and `gold_aggregates` (gold is fully rebuilt each run).
+7. Resume the schedule. Drop the backup once the next scheduled run is green.
 
 ## Checking it works
 
 - Re-running with no new bronze data exits in section 2 with "no new data".
 - Section 8 asserts the rules and fails the run (and so the Job) if any break: no NULL
-  `htidocid`, exactly one current version per posting, and `valid_to` is NULL exactly on
-  current rows.
+  `htidocid`, exactly one current version per posting, `valid_to` is NULL exactly on
+  current rows, and no active current row has `missed_fetches` of 3 or more.
 - `silver/silver_checks` (run by hand) shows which fields differ between a posting's versions.
 - Rows with more than one version should differ in `row_hash`, and the differing fields should
   be real content changes, not job-board noise.

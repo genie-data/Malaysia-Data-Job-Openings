@@ -39,6 +39,8 @@ All rules live in YAML, so they can be changed without touching code.
 
 In every `agg_*` table, **`postings` means distinct jobs (`job_key`)**, and **`base_postings`** is the denominator behind each percentage, stored so charts can show "n = …".
 
+**"Open" / `is_active`** comes from silver: a posting is active until it has been missing from 3 complete fetches in a row (see `silver/silver_README.md`). It is a best estimate, not a live status, and `jobs_open_now` in `agg_roles` uses it.
+
 ## Design decisions
 
 ### Role family from the job title
