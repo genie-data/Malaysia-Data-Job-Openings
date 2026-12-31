@@ -33,12 +33,16 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python ingestion/fetch_jobs.py
 
-      - name: Commit new raw data
+      # Runs even if the fetch step failed, so pages saved before an error and
+      # the fetch log are kept. The job still shows as failed in that case.
+      - name: Commit new raw data and fetch log
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # data/raw may not exist if every call failed, so check first.
+          # Either folder may be missing (e.g. the key was not set), so check first.
           if [ -d data/raw ]; then git add data/raw; fi
+          if [ -d data/fetch_log ]; then git add data/fetch_log; fi
           if git diff --cached --quiet; then
             echo "No new data to commit."
           else
