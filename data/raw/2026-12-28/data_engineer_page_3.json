@@ -1,0 +1,374 @@
+{
+  "search_metadata": {
+    "id": "6b3214af91b2637e273122a3",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/eXioT3mzSPWKYjmonh1nZ0SEhLzwoY0WKPZi6oukiN4/6b3214af91b2637e273122a3.json",
+    "markdown_endpoint": "https://serpapi.com/searches/eXioT3mzSPWKYjmonh1nZ0SEhLzwoY0WKPZi6oukiN4/6b3214af91b2637e273122a3.md",
+    "created_at": "2026-12-28 07:50:07 UTC",
+    "processed_at": "2026-12-28 07:50:07 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=data+engineer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/eXioT3mzSPWKYjmonh1nZ0SEhLzwoY0WKPZi6oukiN4/6b3214af91b2637e273122a3.html",
+    "prettify_html_file": "https://serpapi.com/searches/eXioT3mzSPWKYjmonh1nZ0SEhLzwoY0WKPZi6oukiN4/6b3214af91b2637e273122a3.prettify",
+    "total_time_taken": 0.71
+  },
+  "search_parameters": {
+    "q": "data engineer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my",
+    "next_page_token": "eyJmYyI6IkV1SUNDcUlDUVVSRVlsZGxXa05ZUWpST0xWUldOa2xtTXpGdVJDMTFjMlpvUkc1TGFFdFlOMmxLV2xoQmJXTXpkMXBaWTB0VE1rUllTRTU0V0haMWVIUjFRVTFFTVZWR2VucG9ablprUzFkR1dqVXpYMjlRYjJZMlVISlFaamR5Vm1kR1VGSlhZM0pJTkhOemExVlFlbTVCWDBSS1JHZGZTblJPVkRadWRrOXVjakpEYlhweVUyaERlREkyWldJeE4ycE9jVWRRYW5SaFVrUlJVVWMzZEVWS1lWZGtZVUZPYkdnME1EWnJhQzFTWkZCZmEwaEJXblY0TlVwc1RGSjBia052UVZCMFpscEdhMnBVYzI1RlZrWkhRbFZwZFdKbFNqWkpPRmhHWjJsYWVYSlhhbW96Y25GdVQycGhSM2xWYUU1Zk5XVjRhRzh6ZVdoQ2RETnJZemQxUTNRNVVIcDFiVlJDUkdkNFZrOVZNVEZUVTFvd00xODFaV0pGTkRCalZETjVRMlU1UzFFU0YzSlNVWGxoWDNvMFJIQjFiWEYwYzFBeWRUWlFMVUZOR2lKQlNFNHdSVGRJY21KMldrRlFOWFJ6UVdkM1RHNUVNbE4zUzNReGJGbGFTRkZuIiwiZmN2IjoiMyJ9"
+  },
+  "jobs_results": [
+    {
+      "title": "Senior Data Engineer (Databricks, MLOps, AWS)",
+      "company_name": "GoTymeX",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=Vg17l50I7ZBP8TCjAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WKsQrCMBBAce0nON2oUlsRXHQSqgWtOCjoJtd4ptE0Fy4p6Nf5a-ro8h4PXvLuJcWBnGGBAiPCymnjiAQGv6zFqEdIYVft_VfL02EIY9hwDYFQVAPsoGTWlvqLJkYf5nkegs10iBiNyhS3OTuq-ZnfuQ4_XEKDQt5ipMt0Nnlm3unRvOTjq6UzGAfbDi1C1bW-kxTWdCVBC0cSMZHlBXz7Wz4VxCGFwgAAAA&shmds=v1_Ac3VAow-u3gYVwQRqzi7C1-lADZzcfMOr8N97nsMQVszwHMAGA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=Vg17l50I7ZBP8TCjAAAAAA%3D%3D",
+      "extensions": [
+        "5 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=2e5776bfe0d551c7",
+      "job_title": "Senior Data Engineer (Databricks, MLOps, AWS)",
+      "description": "GoTymeX is building some of world's fastest growing digital banks and the data team plays a key role in driving the bank’s vision of creating a platform that stimulates economic participation and facilitates broader financial inclusion by implementing creative best in class data and analytic solutions to achieve success in providing quality services and products to our customers and optimising the business.\n\n\n As a Senior Data Engineer you will contribute to the mission by creating solutions that will directly support informed decision-making and innovation by providing clean, protected, quality and auditable data from various sources into fit for purpose data products.\n\n\n \n\n\n  In this role, you can expect to:\n\n\n \n  Design, develop, test, deploy and monitor data pipelines in Databricks on AWS from a wide variety of data sources.\n  Design, develop, test, deploy and monitor scalable code with PySpark and SQL in Databricks.\n  Identify opportunities to improve internal process through code optimisation and automation.\n  Build data quality dashboards, lineage flows / and or monitoring tools to utilize the data pipeline, providing active monitoring and actionable insight into overall data quality and data governance.\n  Assist in migrating data from legacy systems onto newly developed solutions.\n  Follow and lead best practices on all data security, retention, and privacy policies.\n \n \n Requirements\n \n\n \n  Bachelor’s degree.\n   5+ years’ experience of building ETL/ELT pipelines.\n  Proven competency in solution design, development, implementation, reporting and analysis.\n  Proficiency in Apache-Spark, Python and SQL languages.\n  Proficiency in working with Text, Delta, Parquet, JSON, CSV, and XML data formats.\n  Working knowledge of Spark structured streaming.\n   AWS infrastructure experience, specifically working with S3.\n   Solid understanding of git-based version control, DevOps, and CI/CD. Experience of working on Atlassian stack a plus.\n   Knowledge of common web API frameworks and web services.\n  Strong teamwork, relationship, and client management skills, and the ability to influence peers and senior management to accomplish team goals.\n  Willingness to embrace modern technology, best practice, and ways of work.\n \n \n\n\n\n   Benefits\n \n\n \n  Performance-based bonus and equity participation in GoTyme Group\n  13th month salary pro-rata\n  15-day annual leave+ 3-day sick leave + 1 birthday leave + 1 Christmas leave\n  Meal and parking allowance are covered by the company.\n  Full benefits and salary rank during probation.\n  Insurances as Vietnamese labor law and premium health care for you and your family without seniority compulsory\n  SMART goals and clear career opportunities (technical seminar, conference, and career talk) - we focus on your development.\n  Values-driven, international working environment, and agile culture.\n  Overseas travel opportunities for training and working related.\n  Internal Hackathons and company's events (team building, coffee run, blue card...)\n  Work-life balance 40-hr per week from Mon to Fri.",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=2e5776bfe0d551c7&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/senior-data-engineer-databricks-mlops-aws-at-gotymex-4505936057?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.in/job-listing/senior-data-engineer-databricks-mlops-aws-gotyme-bank-JV_IC2986682_KO0,41_KE42,53.htm?jl=1010361838733&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Hiring Cafe",
+          "link": "https://hiringcafe.com/job/senior-data-engineer-databricks-mlops-aws-gotymex-kuala-lumpur-octzfclgvmrjnixd?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/6161360883332153344?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-data-engineer-databricks-mlops-aws--kuala-lumpur--e96398c3666cd3819c63964908c3e96b1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/senior-data-engineer-databricks-mlops-aws-gotymex-kuala-lumpur--fj-2532697777?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBFbmdpbmVlciAoRGF0YWJyaWNrcywgTUxPcHMsIEFXUykiLCJjb21wYW55X25hbWUiOiJHb1R5bWVYIiwiaHRpZG9jaWQiOiJWZzE3bDUwSTdaQlA4VENqQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxXbVJNVDJFMllreGtMV2c1VXpreU1FNDFWalEzYW1KMFZXaG1OVFJ5UkRkVk1ubFNjM0ptVldsaVlXc3pMVEpCVGtWdFJtSnJRMGRZV0RBdGJuQlVZMlJwWDNVMU4yUlhiRFJ5YVVWWWNHVmtYMHRuY0V3dFdIVmtVREZ1TWtNelZISnhTVVo1YkRCR2RFSlVhazlaWkV0Q2RGRlFRM0UyYjNkd1JXdEhWV1paYlcxVVdqa1NGbk5DVVhsaE4xaFNSRFp0Y3pWT2IxQTRYMTlmVFVFYUlrRklUakJGTjBWQ1FUSjFjVVZrY0hWWlgxcHVNMVI1WkhkVExYWnRhRk5MZEZFIiwiZmN2IjoiMyIsImZjX2lkIjoiVmcxN2w1MEk3WkJQOFRDakFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineering",
+      "company_name": "Daimler Trucks North America LLC",
+      "location": "Puchong, Selangor",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=nPsgKEYSYfAdoDiXAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNsQrCMBAAUFz7CU63CaKNCF10KlYEKSLoXq7hSKLpXcml0J_xX9Xlra_4LIpVgxnhzC4wUQrsYAtX6UEJk_UgDBcRF2l59DmPejBGNZZOM-ZgSyuDEaZeZvOSXv906jHRGDFTt692czmyW1cNhiFSgmea7FvhJil7qIffaBHa9gSB4T5ZL-w28KCI7CR9AV6NueCgAAAA&shmds=v1_Ac3VAoyIwcEfY2-YlF05IZqCDGMSszMbrU-Pfmq4ZX3m7QrheA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=nPsgKEYSYfAdoDiXAAAAAA%3D%3D",
+      "extensions": [
+        "6 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "6 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-52bdac46e30dccd4b5bd8805455c9358",
+      "job_title": "Data Engineering",
+      "description": "Description\n\nAbout Us\n\nAt Mercedes-Benz, we don’t just build cars, we create great software. We develop tomorrow’s mobility together in our product lines, pushing the digitization of the Mercedes-Benz Group AG forward. As a tech company, we are agile, innovative, and always keep our finger on the pulse of change. This is why inner source, FOSS, secure code, DevOps, infrastructure as code (IaC), data analytics, artificial intelligence, and many more are core components of our daily work.\n\nIT is our passion, and we move toward a bright future, sometimes quickly, sometimes creatively but always together.\n\nWe believe in integrity, trust, and transparency as part of our flexible work culture, with a strong emphasis on teamwork and the learning process, making mistakes, and achieving continuous progress together in all products we create and develop within the Mercedes-Benz Group.\n\nOur workplace is anywhere* with a fast connection whether remotely at home, at your favorite café, or at our integrated office at Wisma Mercedes-Benz, which comes with an LRT station at its doorstep, an al fresco cafeteria, ample greenspaces, and free parking.\n\nAbout the Role\n\nWe are looking for an experienced Senior Data Engineer / Data Engineering Lead to join the Sales Planning (Car Sales) function and take a leading role in upcoming data and analytics initiatives.\n\nThis position combines hands-on data engineering with technical project leadership. The successful candidate will lead the end-to-end delivery of Power BI solutions and Azure-based data pipelines, while coordinating external vendors and working closely with business stakeholders and global teams.\n\nThe ideal candidate can independently assess technical requirements, define an appropriate solution approach, coordinate delivery, manage stakeholder expectations, and remain hands-on where required.\n\nKey Responsibilities\n\nLead the end-to-end delivery of data engineering, data pipeline and Power BI initiatives.Design, develop and maintain scalable solutions using Microsoft Azure, Azure Data Factory and Azure Databricks.Develop, optimize and support data pipelines using SQL and Python.Work with Azure Data Lake Storage for data storage, processing and integration requirements.Develop and enhance Power BI reports and dashboards based on business needs.Coordinate external vendors and provide technical direction for data engineering activities.Manage communication and expectations across business stakeholders, technical teams and global counterparts.Support integration requirements involving APIs and multiple data sources.Apply Azure DevOps Pipelines and/or GitHub Actions, including pipeline triggers and CI/CD concepts.Manage source code and collaborative development using GitHub.Work within an Agile/Scrum environment and manage delivery through JIRA.Support secure Azure implementations using Microsoft Entra ID and Azure Key Vault.Provide technical guidance while remaining hands-on with engineering and troubleshooting activities.Qualifications\n\nRequired\n\nMust-Have Requirements\n\n5-7+ years of experience in Data Engineering, Data Analytics, Data Platforms or a related technical environment.Strong programming and data manipulation skills using SQL and Python.Experience using GitHub for source control and collaborative development.Understanding of Azure DevOps Pipelines and/or GitHub Actions, including triggers and CI/CD concepts.General understanding and practical experience working with APIs.Experience working within Agile/Scrum environments and using JIRA.Proven ability to lead technical projects and coordinate delivery across multiple parties.Strong stakeholder management skills across business, technical, vendor and global teams.Ability to work independently within a flat structure and with minimal supervision.Experience\n\nExperience working in Agile/Scrum environments.Experience with Azure Data Platform technologies.Experience supporting data warehouse, data lake and analytics platforms.Experience working with source control tools such as GitHub or Azure Repos.Experience with Jira and Confluence.Specific Knowledge / Skills\n\nStrong analytical and problem-solving skills.Passionate about improving data quality, platform reliability and scalability.Strong stakeholder management and communication skills.Ability to work independently while collaborating across multiple teams.Product-oriented and results-driven mindset.Knowledge and Skills\n\nStrong SQL and Python/PySpark development.Experience bu",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-52bdac46e30dccd4b5bd8805455c9358?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyaW5nIiwiY29tcGFueV9uYW1lIjoiRGFpbWxlciBUcnVja3MgTm9ydGggQW1lcmljYSBMTEMiLCJodGlkb2NpZCI6Im5Qc2dLRVlTWWZBZG9EaVhBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFlTMVpjWHB4Tm1WM1dHNHhNblpmZFMwMFJVbGlja2xTTW5OaVJqSjZhQzFVWkdwVmFGZDFPVk5oUldneGJqWnliall4WTNSUFdWRXliM2RGWkRaQ1NrMVZRbWh0TkdVNFMycEhObVp5YTNSTFUzazJWRVl0TldzMlkzbFZUbWhSWWpCd2JYcE1jME5MYjBwb2JEVmxTMm95VDFSUFNrMXBZV05EVldGSFQzZDVTMjFoU0ZnU0ZuTkNVWGxoTjFoU1JEWnRjelZPYjFBNFgxOWZUVUVhSWtGSVRqQkZOMGh5WDJSS2NUYzFRV2d3V1VWc2JqQk5VbVEyZGtwQlpraHdjSGMiLCJmY3YiOiIzIiwiZmNfaWQiOiJuUHNnS0VZU1lmQWRvRGlYQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Data Engineering Lead",
+      "company_name": "MR DIY International",
+      "location": "Seri Kembangan, Selangor",
+      "via": "LinkedIn",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=MCHOddAO7nfSR7k6AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWNOw7CMBAFRZsjUG2NQhwh0UAbhMKngYoqWoeVbeTsRvYWuQx3xTRPM8XoVd9VVXeoCCd2gYlSYAc3wjds4SIWMmEaPQjDWcRFWh-96pwPxuQcG5cVNYzNKJMRJiuL-YjN_xmyx0RzRKVht2-XZma3ae8P6PoX9KyUuKTCGCEwPMsxXGmyyA65Lh4LSfoB43b6oqAAAAA&shmds=v1_Ac3VAozbflhXOtGOJYwQOZ1UK-kU8LXJu7z3XHDLY07ML5d1-Q&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=MCHOddAO7nfSR7k6AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214af91b2637e273122a3/images/nIUH3lVAAbLiEzRZnOFBzXmAKbjDV20swiNscvVeECI.jpg",
+      "extensions": [
+        "18 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "18 days ago"
+      },
+      "source_link": "https://my.linkedin.com/jobs/view/data-engineering-lead-at-mr-diy-international-4473717468",
+      "job_title": "Data Engineering Lead",
+      "description": "A data engineer lead is responsible to bridge between business and technical implementation, raw data and production-ready environments by designing scalable infrastructure, automating data pipelines, and mentoring teams.\n\nKey Responsibilities\n\n\n\nArchitecture & Pipeline: Design and govern data model (Medallion architecture) and oversee the implementation (e.g. data lakes, build automated batch / real-time streaming pipelines, data source integrations)Collaborations: Partnering with AnalystsGovernance: Establish technical best practices and enforcing data qualityLeadership & Team Management: Mentoring junior engineers\n\nStakeholder and team collaboration\n\nAct as a bridge between teams: Collaborate with various departments, such as IT, marketing, sales, and design, to align on goals and execution.Manage stakeholder relationships: Keep stakeholders informed and gather their feedback to ensure the platform meets their needs.Foster collaboration: Encourage a collaborative and performance-driven culture within the team and across the organization.Platform adoption: Ensure the platform is understood, used properly, and delivers benefits\n\nPerformance, operations and vendor management\n\nMonitor and analyze performance: Track key performance indicators (KPIs) and analyze data to identify areas for improvement and inform decisions.Oversee technical performance: Ensure the platform is scalable, secure, and performs well by working closely with technical teams. Ensure platform decisions follow architectural, data, and cybersecurity standardsEnsure compliance: Maintain compliance with brand, legal, and regulatory standards.Drive continuous improvement: Conduct experiments and implement updates to enhance user experience and platform capabilities.Governance: Approve changes, releases, and enhancementsVendor ManagementManage key vendors delivering the platform or modulesEnsure SLAs, performance, and contract obligations are metFinOps / Usage Monitoring / License Renewal:Own the platform budget — build vs run costsEvaluate financial impact of upgrades, licences, and new investmentsEnsure cost efficiency and scalabilityAudit support: Assisting with internal or external audits by providing required documentation, evidence, and responses to ensure compliance with standards and regulationsIncident management: responding to and resolving unplanned disruptions or service issues to restore normal operations as quickly as possible.Demand management: forecasting, prioritizing, and controlling incoming requests for services or resources to ensure capacity aligns with business needsProblem management: structured approach to identifying the root causes of recurring incidents and implementing long-term fixes to prevent them from happening again\nAt MR DIY International, we're more than a global home improvement brand, we're a catalyst for ambitious talent ready to grow beyond borders.\n\nWith over 5,000+ stores across 15 countries globally, we offer unmatched international exposure to those looking to build a meaningful, global career.\n\nFrom retail operations and merchandising to strategy, tech, and supply chain. Your work here shapes how millions of customers shop every day.\n\nOur Culture Is Built On GIVE\n\nGrowth: Rapid development opportunities at every stage of your journey.\n\nInternational Exposure: Cross-border collaborations and secondments.\n\nValue Creation: Real ownership, real impact.\n\nEmpowerment: A culture that trusts you to lead and innovate.\n\nIf you're driven, adaptable, and eager to be part of a high-impact team, MR DIY International is where you build, lead, and thrive.",
+      "apply_options": [
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-engineering-lead-at-mr-diy-international-4473717468?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=e360e1eaeefc32f8&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Teamtailor",
+          "link": "https://mrdiyinternationallive.teamtailor.com/jobs/8476023-data-engineering-lead?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://fr.glassdoor.ca/job-listing/data-engineering-lead-mr-diy-JV_IC2940987_KO0,21_KE22,28.htm?jl=1010279144574&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com.br/job-listing/data-engineering-lead-mr-diy-JV_IC2940987_KO0,21_KE22,28.htm?jl=1010279144574&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobstore",
+          "link": "https://www.jobstore.com/my/job/l32293867/data-engineering-lead-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.nz/job-listing/jv?jl=1010279144574&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyaW5nIExlYWQiLCJjb21wYW55X25hbWUiOiJNUiBESVkgSW50ZXJuYXRpb25hbCIsImh0aWRvY2lkIjoiTUNIT2RkQU83bmZTUjdrNkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3NCQ293QlFVUkVZbGRsV2pWZloxOHdNRzlaZVRGbFZtSkRXblZxZFY4d1lXbHZRMjA1WDJOUlJ6WkVOalZWZUdSS2FscERjRE5VTkVsWlMwSTNaSE41VlROWFNXdFlTall6VTBad2REazFjVXR2WDJWeVRHUkVOMGxXTkVWelkxRk1RbXh6Vm1aelYyaDVZbkI2TTNVdFYyWjJTV293Y0RKYU9XVnNkMmhmT1VsMGMzRklkMWR0Y0hGVk1EUmFYMmdTRm5OQ1VYbGhOMWhTUkRadGN6Vk9iMUE0WDE5ZlRVRWFJa0ZJVGpCRk4wVlJRVTl1WlRaUmNrSkdlR2xVY1hOTlZVeGhUV0ZZTkRWWmJsRSIsImZjdiI6IjMiLCJmY19pZCI6Ik1DSE9kZEFPN25mU1I3azZBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Remote Senior Data Engineer | AWS & Databricks",
+      "company_name": "Nitka Inc.",
+      "location": "Subang Jaya, Selangor",
+      "via": "WhatJobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=zTNXypXKX5GPwNLdAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x2OPQvCMBBAce1PcDoQHEQTEVx0EixiBwc7OJZLONLY9K4kESr4h_yXfiwP3pte8Z4U5ZV6yQQ1sZcIR8wIJTvPRBFecLjVMP9XE73tEqygEgOJMNoWhOEk4gJN923OQ9ppnVJQLmXM3iorvRYmI6O-i0k_NKnFSEPATM1mux7VwG4xu_jcIZzZKvAM9cMgO6jwicvvV_iKxA-ImDQzrAAAAA&shmds=v1_Ac3VAow2l-fuijGrRakg0OvicUC4s_XzDt-bIl38cdNISSw6VA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=zTNXypXKX5GPwNLdAAAAAA%3D%3D",
+      "extensions": [
+        "2 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://en-my.whatjobs.com/jobs/senior-data-engineer/remote?id=27655050",
+      "job_title": "Remote Senior Data Engineer | AWS & Databricks",
+      "description": "Nitka Technologies is seeking an experienced Data Engineer for a long-term project with a California-based leader in event ticket sales across Europe and the USA. The role involves shaping analytics-ready data models and building reliable, scalable pipelines for a modern data platform.  \n\nYou will work with AWS, Databricks, Spark, Kafka, dbt and Airflow, applying medallion architecture and dimensional modeling.  \n\n #J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "WhatJobs",
+          "link": "https://en-my.whatjobs.com/jobs/senior-data-engineer/remote?id=27655050&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJSZW1vdGUgU2VuaW9yIERhdGEgRW5naW5lZXIgfCBBV1MgXHUwMDI2IERhdGFicmlja3MiLCJjb21wYW55X25hbWUiOiJOaXRrYSBJbmMuIiwiaHRpZG9jaWQiOiJ6VE5YeXBYS1g1R1B3TkxkQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxXV3MzV0U5WWJWaFZjR3M0VUVwUkxVdHRURWRVWkZwS1ZuVk9SVTk2Vkc5eVVVMXVUalZtUkhCVGRtSkZkM2RKY1V0aVRqbGZaWGxhVmtwbVpHczRTMHM1ZDJrMlYxcEdVRXN0UkZSbFptOVFlRXBmV1hSR1N6UXhZemw1WXpnMVEwTnVWVWRoY1ZSVlJXdHhWMHRPYVZGa2JFSnRZazlUVEVzdFgyeEdUWFI1UzNReVNuSVNGbk5DVVhsaE4xaFNSRFp0Y3pWT2IxQTRYMTlmVFVFYUlrRklUakJGTjBocllXTk5ZamRRUTB0bWNqaFZhVFkwVmxkQ2VtUTFWbVpmWkhjIiwiZmN2IjoiMyIsImZjX2lkIjoielROWHlwWEtYNUdQd05MZEFBQUFBQT09In0="
+    },
+    {
+      "title": "PBTB | Intern, Data Engineer",
+      "company_name": "Prudential Assurance Malaysia Berhad",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Prosple Malaysia",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=phDLjF-Yd_IrFazWAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WLsUoDURBFsc0nWN1a4q4oNlq5JJFEhRQByzC7O-6-8DKzzMyDBPxDf8pY2pzicM7s52r2sG12Db6xlmCTORYUhKUMSZgNt9hoC2eyboQKXlWHzNfPY8TkT3XtnqvBgyJ1VafHWoVbPdUHbf0Pex_JeMoUvL9_vDtVkww3n1srPUskynhxL0bSMT4o09kToWEbqUcSvJWLw3s5TsXmWHHPdll2bJZC7Qz9-pf8AqvTasrOAAAA&shmds=v1_Ac3VAox8LFR7BRHAVwzFjcjDHV5ohDWVc2EcdMQD2K2PZqknWw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=phDLjF-Yd_IrFazWAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/R0lGODlhAQABAIAAAP_______yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw.gif",
+      "extensions": [
+        "7 days ago",
+        "Internship"
+      ],
+      "detected_extensions": {
+        "posted_at": "7 days ago",
+        "schedule_type": "Internship"
+      },
+      "source_link": "https://my.prosple.com/graduate-employers/prudential-assurance-malaysia-berhad/jobs-internships/pbtb-intern-data-engineer",
+      "job_title": "PBTB | Intern, Data Engineer",
+      "description": "Your Role\nHere’s what you will be doing:\n\n\n\nAssist in preparing, cleansing, and transforming data using SQL and, where appropriate, Python or Databricks notebooks under supervision.\nSupport data ingestion and ETL/ELT pipeline testing, including basic checks on job execution and source-to-target reconciliation.\nPerform data profiling, exploratory analysis, and validation to identify patterns, anomalies, and data quality issues.\nAssist in developing or updating Power BI reports, dashboards, and analytical summaries using approved datasets.\nMaintain data mappings, business definitions, and test documentation; support UAT and issue investigation with Data Engineers and Business Analysts under supervision.\n\n\nAbout You\nThe company is looking for candidates who can work within a team environment and learn through supervised assignments. Experience or familiarity with SQL, Python, Azure Databricks, and Power BI is beneficial. Attention to detail and the ability to support data governance and security controls are important.\n\n\n\nCompensation & Benefits\n\nPrudential is an equal opportunity employer providing equality of opportunity and benefits irrespective of sex, race, age, ethnic origin, educational, social and cultural background, marital status, pregnancy and maternity, religion or belief, disability, or part-time/fixed-term work status.\nReasonable adjustments are allowed to support individuals with physical or mental health requirements.",
+      "apply_options": [
+        {
+          "title": "Prosple Malaysia",
+          "link": "https://my.prosple.com/graduate-employers/prudential-assurance-malaysia-berhad/jobs-internships/pbtb-intern-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-center-construction-engineer-major-projects--kuala-lumpur--ef965f238d7700ac8eb0676c44446efba?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=e1128c8db3a25e6d&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/view?id=651051294981362705&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/pbtb-intern-data-engineer-at-prudential-bsn-takaful-berhad-4503967539?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.it/job-listing/pbtb-intern-data-engineer-prudential-plc-JV_IC2986682_KO0,25_KE26,40.htm?jl=1010358196888&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.uk/job-listing/pbtb-intern-data-engineer-prudential-plc-JV_IC2986682_KO0,25_KE26,40.htm?jl=1010358196888&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/pbtb-intern-data-engineer-prudential-bsn-takaful-berhad-kuala-lumpur--techmap_my_4503967539?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJQQlRCIHwgSW50ZXJuLCBEYXRhIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiUHJ1ZGVudGlhbCBBc3N1cmFuY2UgTWFsYXlzaWEgQmVyaGFkIiwiaHRpZG9jaWQiOiJwaERMakYtWWRfSXJGYXpXQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxXblZvVUZSSFYxVXdRbFo1T1ZsTk4xZzRibGQ1Um1RMFV6TlBSMlZZYzFWSk55MTRRVmR1Y0d4RFRVOVBOV1JwWVdkeWJrSnlORFJzWjB4Wk5XbFBWalp6YXpkaGFIRnROWFZKYUZSYWRYZGhaR0p2Y1dOSlJrWk1UREZCY0dKdU9UbGZMVlpxTVRSQ1FXVnlSSGhWVEVSc1FqQmFaMngyT0V0WGRrY3dWVFJEZVVkRWRXOFNGbk5DVVhsaE4xaFNSRFp0Y3pWT2IxQTRYMTlmVFVFYUlrRklUakJGTjBWbk9FZGtTVXhtVFZSSmNra3hYMUJJZDFOc1oxRm1SaTFoTVdjIiwiZmN2IjoiMyIsImZjX2lkIjoicGhETGpGLVlkX0lyRmF6V0FBQUFBQT09In0="
+    },
+    {
+      "title": "Specialist Data Engineer",
+      "company_name": "Tranglo Sdn Bhd",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Maukerja",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=LNY2egW35u9JdFHyAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKvQrCMBAAYFz7CE43izYiuOhW_AF1a_dybc8kkt6FSwr1tXxCcXT5pq_4LApTR-o9Bp8ynDAjnNl6JlLYwE06SITaOxCGq4gNtDy6nGM6GJNSKG3KmH1f9jIaYepkNi_p0o82OVSKATO1u_12LiPbVdUosg0C9cBQuQE8w33CgPCYxjjpGi40kGKAhlR9Fn2DPP_KF1w1Bim1AAAA&shmds=v1_Ac3VAowjrU23o5lNtc3Cy2XrzVtiD5p7wMquCw_ak9Lg5JC4sw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=LNY2egW35u9JdFHyAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAZlBMVEX___9CTGKYnKWxtby5vMIlM07r7O5_hZExPlZdZXYgMEuorLQrOVLT1dn19vfk5ejIy8_c3eGRlqAUJ0U5RFt3fosaLEhIUmZmbn0ADziHjJhxd4Wipq9VXW_CxMrR8fzs-f6R3_cF5BY5AAABU0lEQVRIie2T23KDIBBAUS6C3IIg2oim_f-fLGCqsemMTaePnFFEljO7siMAhUKh8AeUMSTekbOdhhxe5ZsdEW69F2ci7Y4ZpdRQLFLKM7Gqn5YgTlUoHS-VJ1qTNKh7nOT5KipNvouLvVIrAoijxT1svRVTWieTsL4Nq9hRi0d9FC-OdrLTM62lmRvkpAluUIC4KhhJeRaZqCUchD6KMRsAHKePZQ2i8aFdA3oXg0pkEfp8EgM7im0a5x7sIqhdUjZxnvJ-5MmzOIRHEQotll10OQi0N88iY0eRuG4Xx7VG6O_nffF6E5GHjyJWNb6s4nAFSw4SN229rTiHcq2892Mgu0gAw00gUeS-AY0f-VVUXw2OrXJulnj9ZMSEHGM77qXGg56xju0AXKgYdEO3eecQjH6_OXF7T2kDn-kLWRIftzgw6tjpT_cT6sVshUKh8N98AiaWErthebXMAAAAAElFTkSuQmCC.png",
+      "extensions": [
+        "25 days ago",
+        "RM 8K–RM 12K a month"
+      ],
+      "detected_extensions": {
+        "posted_at": "25 days ago",
+        "salary": "RM 8K–RM 12K a month"
+      },
+      "source_link": "https://www.maukerja.my/job/xa7LcMU2OP-specialist-data-engineer",
+      "job_title": "Specialist Data Engineer",
+      "description": "Job SummaryWe are seeking a Data Engineering Senior for development of scalable data pipelines, ETL workflows, and analytics solutions.Migration of on-premises Microsoft SQL Server databases to Azure.Responsible for ensuring efficient data ingestion, transformation, and storage.Leverage Apache Kafka for real-time data streaming and event-driven architectures.The ideal candidate has strong expertise in Azure cloud data services, Microsoft SQL Server, and data engineering best practices.Experience in leading high-performing teams and managing cloud migration projects.Key ResponsibilitiesData Engineering & Pipeline DevelopmentDesign, build, and maintain scalable ETL and data pipelines using Azure Data Factory and Databricks.Develop real-time and batch data processing workflows for analytics and reporting.Ensure data integrity, security, and governance across all pipelines.Implement event-driven architectures with Apache Kafka and Azure Event Hubs.On-Premises to Azure MigrationMigration of Microsoft SQL Server databases to Azure SQL Database and Synapse Analytics.Define and implement Azure-based data architecture for performance, scalability, and cost efficiency.Optimize data storage, indexing, and partitioning strategies in Azure.Work closely with DBA, DevOps, and security teams to ensure a seamless migration with minimal downtime.Data Architecture & InfrastructureOversee the development of a modern Azure data platform (data lake, data warehouse, and real-time processing).Manage and optimize Kafka-based streaming architectures using Azure Event Hubs.Implement data governance, security policies, and compliance frameworks (BNM RMiT, GDPR).Monitor and enhance data performance, availability, and reliability.Data Analytics & Business Intelligence EnablementWork with data analysts and scientists to develop self-service analytics and reporting.Design efficient data models to support business intelligence (BI) using Azure Synapse Analytics and Power BI.Enable seamless integration between operational and analytical data sources.Team Leadership & CollaborationLead and mentor a team of data engineers, fostering best practices in Azure data engineering.Promote Agile methodologies, DevOps, and CI/CD pipelines for data workflows.Collaborate with engineering, product, and business teams to define data objectives.Performance Monitoring & Continuous ImprovementMonitor and troubleshoot Azure data pipelines, ETL processes, and Kafka streams.Identify opportunities to automate and improve efficiency.Stay up to date with Azure cloud, big data, and streaming technologies.\n      \n      Technical SkillsStrong experience with Microsoft SQL Server, including query optimization and indexing.Expertise in Azure Data Services (Azure SQL Database, Synapse Analytics, Data Factory, Data Lake).Hands-on experience with Apache Kafka & Azure Event Hubs for real-time streaming.Proficiency in Python, SQL, or Scala for data transformation and processing.Experience with ETL tools (Azure Data Factory, dbt, Apache Airflow).Strong understanding of data security, governance, and compliance (BNM RMiT, GDPR).Familiarity with CI/CD and DevOps practices for data engineering in Azure.Experience with big data frameworks (Databricks, Apache Spark).Leadership & Soft SkillsProven experience leading data engineering teams and projects.Strong collaboration skills with engineering, product, and business teams.Excellent problem-solving and decision-making skills.Strong communication skills for both technical and non-technical stakeholders.Preferred Qualifications5+ years of experience in data engineering, analytics, or cloud migration, with at least 2+ years in a leadership role.Experience in enterprise database migrations from on-prem SQL Server to Azure.Previous experience in high-scale, real-time data streaming environments (e.g., fintech, payments, remittance).\n      \n      Lead a cutting-edge Azure cloud data migration initiative.Work in a fast-growing, data-driven fintech company.Career growth opportunities.Drive high-impact data projects and shape the company’s data strategy.Annual LeaveMedical and Hospitalisation LeaveEPFSOCSOEISMedical Insurance5 Working Days",
+      "apply_options": [
+        {
+          "title": "Maukerja",
+          "link": "https://www.maukerja.my/job/xa7LcMU2OP-specialist-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Ricebowl",
+          "link": "https://www.ricebowl.my/job/xa7LcMU2OP-specialist-data-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTcGVjaWFsaXN0IERhdGEgRW5naW5lZXIiLCJjb21wYW55X25hbWUiOiJUcmFuZ2xvIFNkbiBCaGQiLCJodGlkb2NpZCI6IkxOWTJlZ1czNXU5SmRGSHlBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFlsOU1jbXBNUVdsTmVVNVhNVTFYYm5OaFRYVm1RVGswVVdRMVdIbDBhMUZMVWpJeFdWRXRiME5YUjNKT2JqWm1TWEJpZVRGNldpMVZVbFkxZWxsQ1VYRm1UbmgwVEVFMGVIWlFWemMzTm1GbWFVUmlZM2xNZUV0NmFHOTRWMlZyUW1seldIQTJaM1pCWVdSRWQyZHBVM0ZQYjJGV1QwOUpUbGxOV21kVGVHUnNSa3hMVVZZU0ZuTkNVWGxoTjFoU1JEWnRjelZPYjFBNFgxOWZUVUVhSWtGSVRqQkZOMGRUY0ZSWE5sUTRSSFJYTUVoR1ZHWnBjVlp2YlRaM1oyOWZjMEUiLCJmY3YiOiIzIiwiZmNfaWQiOiJMTlkyZWdXMzV1OUpkRkh5QUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Data & AI - Artificial Intelligence Engineer | Kuala Lumpur, MY",
+      "company_name": "CFGI",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "EFinancialCareers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=1at-SRrsiTCVoU-0AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_12OuwrCQBBFsfUTrKayEE1EEEErUSPx0YlgJZN13KxsdsLsBBT8Rr9JLbW51Tmc23612sclKkIX5jkMYC7qrs449JAHJe-dpWAIVsG6QCTwhG2DHmHXVHUjfdifPtaGC4iEYkrgAGtm66kzK1XrOE3TGH1io6I6kxiuUg5U8D29cRG_c44lCtUelc6j8fCe1MH2JotsnYMLf7WMLiSfbwcSccryAL7-IG9W4yT10QAAAA&shmds=v1_Ac3VAoyWIeuJmHqsKYy1NVITF3BtL7FRbkVhygbKmExcMV9saw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=1at-SRrsiTCVoU-0AAAAAA%3D%3D",
+      "extensions": [
+        "15 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "15 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.efinancialcareers.my/jobs-Malaysia-Kuala_Lumpur-Data__AI_-_Artificial_Intelligence_Engineer.id25080856",
+      "job_title": "Data & AI - Artificial Intelligence Engineer | Kuala Lumpur, MY",
+      "description": "Data & AI - Artificial Intelligence Engineer\r\n\r\nData & AI - Artificial Intelligence Engineer \r\n \r\n CFGI is standing up its Data & AI build team in APAC and is seeking a hands-on Artificial Intelligence Engineer who both builds client solutions and operates them in production. \r\n \r\n This is a build-and-run role: you will design and build agentic and generative artificial intelligence solutions and own the machine-learning-operations layer - deployment, monitoring, evaluation, and the run-state - that keeps them reliable, controlled, and audit-ready once they are live. \r\n \r\n \"Full-stack\" in this role means end-to-end across the artificial intelligence delivery lifecycle - from building the solution, through deployment, to operating it reliably in production - rather than front-end web development. \r\n \r\n This is a Manager-level role based in Malaysia, working with the founding Data & AI build team, including the data engineer, data scientists, and, as the team grows, the Artificial Intelligence Architect; CFGI's APAC and global Data & AI and controls practices; and client technology, data, and operations stakeholders. \r\n \r\n The role is hybrid in Malaysia, with occasional travel across Asia-Pacific for client work. Work-authorization sponsorship may be supported where required, subject to applicable eligibility and approval requirements. \r\n \r\n Healthcare and life sciences is the priority market, with delivery extending across CFGI's other priority sectors, including technology and software, real estate and real-estate investment trusts, and industrials. Private equity will also serve as a cross-cutting channel across sectors. \r\n What you might expect: \r\n  \r\n• Build client artificial intelligence solutions and keep them running reliably in production. \r\n• Design and engineer agentic and generative artificial intelligence systems, including agents and multi-agent workflows, retrieval-augmented generation, copilots, intelligent document processing, and applied machine-learning solutions using real client data. \r\n• Integrate artificial intelligence solutions into client enterprise systems to a client-grade production standard. \r\n• Evaluate and select frontier and open-weight models based on capability, cost, latency, context-window requirements, data residency, security, and other use-case considerations. \r\n• Make defensible, benchmark-based model-selection decisions and determine when proprietary, open-weight, sovereign, or regional models are the best fit for a client environment. \r\n• Own the deployment and serving path for artificial intelligence solutions, including containerization, orchestration, continuous integration and delivery for models and agents, model serving, and inference infrastructure. \r\n• Own the production run-state after deployment, including monitoring, observability, evaluation, drift detection, retraining, re-prompting, and ongoing operational reliability. \r\n• Define and meet service-level objectives and help establish the operational standards required to turn working prototypes into dependable client services. \r\n• Own or contribute to on-call processes, runbooks, incident severity frameworks, incident response, and post-incident reviews. \r\n• Implement safe release practices, including rollback, canary deployment, blue-green deployment, disaster recovery, backup restoration, capacity testing, and performance testing. \r\n• Monitor and manage cost, latency, token usage, and infrastructure economics so production artificial intelligence solutions remain commercially sustainable. \r\n• Build automated evaluation and quality gates for models and agents covering accuracy, hallucination, robustness, and safety. \r\n• Establish release gates before solutions reach production and continuous evaluation processes once they are live. \r\n• Embed security and controls into every build from the outset, including prompt-injection defenses, tool authorization, least-privilege agent identity, sandboxing, human approval gates, data-leak prevention, memory integrity, and auditability. \r\n• Capture the control evidence and audit trail required by regulated clients. \r\n• Partner closely with the data engineer on artificial-intelligence-ready data, including retrieval corpora, embeddings, feature inputs, data contracts, lineage, and governed data pipelines. \r\n• Create reusable engineering and deployment patterns, accelerators, templates, and repeatable paths to production. \r\n• Help establish the engineering, deployment, machine-learning-operations, large-language-model-operations, and agent-operations standards for the practice. \r\n• Mentor junior engineers and help raise the technical standard of the team as the practice scales. \r\n• Work directly with the Partner, Data & AI Innovation and the wider Data & AI team to shape how CFGI delivers and operates production artificial intelligence solutions across Asia-Pacific.  \r\n What you must have: \r\n  \r\n• Approximately 5-10 years of experience in artificial intelligence engineering, machine-learning engineering, software engineering, data engineering, machine-learning operations, and/or related technical delivery, including substantial hands-on experience building and shipping production artificial intelligence or machine-learning systems. \r\n• Hands-on experience taking artificial intelligence or machine-learning solutions through the full production lifecycle, including build, deployment, monitoring, evaluation, and ongoing production operation. \r\n• Experience delivering technical solutions in a client-facing, business-facing, or executive-stakeholder environment and explaining complex artificial intelligence solutions clearly to non-technical stakeholders.  \r\n What sets you apart: \r\n  \r\n• Expert Python skills and substantial hands-on experience developing production artificial intelligence and machine-learning solutions. \r\n• Direct experience working with leading frontier-model application programming interfaces and evaluating proprietary and open-weight model families. \r\n• Strong understanding of model selection and benchmark-based evaluation across capability, cost, latency, context window, security, language, and data-residency requirements. \r\n• Experience evaluating frontier proprietary models such as Anthropic Claude, OpenAI GPT, Google Gemini, or comparable technologies. \r\n• Familiarity with open-weight and self-deployable model families such as Meta Llama, Google Gemma, Microsoft Phi, Mistral, Cohere Command, Alibaba Qwen, DeepSeek, Zhipu AI GLM, Moonshot AI Kimi, 01.AI Yi, or comparable technologies. \r\n• Awareness of regional and sovereign artificial intelligence models relevant to Asia-Pacific deployments, including Baidu ERNIE, ByteDance Doubao, Naver HyperCLOVA X, LG EXAONE, ELYZA, AI Singapore SEA-LION, SCB 10X Typhoon, or comparable regional models. \r\n• Experience making model-selection decisions where data residency, language, sovereignty, licensing, or regulatory requirements influence the architecture. \r\n• Production experience building agentic and generative artificial intelligence systems using orchestration frameworks such as LangGraph, LangChain, LlamaIndex, CrewAI, AutoGen, Microsoft Agent Framework, Dify, AgentScope, or comparable technologies. \r\n• Experience designing agents and multi-agent workflows using tool use, function calling, and Model Context Protocol integrations to connect models with enterprise data and systems. \r\n• Production experience with retrieval-augmented generation, including embedding models, chunking strategies, retrieval design, hybrid search, and vector databases. \r\n• Experience with vector technologies such as Pinecone, Weaviate, Qdrant, pgvector, or comparable platforms. \r\n• Experience with prompt engineering, prompt management, versioning, and production governance. \r\n• Strong machine-learning-operations, large-language-model-operations, and/or agent-operations experience supporting production artificial intelligence systems. \r\n• Experience with containerization and orchestration technologies such as Docker and Kubernetes. \r\n• Experience establishing continuous integration and delivery processes for artificial intelligence systems, models, and agents using technologies such as GitHub Actions or comparable tooling. \r\n• Experience with model serving and inference infrastructure such as vLLM, SGLang, or comparable technologies. \r\n• Hands-on experience with managed artificial intelligence platforms such as Amazon Bedrock, Google Vertex AI, Microsoft Foundry / Azure OpenAI, or comparable environments. \r\n• Understanding of self-hosted inference approaches for regulated or data-residency-constrained environments, including technologies such as Ollama or comparable deployment models. \r\n• Experience with experiment tracking, model registries, generative artificial intelligence tracing, and model lifecycle management using technologies such as MLflow or comparable tooling. \r\n• Experience with infrastructure-as-code technologies such as Terraform or comparable platforms. \r\n• Experience establishing model and agent evaluation frameworks for production artificial intelligence systems. \r\n• Familiarity with evaluation technologies such as Ragas, DeepEval, or comparable frameworks. \r\n• Experience with artificial intelligence observability and output monitoring platforms such as LangSmith, Arize Phoenix, Evidently AI, or comparable technologies. \r\n• Experience with drift detection, data lineage, data contracts, and production monitoring for audit-ready systems. \r\n• Hands-on cloud delivery experience with at least one major cloud platform such as Microsoft Azure, Amazon Web Services, or Google Cloud Platform and its artificial intelligence and machine-learning services. \r\n• Understanding of the architectural trade-offs between managed artificial intelligence services and self-hosted inference in regulated or data-residency-sensitive environments. \r\n• Practical experience securing production agentic and generative artificial intelligence systems. \r\n• Understanding of prompt injection, tool-authorization controls, least-privilege identity, sandboxing, human approval gates, memory integrity, auditability, and data-leak-prevention controls. \r\n• Experience with software-supply-chain security practices, including secrets management, key rotation, dependency and vulnerability scanning, software bills of materials, and related supply-chain controls. \r\n• Demonstrated production accountability for artificial intelligence or machine-learning services, including monitoring, incident management, reliability, performance, and operational support. \r\n• Experience defining or working against service-level objectives, production runbooks, release controls, rollback processes, and incident-management procedures. \r\n• Experience with safe production-release practices such as canary or blue-green deployment. \r\n• Experience with disaster recovery, backup restoration, capacity management, performance testing, and production resilience. \r\n• Experience monitoring and optimizing artificial intelligence infrastructure costs, inference latency, and token consumption. \r\n• A practical understanding of artificial intelligence governance, model risk, privacy, and data-residency requirements in regulated environments. \r\n• Working awareness of Singapore's artificial intelligence and privacy environment, including the Personal Data Protection Act, AI Verify, and Singapore's Model Artificial Intelligence Governance Framework for Agentic Artificial Intelligence. \r\n• Familiarity with artificial intelligence governance and privacy developments across major Asia-Pacific markets, including Japan, South Korea, China, India, Australia, and Southeast Asia. \r\n• Experience designing or operating artificial intelligence solutions where jurisdiction-specific privacy, data-transfer, localization, security, or regulatory requirements materially influence technical implementation.  \r\n Nice to have: \r\n  \r\n• Healthcare and life-sciences experience involving clinical, regulatory, real-world-evidence, healthcare-data, or related artificial intelligence use cases. \r\n• Experience with healthcare data standards, interoperability frameworks, and clinical ontologies such as Fast Healthcare Interoperability Resources (FHIR), Systematized Nomenclature of Medicine Clinical Terms (SNOMED CT), the Observational Medical Outcomes Partnership Common Data Model (OMOP CDM), or comparable standards. \r\n• Office-of-the-Chief-Financial-Officer experience involving artificial intelligence for financial close, financial reporting, controls, risk, finance operations, or related use cases. \r\n• A recognized cloud, artificial intelligence, machine-learning, machine-learning-operations, security, or related technical certification. \r\n• Experience establishing a repeatable path to production for a growing artificial intelligence, engineering, or data team. \r\n• Experience creating reusable engineering standards, deployment templates, accelerators, or production operating models within a consulting or client-delivery environment.  \r\n Who thrives here: \r\n  \r\n• A hands-on engineer who enjoys both building artificial intelligence solutions and owning what happens after they reach production. \r\n• Someone who sees deployment, monitoring, reliability, controls, and operational performance as part of engineering rather than a handoff to another team. \r\n• Strong engineering judgment with the ability to distinguish a compelling prototype from a production-ready client service. \r\n• Comfortable working across artificial intelligence engineering, machine-learning operations, cloud infrastructure, data, security, and production operations. \r\n• Strong analytical and problem-solving abilities with an ability to diagnose and resolve complex technical and production issues. \r\n• Excellent interpersonal, written, and verbal communication skills with the ability to work effectively with engineers, data professionals, client stakeholders, and executive buyers. \r\n• Able to balance model quality and innovation with reliability, security, governance, cost, latency, and operational requirements. \r\n• Entrepreneurial, self-motivated, adaptable, ethical, and dependable. \r\n• Comfortable operating in a small, fast-scaling team where roles are broad and individual contributors materially shape engineering standards. \r\n• High energy with a commitment to technical quality, client service, team development, and practice growth.  \r\n Take ownership of your career at CFGI: \r\n  \r\n• Join the founding Data & AI build team in APAC and help define how the practice builds, deploys, and operates artificial intelligence solutions. \r\n• Work across the full artificial intelligence lifecycle - from first build through governed production operation. \r\n• Take genuine ownership of both the solution and its production run-state rather than handing deployment and operations to another team. \r\n• Help establish reusable engineering, deployment, evaluation, observability, and machine-learning-operations standards for a growing practice. \r\n• Work within a global firm with an established Data & Analytics practice, controls capabilities, and an artificial-intelligence-native managed-services platform. \r\n• Take a vendor-agnostic approach to client problems and select models and technologies based on what best meets client requirements. \r\n• Work across sectors while developing particular depth in healthcare and life sciences and other regulated environments. \r\n• Build directly alongside data engineers, data scientists, artificial intelligence architects, and CFGI's wider APAC and global teams. \r\n• Influence the technical standards of the practice from an early stage and help create the repeatable path from prototype to dependable production service. \r\n• Mentor junior engineers and develop toward broader lead-engineering and senior technical-leadership opportunities as CFGI's Asia-Pacific Data & AI practice scales.  \r\n CFGI is an equal-opportunity employer and selects candidates based on job-related capability without regard to nationality, ethnicity, race, religion, gender, age, or any other protected characteristic. All qualified applicants are encouraged to apply. \r\n \r\n We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+      "apply_options": [
+        {
+          "title": "EFinancialCareers",
+          "link": "https://www.efinancialcareers.my/jobs-Malaysia-Kuala_Lumpur-Data__AI_-_Artificial_Intelligence_Engineer.id25080856?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFx1MDAyNiBBSSAtIEFydGlmaWNpYWwgSW50ZWxsaWdlbmNlIEVuZ2luZWVyIHwgS3VhbGEgTHVtcHVyLCBNWSIsImNvbXBhbnlfbmFtZSI6IkNGR0kiLCJodGlkb2NpZCI6IjFhdC1TUnJzaVRDVm9VLTBBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFlVbFdWR3BYWjBkeWN6aEpXbmhLTW5SVWJ6Z3ljV3RZVkY5b1dISnhXRFpFWTFJNVdFZHlhVEpvVUZZM1dIRnlVM1Y2VmtoblpXdHBTbVpoV1hCbWVGRmxOR05MY0hCclJYQkNhRXRMT0dRMlp6RkZObUl6VERWeWVWTmZjMDFRVUVWek5qQTRSa1IxTUVsU05UTTFjVFpZVlZsVmFIRk9OVGRLUnpSRmVFTnZRMDVQYTE4U0ZuTkNVWGxoTjFoU1JEWnRjelZPYjFBNFgxOWZUVUVhSWtGSVRqQkZOMFl4U25GSmVGZGZVa1YyUTFOTmJFWmhZVkUwYXpOSGRFMTJNbWMiLCJmY3YiOiIzIiwiZmNfaWQiOiIxYXQtU1Jyc2lUQ1ZvVS0wQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Senior Cloud Data Engineer | Talend, AWS & Snowflake",
+      "company_name": "Billennium",
+      "location": "Selangor",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=r-nrWBpQM3pqGPSEAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNvQrCMBAAYFz7AA5ONzmINiK46OQfgo4RHOXanmn0eleSFDv4ND6punzrl30G2dmSeA2wY-0q2GNCOIjzQhTgDRdkkmoKm6uFMVjR153xSTCDkxYQCUNZgwocVR3TaF2n1MaVMTFy7mLC5Mu81MaoUKG9eWgR_9xijYFaxkS3xXLe5624yXDr-beJ7xrwApYYxWn4AnrAfFSlAAAA&shmds=v1_Ac3VAoxDP6DVU6Y655B3e2U4lP2ofAIB6mX_Mzw5aMsXxZ3oJQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=r-nrWBpQM3pqGPSEAAAAAA%3D%3D",
+      "extensions": [
+        "5 days ago",
+        "RM 120K–RM 180K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "salary": "RM 120K–RM 180K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/senior-cloud-data-engineer-talend-aws-snowflake--selangor--e8e29acfbe4c28bee7c51abbbca5b79de",
+      "job_title": "Senior Cloud Data Engineer | Talend, AWS & Snowflake",
+      "description": "Billennium is seeking a Senior Data Engineer to build secure, scalable and reliable data engineering and analytics solutions on AWS or Snowflake. Working with business owners, data engineers, data scientists and IT service owners, you will turn business needs into robust solutions and support machine learning systems at scale.\n\nThe role requires hands-on Talend expertise, strong Python skills and 4–6 years of relevant experience, along with professional English and Mandarin.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-cloud-data-engineer-talend-aws-snowflake--selangor--e8e29acfbe4c28bee7c51abbbca5b79de?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgQ2xvdWQgRGF0YSBFbmdpbmVlciB8IFRhbGVuZCwgQVdTIFx1MDAyNiBTbm93Zmxha2UiLCJjb21wYW55X25hbWUiOiJCaWxsZW5uaXVtIiwiaHRpZG9jaWQiOiJyLW5yV0JwUU0zcHFHUFNFQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxXVlpXY1RWT1IydzBjbFJLVG5OUGR6aHZaMUpCVkdGMmNuWm5iRTl2Y1RCd1YxUnJXVVpEVTFoS2NrSmhVMDFDVEV0alZrbG9TR3cwVWpGUVFrRk1kMGxGVDBkeVNIaHZOMmcwWTNwVWVFZEpRekIzV21rMlRsOVVlbFpRZVdsNVUzTXhWMlV6U1dGUE5XcFlSRVl0UkVWVFlrSlBUMjQxYmpVMVNsVktTRWhuUTFoNWEwMFNGbk5DVVhsaE4xaFNSRFp0Y3pWT2IxQTRYMTlmVFVFYUlrRklUakJGTjBWbmNrdFVVWEJ0TVZCM05UVjFMWFZaUmpWVU9IcHBjWHBIY25jIiwiZmN2IjoiMyIsImZjX2lkIjoici1ucldCcFFNM3BxR1BTRUFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Engineer - Junior / Senior",
+      "company_name": "Butter Idea Sdn Bhd",
+      "location": "Subang Jaya, Selangor",
+      "via": "Jobstore",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=IW72oNGbpXJac4OXAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_x2NQQrCMBBFcdsjuJq11EYEXeiuKGK3PYBM2iGJxJmSTKGex4sa3Tz--5tXfVbV8YKKcGUXmCjBFrqZgyQw0NN_lEcsZMI0eBCGm4iLtD571SmfjMk5Ni4rahiaQV5GmKws5ik2__DIHhNNEZUe-8NuaSZ2m7qdVUvtPhJCPzK0foTA0M8W2UGHb6xLPxaR9AVhfXkTpgAAAA&shmds=v1_Ac3VAowQHKC_KuaSVWI4JwuP8chUKFbuaT-Vh2N1B0bgUcBz-A&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=IW72oNGbpXJac4OXAAAAAA%3D%3D",
+      "extensions": [
+        "6 days ago",
+        "RM 3.5K–RM 6K a month",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "6 days ago",
+        "salary": "RM 3.5K–RM 6K a month",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobstore.com/my/job/8211313/data-engineer-junior-senior-job",
+      "job_title": "Data Engineer - Junior / Senior",
+      "description": "Job Summary Enterprise data management world for creating and maintaining an optimal data pipeline architecture, typical duties and responsibilities for a Data Engineer position includes:Job ResponsibilityAssembling large, complex sets of data that meet non-functional and functional business requirementsIdentifying, designing and implementing internal process improvements including re-designing infrastructure for greater scalability, optimizing data delivery, and automating manual processesBuilding required infrastructure for optimal extraction, transformation and loading of data from various data sources using Azure, AWS and SQL technologiesBuilding analytical tools to utilize the data pipeline, providing actionable insight into key business performance metrics including operational efficiency and customer acquisitionWorking with client stakeholders including data, design, product and executive teams and assisting them with data-related technical issuesWorking with client stakeholders including the Executive, Product, Data and Design teams to support their data infrastructure needs while assisting with data-related technical issues",
+      "apply_options": [
+        {
+          "title": "Jobstore",
+          "link": "https://www.jobstore.com/my/job/8211313/data-engineer-junior-senior-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEVuZ2luZWVyIC0gSnVuaW9yIC8gU2VuaW9yIiwiY29tcGFueV9uYW1lIjoiQnV0dGVyIElkZWEgU2RuIEJoZCIsImh0aWRvY2lkIjoiSVc3Mm9OR2JwWEphYzRPWEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3NCQ293QlFVUkVZbGRsV1U1eU1EbDJabmt5WjBWRVNVczRaSGxrY25NeFRWbFFhbUV3WDNkeE9HVkNiRUpIVldKbVF6RkVXaTFxUWpsT1UyTkhiM0ozYUhScFJIbHhMVlUwWkdrM1JuUnhjSHBUV0ZsVVJHNWhjMUJDZEc1WVJ6aFVRelJZZERGeU5rcFBTWGhGTTIweVVUTTRiRlJxYmtwSFNrSkhhREZwY1c5MExVUlFOMjF4UmxsRlRFSnJVVFlTRm5OQ1VYbGhOMWhTUkRadGN6Vk9iMUE0WDE5ZlRVRWFJa0ZJVGpCRk4wVjRXbk5WT1VVelREQkRRblpXTW5wTmNrRnZSVXBRWW5wamVHYyIsImZjdiI6IjMiLCJmY19pZCI6IklXNzJvTkdicFhKYWM0T1hBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "AI & Data - Data Engineer, Manager/Senior Manager",
+      "company_name": "Ernst & Young",
+      "location": "Malaysia",
+      "via": "Foundit.my",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+engineer&htidocid=tp4oyt4ZnEemBjO6AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_zWOvQrCQBCEsc0baLWVhWhOBButBIM_YGVlFTZhuZycu8ftCvF1fFIjYjPDBwPfFO9RcdydYAp7NITFryr2gYnyHC7I6Cm7K3GQ_Mdhd5YGlDC3HQjDQcRHmmw7s6Qb51Rj6dXQQlu28nDC1Ejv7tLoN2rtMFOKaFSv1su-TOxn4yqz2vDkJk_2EHiwRXxpwA8tV7v6pQAAAA&shmds=v1_Ac3VAowp6AUpQ8YD6cqokVXQCMRrNei8vQxeYeGbWaUom9kszw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+engineer&htidocid=tp4oyt4ZnEemBjO6AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214af91b2637e273122a3/images/zk3JEq6Awt12FI9vK_meI1bi95GgfE5BQkfuMCoyAj0.png",
+      "extensions": [
+        "1 month ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "1 month ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.foundit.my/job/ai-data-data-engineer-manager-senior-manager-ernst-young-malaysia-69942489",
+      "job_title": "AI & Data - Data Engineer, Manager/Senior Manager",
+      "description": "EY's AI & Data team is looking for an experienced Manager to Senior Manager (Data Engineering) to help organizations build modern, scalable, and data-driven enterprises. As part of our Technology Consulting practice, you will lead the design and delivery of enterprise data platforms, cloud-based data solutions, and large-scale data transformation initiatives for clients across various industries.\n\n\n\nYou will work closely with business stakeholders, data architects, data scientists, AI engineers, and technology teams to design and implement robust data solutions that enable advanced analytics, artificial intelligence, and business intelligence capabilities.\n\n\n\nWe are seeking individuals who are passionate about solving complex business problems through data engineering, cloud technologies, and modern data platforms. This is a full-time role based in our Kuala Lumpur, Malaysia office.\n\n\n\nKey Responsibilities:\n\n\n\nLead the delivery of end-to-end data engineering engagements, including data architecture, data integration, platform modernization, and cloud migration initiatives.Design, develop, and implement scalable data pipelines, data lakes, data warehouses, and lakehouse architectures.Collaborate with business stakeholders to understand data requirements and translate them into technical solutions.Lead cloud-based data transformation programs leveraging Azure, AWS, or Google Cloud technologies.Establish and enforce best practices in data governance, data quality, metadata management, security, and compliance.Design and optimize ETL/ELT frameworks for ingesting, transforming, and processing large volumes of structured and unstructured data.Support the development of AI, machine learning, and analytics solutions by providing reliable and scalable data foundations.Lead technical teams of data engineers across multiple client engagements and provide coaching and mentorship.Conduct architecture reviews, solution assessments, and performance optimization initiatives.Support business development activities, solutioning workshops, proposal responses, and client pursuits.\n\nSkills and Attributes for Success:\n\n\n\nStrong analytical and problem-solving skills with the ability to design scalable and sustainable data solutions.Strong understanding of modern data architectures, cloud ecosystems, and enterprise integration patterns.Ability to translate complex technical concepts into business-friendly recommendations.Experience managing stakeholders and leading multidisciplinary delivery teams.Strong communication, presentation, and consulting skills.Ability to manage multiple projects and priorities in a fast-paced environment.Passion for emerging technologies and continuous learning.\n\nTo qualify for the role, you must have:\n\n\n\nA Bachelor's or Master's degree in Computer Science, Information Technology, Data Engineering, Engineering, Mathematics, or a related field.Minimum 6+ years of experience in Data Engineering, Data Architecture, Data Platform Development, or related disciplines.Proven experience delivering enterprise-scale data transformation or modernization initiatives.Experience leading technical teams and managing client-facing projects.Strong understanding of data modeling, data integration, and data architecture principles.Hands-on experience developing and managing large-scale data pipelines and cloud-based data platforms.Experience working with modern data engineering technologies and frameworks.\n\nIdeally, you'll also have:\n\n\n\nExperience supporting AI, Machine Learning, and Generative AI solutions through data platform enablement.Knowledge of data governance frameworks and regulatory compliance requirements.Experience with Microsoft Fabric, Data Mesh, Data Products, or Lakehouse architectures.Professional certifications such as:Microsoft Certified: Azure Data Engineer AssociateMicrosoft Certified: Fabric Analytics Engineer AssociateDatabricks Certified Data Engineer ProfessionalAWS Certified Data Analytics - SpecialtyGoogle Professional Data EngineerPrior consulting or professional services experience.\n\nWhat we look for\n\n\n\nExperience engaging with both technical and business stakeholders across all levels of an organization.Strong consulting experience and the ability to advise clients on enterprise data transformation strategies.Demonstrated leadership in delivering Data Engineering, Cloud Data Platform, Data Warehousing, or Analytics Modernization initiatives.Experience managing teams of Data Engineers, Solution Architects, and Analytics professionals.Passion for building scalable data foundations that enable analytics, AI, and business transformation.\n\nWhat we offer\n\n\n\nEY offers a competitive remuneration package commensurate with your work experience where you'll be rewarded for your individual and team performance. We are committed to being an inclusive employer and are happy to consider flexible working arrangements, where this may be needed, guided by our FWA Policy.\n\n\n\nPlus, we offer:\n\n\n\nContinuous learning: You'll develop the mindset and skills to navigate whatever comes next.Success as defined by you: We'll provide the tools and flexibility, so you can make a meaningful impact, your way.Transformative leadership: We'll give you the insights, coaching and confidence to be the leader the world needs.Diverse and inclusive culture: You'll be embraced for who you are and empowered to use your voice to help others find theirs.\n\nIf you can demonstrate that you meet the criteria above, please contact us as soon as possible.\n\n\n\nThe exceptional EY experience. It's yours to build.",
+      "apply_options": [
+        {
+          "title": "Foundit.my",
+          "link": "https://www.foundit.my/job/ai-data-data-engineer-manager-senior-manager-ernst-young-malaysia-69942489?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Foundit",
+          "link": "https://www.founditgulf.com/job/ai-data-data-engineer-manager-senior-manager-ey-malaysia-70059872?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/ai-data-data-engineer-senior-associate-ey-kuala-lumpur--fj-2479917947?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBSSBcdTAwMjYgRGF0YSAtIERhdGEgRW5naW5lZXIsIE1hbmFnZXIvU2VuaW9yIE1hbmFnZXIiLCJjb21wYW55X25hbWUiOiJFcm5zdCBcdTAwMjYgWW91bmciLCJodGlkb2NpZCI6InRwNG95dDRabkVlbUJqTzZBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFdURkRZWFU0ZDBsV1NIZE5Xa3RWTVhaME4zSm5SR1ZRVkVkdlgzWmpkRXQwZDNoU09IRlBWWEE0YjJwV2QycDZOVTE1VjBvMGVIbEhaV3RuUVZBeFVXNTRZa2xvTmsxU2RqSXlTM0UyV1daNGIwVjVjMWsyU2w5WVRHWlBlR1JpVTFsTlozRnVVbXhLWjB0V1JtRlVlbkJpUVc5bFYzSm9WMHhJY3pCelZESkJZVUZETkRZU0ZuTkNVWGxoTjFoU1JEWnRjelZPYjFBNFgxOWZUVUVhSWtGSVRqQkZOMGRQUTNObVNVSjVaa3BQZVhCRFIySXlWR0ZoY0RNMVQxRm9NbEUiLCJmY3YiOiIzIiwiZmNfaWQiOiJ0cDRveXQ0Wm5FZW1Cak82QUFBQUFBPT0ifQ=="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVvc0RDc3dDUVVSRVlsZGxXbUl3VlVZM1ZXSXdUbTFmV1dwcE16SkNTRTVIYTFsb1NUTlRPREk0Y1ZVd1dYbzFXVkpmUmsweFZXMDRialJmYVhWV2RXeGxkWGhXZUdWTlJGZFNOMHhvYkRNeE4yMXVaa3hDVkRaRldVZzBPV2hKU25KeFdqUk5NV2d3U21wZllVZFJlVFI0UkVwcFEyZHpVRGRLT0ZwMFJrWkhTbmRrTjBaUFZEWldNRVp4WlhkMlgwbFhPRXhtU2t4YVYzb3dUMHQxTkhkVWNYRkRSRVZCZFZObk9UbHpNR0p4UldSSlh6TktUMWRqWVhjME5ub3hYMVZOZG1kNlNrd3dhVVozYVRaTGNWRldaVVJ5Um1oT1ZIUkJSWEJXY200eWFWUm9abVpQVEVsR1ZFWmlRekprTVVGd2JFZDNMWFF3Y1RKaGEwSkhjMWhvVkZKMVMyZFJhRXRMTWtwaFVWUTBYMHM1VXpaTFpFTnZORVl4U0hJNWNtZERXbTVUZG1KRGMzQkpSRVJwUmtWWmQzUnBkVGxSUldabmIwaDRRMVI0T0RobFpWZE5ZMU5UYVhOa1JUSnhjRm9TRm5OQ1VYbGhOMWhTUkRadGN6Vk9iMUE0WDE5ZlRVRWFJa0ZJVGpCRk4waFJkRjlzTkdodGJXWTVSV3hSWkRCMlVYVmlVM1oyTkhOQk1IYyIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVvc0RDc3dDUVVSRVlsZGxXbUl3VlVZM1ZXSXdUbTFmV1dwcE16SkNTRTVIYTFsb1NUTlRPREk0Y1ZVd1dYbzFXVkpmUmsweFZXMDRialJmYVhWV2RXeGxkWGhXZUdWTlJGZFNOMHhvYkRNeE4yMXVaa3hDVkRaRldVZzBPV2hKU25KeFdqUk5NV2d3U21wZllVZFJlVFI0UkVwcFEyZHpVRGRLT0ZwMFJrWkhTbmRrTjBaUFZEWldNRVp4WlhkMlgwbFhPRXhtU2t4YVYzb3dUMHQxTkhkVWNYRkRSRVZCZFZObk9UbHpNR0p4UldSSlh6TktUMWRqWVhjME5ub3hYMVZOZG1kNlNrd3dhVVozYVRaTGNWRldaVVJ5Um1oT1ZIUkJSWEJXY200eWFWUm9abVpQVEVsR1ZFWmlRekprTVVGd2JFZDNMWFF3Y1RKaGEwSkhjMWhvVkZKMVMyZFJhRXRMTWtwaFVWUTBYMHM1VXpaTFpFTnZORVl4U0hJNWNtZERXbTVUZG1KRGMzQkpSRVJwUmtWWmQzUnBkVGxSUldabmIwaDRRMVI0T0RobFpWZE5ZMU5UYVhOa1JUSnhjRm9TRm5OQ1VYbGhOMWhTUkRadGN6Vk9iMUE0WDE5ZlRVRWFJa0ZJVGpCRk4waFJkRjlzTkdodGJXWTVSV3hSWkRCMlVYVmlVM1oyTkhOQk1IYyIsImZjdiI6IjMifQ%3D%3D&q=data+engineer"
+  }
+}

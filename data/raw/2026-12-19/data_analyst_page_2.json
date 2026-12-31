@@ -1,0 +1,431 @@
+{
+  "search_metadata": {
+    "id": "6b261cf707810648a200f4fb",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/I9cS19dYpXVROxnOqI0-9kD9fiUuX4eCyzEBwhfkKWo/6b261cf707810648a200f4fb.json",
+    "markdown_endpoint": "https://serpapi.com/searches/I9cS19dYpXVROxnOqI0-9kD9fiUuX4eCyzEBwhfkKWo/6b261cf707810648a200f4fb.md",
+    "created_at": "2026-12-19 05:58:15 UTC",
+    "processed_at": "2026-12-19 05:58:15 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=data+analyst&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/I9cS19dYpXVROxnOqI0-9kD9fiUuX4eCyzEBwhfkKWo/6b261cf707810648a200f4fb.html",
+    "prettify_html_file": "https://serpapi.com/searches/I9cS19dYpXVROxnOqI0-9kD9fiUuX4eCyzEBwhfkKWo/6b261cf707810648a200f4fb.prettify",
+    "total_time_taken": 0.9
+  },
+  "search_parameters": {
+    "q": "data analyst",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my",
+    "next_page_token": "eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxZV2hRTkRWM1lVVnZSbWhVZUdSWlRVaGlia2gwWDNndGRDMTNTSFZDV2xoYU9VSmlPRk5IVm5jeFFrUlJkRlZtTmpSbVptdE5jblpzYmpOc1VuRk1SMDUwZW1wR1VWOTNSRE4yTW1OV1NsQTFRMEZxZFdkdFpITjBVREZzYkZaVWVHMW9VSEJoWkRoWllrcFNhbFZxWlhFMlZscHVRbWRNYUdaS04yMUJhekJ5T0ZKb1J6UkVTbXRrYVRVMWNIVm9YMEV4WkhsSWRUWlVXUzF6VlZVd1VXeHhhbmRKVVhwd1VrcG1hMHAxVlY5VVVtTkxRV3RLT0haVk1rZDZibFJJVERCeWVFVkJXVXBJYWxSZmFEZE1VSFZhWW5oNmEzUjFORFp1TkhsVGJVUkxZbXhRYVc0eFdIUjZaVkIxUm5keFlVTmtOSEpJWVhkNGRHNXNTMFl5ZWpSUFpubzNSM2d6VlU5RlJYRllaMWhSYkdOclJscFNOalZ3VUhBd2IxRmpOM0ZFT0dKTGFYVnFZbVF4VERKYWN6Z1NGemxDZDIxaE5USkJTbkpEZURWT2IxQTRYM1ZqZDBGckdpSkJTRTR3UlRkR1VHRlNjamc0YUMxU2VEWTNObFpGTWpWS1JtZG1MVmhWYVhCQiIsImZjdiI6IjMifQ=="
+  },
+  "jobs_results": [
+    {
+      "title": "Senior Data Analyst (1-year contract)",
+      "company_name": "Digitas",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Digitas",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=4tRJDTWMcrNGBncvAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKsQrCQAyAYVx9BKeMKrZVwaW6CKKgbrqX9IztyfVSkhTaJ_P11NHlHz7-8Xs03t0oehY4oCHsI4ZBDaarZCAUcBxN0NkMEjhzCfpFVwNHODFXgSbb2qzVPMtUQ1qpoXmXOm4yjlRyn7241F8KrVGoDWhUrDfLPm1jNc8PvvKGCj7CpcOAcO2atpMFHOlBggHuJOKNZQB-_i0fdqUJ-LoAAAA&shmds=v1_Ac3VAoyFegXh8JxKKFRfYXJBTypa1la4KfW8lA0kIor35iNsbQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=4tRJDTWMcrNGBncvAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAAtCAMAAADMQ1gEAAAAY1BMVEX___8AAADr6-u2trZ8fHzl5eX7-_vw8PDe3t6zs7P19fVbW1vMzMwtLS2tra1YWFilpaXU1NSUlJQfHx-cnJyFhYXBwcEODg6Li4tAQEAyMjJPT09xcXFjY2NJSUlpaWkXFxfcq23qAAAB3ElEQVRIieWV65KbMAyFfWwMBnMNhoRLYN__KSuZkCWddsD9udVMBCh8sX10iRA_zeZ_5FYTzkxKiDp4Qd0VgG4QB3I57C3TEmXognDsZdGqMM7sW3TIg8C0IJdEz9EGgnPHHnPaBR7y3rOfXBhFm0TGF7eEgin8JUcI1LibKyJ_G-NyvTVqwWCr6iXlOl7DzB1ok0Mghr60HDqB_iOEYaqm_i_vf7_1oI_8CN2ce_wW-tOCDPvTSe99SkTani1YD-SeXs8VGAc8fbh6nIEl12fJOhqYvCznbSk0Z6AGCVpxx49bGlHzL10oAiihGFavnuqp8HqcaiosyZdxrRT7qYZVxBe6qmTZJ4LcrqM-P9_buLyzd4l2p6l4m4dstD8GDKuhY1X2oejF-n9tuaPlhD9JlDgCsHD-pKB_DjJOf-Hf6ylgjw02rqWDpSKlFIxtqlS-gb2K0Kf0Zs1tSiFnmnU4gEXN3SAZbFh7qTeQU8HfZ6j4KcFyUx-pYTChrBOYc_qiYQe3GTkXovLjNY0WdMetukxabFuFNTKaPkAD0ATrhbZUtt2xxViEO21voUY0X9_ivDrxq2ryJqKtdLtWuxlj_AjUXrFESjpI7O8z8rH2xSdp_MTm0qj8IfYLSaoR4trVJ68AAAAASUVORK5CYII.png",
+      "extensions": [
+        "Contractor"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Contractor"
+      },
+      "source_link": "https://www.digitas.com/en-my/careers/153823-0-senior-data-analyst-1-year-contract",
+      "job_title": "Senior Data Analyst (1-year contract)",
+      "description": "What you will do:\nWe are seeking a skilled Senior Data Intelligence Analyst to join our team. The ideal candidate should have solid data literacy, project management, and communication skills. This exciting role will be a key member of a motivated and high-profile team working on cutting-edge solutions. The candidate should possess strong data processing skills and technical capability. Additionally, the role will eventually manage projects/Deliverables for major multinational clients around the world, for which a knowledge of the digital media industry is an advantage. The candidate should also be comfortable with working with both internal and external stakeholders, including the ability to liaise and present to non-technical stakeholders.",
+      "apply_options": [
+        {
+          "title": "Digitas",
+          "link": "https://www.digitas.com/en-my/careers/153823-0-senior-data-analyst-1-year-contract?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Publicis Groupe Holdings B.V Careers",
+          "link": "https://careers.publicisgroupe.com/jobs/153805?lang=en-us&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-analyst-1-year-contract-at-publicis-groupe-malaysia-4476581650?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-analyst-1-year-contract--kuala-lumpur--ee5108e36dc4a84a7753b7dabb28cdd11?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "VetJobs",
+          "link": "https://jobs.vetjobs.org/kuala-lumpur-mys/data-analyst-1-year-contract/39C5A19392E345F6BAF731F032B1D915/job/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/2491836394020798464?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Real Analyst Jobs",
+          "link": "https://realanalystjobs.com/job/senior-data-analyst-1-year-contract-publicis-groupe-b7686511?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kuala Lumpur Jobs Expertini",
+          "link": "https://kualalumpur.my.expertini.com/job/data-analyst-1-year-contract-kuala-lumpur-publicis-groupe-malaysia-386-5078055/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBBbmFseXN0ICgxLXllYXIgY29udHJhY3QpIiwiY29tcGFueV9uYW1lIjoiRGlnaXRhcyIsImh0aWRvY2lkIjoiNHRSSkRUV01jck5HQm5jdkFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsV1VGc01VTk1aRTVQTlRaNmRVUXhTUzAwV2s1UVdtMTRiMXBaWVMxMVprZFdlVmhwY204M05YZFdNRE0zVkVGR01EUXlkazF1ZGxFeFVrOWZjazE2TUMxalRsQjBhek5UWlZoWFZVNU9WbUZKY3pkelNWODBSSEoyWmxCTWEwTkpWV1ZvWW5FNU5WSm1aV0ZNTWpsMFNGZHhMVmQwVFZabmNYRXpjSGhqZVVwNWVHSnpXRXdTRnpsNGQyMWhPRVJpU1hSWFpUQlFSVkF6T0dKaGNWRjNHaUpCU0U0d1JUZEdXRTVrUVVGSUxUQnlUVGhGVFhoRFdXZEhSMmRpT1UwNGRYaEIiLCJmY3YiOiIzIiwiZmNfaWQiOiI0dFJKRFRXTWNyTkdCbmN2QUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Sr Data Analyst (Process Excellence)",
+      "company_name": "Advanced Energy Industries, Inc",
+      "location": "Malaysia",
+      "via": "Advanced Energy Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=Znuaj3hW7bDPoaQAAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXMTQrCMBBAYdz2CK5m6W8jghu7KlhEQRA8QJmmQxqJMyUTpT2R17RuHt_qZd9ZVjwinDAhlIxh1ASLexRLqlANlkIgtrSELVylASWMtgNhOIu4QPOiS6nXozGqIXeaMHmbW3kZYWpkME9p9J9aO4zUB0xU7w-7Ie_ZrdZl-8Hp3kLFFN0IF27fmqIn3Uy24BluGHBUjz9FrtsiqgAAAA&shmds=v1_Ac3VAoz6NXzvsTG9Y5o4CtrnxPrSFfKA0tBJCtuf3X1ygkNAPg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=Znuaj3hW7bDPoaQAAAAAAA%3D%3D",
+      "extensions": [
+        "14 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "14 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://jobs.advanced-energy.com/job/Penang-Science-Park-Sr-Data-Analyst-%28Process-Excellence%29-07-14100/1448428700/",
+      "job_title": "Sr Data Analyst (Process Excellence)",
+      "description": "POSITION:    The Sr Data Analyst (Process Excellence) will work on the implementation of Next Gen procurement systems, including Oracle, SAP ECC and Ariba integrations, ensuring seamless data flow and user adoption across sites. Act as the transformation program manager, collabrate with consultants, IT, Finance, and regional procurement teams to deliver on key milestones and ensure change management readiness. Support capability building by developing training materials and SOPs for new tools and processes.   ESSENTIAL RESPONSIBILITIES:    Work on end-to-end ERP migration project, ensuring timely delivery and alignment with business goals Monitor project milestones, risks and dependencies. Escalate issues as needed. Drive standardization and optimization of business process across departments. Ensure compliance with internal control, governance frameworks and industry best practices. Coduct post-implementation reviews and embed continuous improvement. Support change management initiatives to ensure ERP adoption. Develop training materials and lead knowledge transfer sessions to end users. Collatborate with consultant, IT, operations, finance and compliance team to define and validate:To-Be” process. Support / responsible for global AE manufacturing factories, design and global service centers Other duties as assigned.   WORK ENVIRONMENT:    Works in a standard office environment uses general office equipment (telephone, PC, copier, etc.) Travel may be required.    SKILLS:           Proven or demonstrated performance developing strategic supplier relationships. Proactive problem solver with strong planning orientation. Excellent working knowledge of purchasing and electronic manufacturing processes. Capability to respond quickly, decisively, assertively and professionally to changing requirements People management skills and ability to train, mentor and develop a team of buyers Ability to work on multiple projects simultaneously Proficient with SAP or Ariba Excellent PC skills including Excel, Word, MS Standard Office    EXPERIENCE: Essential:    5+ years of experience in ERP implementation, process improvement or business transformation. Strong knowledge of ERP platforms including SAP S4 HANA and Ariba is a significant plus. Experience in process mapping, documentation and governance. Willingness to take need-based calls in the US time zone. Experience in supply chain management in an electronics manufacturing environment.    EDUCATION: Essential: Bachelor’s degree in Information Technology, Engineering or related fields.",
+      "apply_options": [
+        {
+          "title": "Advanced Energy Careers",
+          "link": "https://jobs.advanced-energy.com/job/Penang-Science-Park-Sr-Data-Analyst-%28Process-Excellence%29-07-14100/1448428700/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/sr-data-analyst-process-excellence-at-advanced-energy-4486992043?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/sr-data-analyst-process-excellence-advanced-energy-malaysia--ss-my-in95ci?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Real Analyst Jobs",
+          "link": "https://realanalystjobs.com/job/sr-data-analyst-process-excellence-advanced-energy-dc95321d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Malaysia Jobs Expertini",
+          "link": "https://my.expertini.com/job/sr-data-analyst-process-excellence-penang-science-park-advanced-energy-12d49885741d4456a9cdec2daf8e6c63105/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "TuNuevoTrabajo.net",
+          "link": "https://tunuevotrabajo.net/my/sr-data-analyst-powerapps-developer-e7d66578?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTciBEYXRhIEFuYWx5c3QgKFByb2Nlc3MgRXhjZWxsZW5jZSkiLCJjb21wYW55X25hbWUiOiJBZHZhbmNlZCBFbmVyZ3kgSW5kdXN0cmllcywgSW5jIiwiaHRpZG9jaWQiOiJabnVhajNoVzdiRFBvYVFBQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXakUwUmpoSE1UZENPVE41Y0RkdGNrZE5la042UTNkdE1rbFRVbkV0ZDIxTFVFeE9SakZhUmxkcWNuQlRSRzlPV1V4SVVtSkNRemw1V21ob05uVmtVV2ROTmkweFlrbFllWEJoVUhSeU0xZHhjVE10TUVSbFJHbG9SMEoyUTBkTlJXdHZjRjkyZGkwMVZEUkpkSGt5TmxKbmFrRlpVbXBMVTJ4R2F6QkRjemh3TkRWM2VUVVNGemw0ZDIxaE9FUmlTWFJYWlRCUVJWQXpPR0poY1ZGM0dpSkJTRTR3UlRkSWFIWktORGRZUldnM2FGVjRYM1ZyVEdkWFQyYzFSa3N5VUZCMyIsImZjdiI6IjMiLCJmY19pZCI6IlpudWFqM2hXN2JEUG9hUUFBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Business Data Analyst",
+      "company_name": "Penta Consultancy",
+      "location": "Puchong, Selangor",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=S14S03SdWYKfu3NaAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXNOwrCQBAAUGxzBKupLCRmRbDRyg8IVgEPEGaXYXfDOhMyE0jO4YXV5rWv-qyq-jppZlKFOxrChbEsarCDp3hQwjEkEIaHSCy0PiezQU_OqZYmqqHl0AR5O2HyMrtevP7pNOFIQ0Gj7nDcz83AcbtpiX_FTVinYshhgczQTiEJxxpeVJCjjF_AMgjwlgAAAA&shmds=v1_Ac3VAozMw9blyRoyGgxW_f5UUFmAPnt3WMfowjqX9nEbHKVuTw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=S14S03SdWYKfu3NaAAAAAA%3D%3D",
+      "extensions": [
+        "6 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "6 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/5466376859322878064",
+      "job_title": "Business Data Analyst",
+      "description": "Support Marketing and Operations teams by providing forecasts derived from in-depth analysis of customer, market, and internal company data. \n Collect, analyze, and interpret large and complex datasets, transforming raw data into meaningful insights and actionable business intelligence. \n Partner with key stakeholders to gather and validate market intelligence, including customer behavior, competitor trends, and operational flow data. \n Collaborate closely with cross-functional team members to deliver effective and scalable data solutions that meet business needs. \n Design and develop data visualization dashboards and reports to support informed, data-driven decision-making. \n Apply statistical and analytical techniques to identify patterns, trends, and correlations within datasets for diagnostic and predictive analysis. \n Actively participate in continuous improvement initiatives to enhance data quality, analytical processes, and overall business performance. \n Identify data inconsistencies or errors and perform necessary corrections to ensure data accuracy and reliability. \n Perform additional tasks and responsibilities as assigned by the Manager.  Job Requirements: \n\n Minimum of 2 years relevant working experience in data analysis or a related field.  Bachelors degree or higher in Mathematics, Statistics, Business, or a related discipline. \n Hands-on experience with data visualization and analytics tools such as SPSS, SAS, Power BI, Tableau, or similar platforms. \n Working knowledge of programming languages and data tools such as SQL, R, and Python. \n Strong willingness and ability to learn new technologies and analytical methodologies. \n Analytical and critical thinking mindset with a strong passion for problem-solving. \n Self-motivated individual capable of working independently with minimal supervision.  Experience in business metrics analysis and performance measurement. \n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/5466376859322878064?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4073-9454b9398cfe49d18ecd26e4b2bfa870?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Malaysia Jobs Expertini",
+          "link": "https://my.expertini.com/job/business-data-analyst-puchong-agensi-pekerjaan-penta-consultancy-sdn-bhd-386-5019640/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJCdXNpbmVzcyBEYXRhIEFuYWx5c3QiLCJjb21wYW55X25hbWUiOiJQZW50YSBDb25zdWx0YW5jeSIsImh0aWRvY2lkIjoiUzE0UzAzU2RXWUtmdTNOYUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWWtaM1lVOVZhbWQ2Y0ZGM2IyVXhYM1JYVFhOMGNVSlZTakppYzJGV1pETlNaakZYY1ZReFZVMXllVjlYVDAxU1UycE1UMUU0TjAxMlp6UnVSbXRsVFhsR1RVUnZWRVpNWlhGRWNGOXFWMXBxU25wcVZsTjFkVWxoTlVGSE0zWlFaa1JMZG5GR2IwZGlOMkZNTUZGQ1VEWkJTSGhXU0ZvMVJHcE1URlJGU2xJeGRXc3RlRmNTRnpsNGQyMWhPRVJpU1hSWFpUQlFSVkF6T0dKaGNWRjNHaUpCU0U0d1JUZEhUMGxrVlRKRGVUWjNiR1ZDWlc1RlgzcFJPRkJMUVdoVWVrNUIiLCJmY3YiOiIzIiwiZmNfaWQiOiJTMTRTMDNTZFdZS2Z1M05hQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Intern, Commercial Data Analyst",
+      "company_name": "Teleport",
+      "location": "Anywhere",
+      "via": "Workable Jobs",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=y7IKkZyL8KNifUDoAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XOPQ7CMAxAYbH2CEyeUWkQEgx0QiAQP2P3yi2mDUriyHGl9lqcEBhZ3vQNL3vPsu0lKEnI4cDek7QWHRxREfYB3ZQUlnDlBhKhtD1wgDNz52he9qox7YxJyRVdUlTbFi17w4EaHs2Lm_RLnXoUig6V6vVmNRYxdIuyIkeRRcEGuA3oEO6Dj4PkcKIHyfehIhGrLBPw8498ADg0gBi1AAAA&shmds=v1_Ac3VAox_kUGw1YdPwY7Jus16yfYtYGexuD2cO7Ntzsrd8IJwmQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=y7IKkZyL8KNifUDoAAAAAA%3D%3D",
+      "extensions": [
+        "19 days ago",
+        "Work from home",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "19 days ago",
+        "work_from_home": true,
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://apply.workable.com/teleport-careers/j/BE25A731E1/",
+      "job_title": "Intern, Commercial Data Analyst",
+      "description": "ABOUT US\n\nAs Southeast Asia’s #1 integrated logistics provider, Teleport is all about making logistics fast, affordable and reliable. \n\nOur mission? To move things across Southeast Asia better than anyone else. We’re focused on making next-day delivery a reality for all.\n\n#TeamTeleport is guided by our values: Move with urgency — because time is crucial; Aim to pioneer — constantly innovating to stay ahead; Do it with intent — delivering with purpose and precision; and Keep it real — maintaining authenticity and transparency in all we do.\n\nLearn more about Teleport here: https://www.teleport.it/ \n\n\n\nKey Responsibilities :\n\nData Consolidation and Simplification :- Collect, clean, and consolidate raw data from various sources or improvise it.\n\n- Transform complex data sets into clear, understandable formats that can be easily interpreted by the team.\n\nData Analysis and Insight Generation :- Analyze data to identify trends, patterns, and anomalies.\n\n- Provide actionable insights and recommendations based on data analysis to support business improvement and decision-making.\n\nData Presentation :- Develop and deliver presentations that communicate complex data and findings in a simplified and visually engaging manner.\n\n- Utilize Google Sheets, Google Slides, and Google Docs to create clear and professional reports and presentations.\n\nQualifications:\n\nAnalytical Skills : Strong numerical and analytical abilities with a keen eye for detail.Data Interpretation : Ability to interpret complex data and present it in a user-friendly format.Technical Proficiency : Proficiency in Google Workspace (Google Sheets, Google Slides, Google Docs) is preferred.Communication : Excellent written and verbal communication skills, with the ability to present data-driven insights effectively.Problem-Solving : Strong problem-solving skills and the ability to think critically about data and its implications for the business.Team Player : Collaborative mindset with a willingness to contribute to team efforts and learn from others.\n\nPreferred Qualifications:\n\nPursuing or completed a degree in Data Science, Statistics, Mathematics, Economics, Business, or a related field.Previous experience or coursework in data analysis or data visualization is a plus.\n\n\n\nAt Teleport, we’re all about creating a diverse and inclusive team where everyone feels valued. We believe that different perspectives make us stronger and help us do logistics better across Southeast Asia. We welcome people from all walks of life and celebrate what makes each of us unique. If you’re passionate about making a difference, we’d love to hear from you!\n\nGain practical experience and exposure to real-world data analysis challenges.Opportunity to work with a dynamic and innovative team.Networking opportunities and potential for future employment.\n\nWork-Life at #TeamTeleport\n\nUnlimited training -You will have access to a wide range of learning resources including Notion!\n\nDitch the Suit & Tie - Be comfortable as you are, express your inner Fashionista… as long as it's not a birthday suit!\n\nGrowth opportunities - We embrace and take on opportunities to learn and grow at Teleport as we reimagine the way we do things. Yes, we meet the challenge head on as a team, and we celebrate together with you when you succeed and reap the rewards when the hard work pays off!",
+      "apply_options": [
+        {
+          "title": "Workable Jobs",
+          "link": "https://apply.workable.com/teleport-careers/j/BE25A731E1/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "OpenTalent",
+          "link": "https://www.opentalent.in/jobs/intern-commercial-data-analyst-teleport-ekt281?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/8643067939508977664?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJJbnRlcm4sIENvbW1lcmNpYWwgRGF0YSBBbmFseXN0IiwiY29tcGFueV9uYW1lIjoiVGVsZXBvcnQiLCJodGlkb2NpZCI6Ink3SUtrWnlMOEtOaWZVRG9BQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFltODFTRnAwVWpCWE1qQkdOSFZOY2pKVVZVcGZVeTFVWW05UWFqbDFPVzlTWm5wcWNsZFFOREZsU0Y5TlowY3pVQzFqTW1aNE5HWm1iVzk1WkhaRlpsTllRMDR5YzJsaFV6Sm9kV2hxVmxCM2FYRXpkblZMYVZscE1VTmxXbFJQVVdjd2FIUkZkRVZwVG1wNWVrZE5VM1J5VEY5dFQzcHhWa2RGVjNJMWNVeHVaM0psWjFZU0Z6bDRkMjFoT0VSaVNYUlhaVEJRUlZBek9HSmhjVkYzR2lKQlNFNHdSVGRJUlRjd1EzQkZMWGs1YVRVd1ZrZHhaMVZsVWpjd1ZHNVRibEpSIiwiZmN2IjoiMyIsImZjX2lkIjoieTdJS2taeUw4S05pZlVEb0FBQUFBQT09In0="
+    },
+    {
+      "title": "Supply Chain Data Analyst",
+      "company_name": "Randstad Malaysia",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Randstad Malaysia",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=Umh6Xa3VLHhCvqgJAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WNvQrCMBRGce0jON1ZtCmCi05iUfBnUfdy217bSJobchNoHsz3s44uHxw4hy_7zLLiEZ0zCQ49agslBoS9RZMkwArOXIMQ-qYHtnBi7gzNd30ITrZKiZi8k4BBN3nDg2JLNY_qzbX8ppIePTmDgar1phhzZ7tFeUfbTk0LNzSYRCNMt5c4AVzj4KJfwpFa8mjgSd7rwD4Bv_6UL_k2wPK4AAAA&shmds=v1_Ac3VAoyuPWisVP_2Azkxe24Q7Ca54k2NIc1OtL5FcBg6Mp0vig&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=Umh6Xa3VLHhCvqgJAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAY1BMVEUgddn___8Aa9cbc9nz9vzu9PwNcNgAbtjH1vM_hd0Aada5zvCPsukAZ9aStOmLsOjY5PcAZNUAYNVwnuPM2vQue9syftulwe2-0vFRi97m7vp3o-RZkuCvyO-euupomOGBqud6eZL2AAAB8UlEQVRIie2W23KjMAyGLR8kwGDMOZx5_6esSJsGk20z7dXObv4ZRmDxGWEZCSFe-uuE8iB84lf3cVXV0V25PHMyP7jr6k5iCkfZJOQSG7jTe0iYwzfkiYP8azAgz1wApvAl-cAdQ1VNfFTl7-TO-SpwN8dlDYRZfSN3rs4w9D-m63Oe9iPaa5ztN3eeJTUDHVHHRj-k9RloiMzvQMRfgr9-4gv8J0CNqH8K0oWLkkW0XMQu9ANQEJdB-jT_n55WEtX-cbhpnpENrNdbVJDIxLiwK3HV-yh870apHdyLZeXltYC-jyYmPYKIk6A-lkIh9S0bvkBYk7gX5HSmENmplIz78ghiOhhwoGEg642GOWl5s3mYLgDRwNtunnYnogc96LBbLVkclwlsM6zFCMIPMotghKkQ0ukC-7ZEGDtoCndqOomQ1TzrZR4yoWCCnFQMKwyT5FATJUd2Om-lSIL-mJqMIpidWaznVs3ghryqU1tzJ2BQeuicdsNMotAnUMBYlDewNzaTFS9O6QCdLnmOotTLZSioDULlSUkPWwS3J-bQpRoqu3mTVLCM4Lcauh6izQT9ce34lS7ejeu2p9fGcvNR38Wzt60i55c48ulWybX2VT4d-yPthyTkhPElKf5BIUX7kNq_yv0MkbeIvJqXXhJvOGwdGLi_5QEAAAAASUVORK5CYII.png",
+      "extensions": [
+        "12 days ago",
+        "Contractor"
+      ],
+      "detected_extensions": {
+        "posted_at": "12 days ago",
+        "schedule_type": "Contractor"
+      },
+      "source_link": "https://www.randstad.com.my/jobs/supply-chain-data-analyst_kuala-lumpur_47870837/",
+      "job_title": "Supply Chain Data Analyst",
+      "description": "about the company\nManufacturing - electronics\n \n about the job\n\nSupporting the taskforce team in stabilizing supply chains in the electronics area by collecting data, performing basic analyses and preparing decision-making inputs.Data preparation (e.g. SAP, Excel), maintaining tracking lists, supporting reporting, follow-ups on agreed actions & coordination with internal & external stakeholdersThe focus is on reliable execution, fast onboarding, and providing flexible capacity for data-driven and coordination tasks within the taskforce.\nexperience\n\n2 years\n\n\nskills\n\nSAP\n\n\nqualifications\n\nBachelor's Degree in related field\n\n\neducation\n\nBachelor Degree",
+      "apply_options": [
+        {
+          "title": "Randstad Malaysia",
+          "link": "https://www.randstad.com.my/jobs/supply-chain-data-analyst_kuala-lumpur_47870837/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Randstad",
+          "link": "https://www.randstad.com/jobs/supply-chain-data-analyst_kuala-lumpur_47870837/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/supply-chain-data-analyst--kuala-lumpur--ea04c3dfa9bffafd7d0fb24a0817e3f16?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/supply-chain-data-analyst-resmed-malaysia-sdn-bhd-kuala-lumpur--techmap_my_55039874408?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Kuala Lumpur Jobs Expertini",
+          "link": "https://kualalumpur.my.expertini.com/job/supply-chain-data-analyst-kuala-lumpur-nxp-semiconductors-386-5113021/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-5053-b8eb1ff06bb2800c8cbee1620c6f5e7a?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Recruit.net",
+          "link": "https://www.recruit.net/job/supply-chain-data-analyst-jobs/AD296F559C3DFFD5?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTdXBwbHkgQ2hhaW4gRGF0YSBBbmFseXN0IiwiY29tcGFueV9uYW1lIjoiUmFuZHN0YWQgTWFsYXlzaWEiLCJodGlkb2NpZCI6IlVtaDZYYTNWTEhoQ3ZxZ0pBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXN3QkNvd0JRVVJFWWxkbFdsRTJOVzlNVmtwRVFYTlZSek00TVdFM05DMDVVRGt5VDNOaWRtaEhUVkI0TVhkcVVEZ3hiRUp5UnpOdmNHZExNSEJPWVdVNU1FVnRVblpKTm5ST1NYTTJMWFpaVTB0aE9XczBaVWhLTVVKVVNsVlRZVlJuVEhKVk1YZGFaa1JJTkU1d1ZsTnpObGxOVDNGVVFuUXhiWFJmT0ZSM1pGWktUMU5qTW5CNFdteFJMWFEwUW5FU0Z6bDRkMjFoT0VSaVNYUlhaVEJRUlZBek9HSmhjVkYzR2lKQlNFNHdSVGRGT0RWdWFYWTNWUzFCV2sxV1dWSk1lbUZNYzFSUWMwbDFSMDkzIiwiZmN2IjoiMyIsImZjX2lkIjoiVW1oNlhhM1ZMSGhDdnFnSkFBQUFBQT09In0="
+    },
+    {
+      "title": "Data Analyst – Client Intelligence",
+      "company_name": "Royal Bank of Canada",
+      "location": "Putrajaya",
+      "via": "RBC-Careers",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=qi3xgK8M1dDPqJuiAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXEMQrCQBAAQGzzBKu1FcyJYGMqjSBaiR8Im3O9XFx3Q26FpPMP1n7Ol4hTTPaZZMUeDWEryGMy-L7eUHIkMTiKEXMMJJ5gASetIRH2vgEVOKgGpmnRmHVp41xKnIdkaNHnXh9OhWodXKt1-lelBnvqGI2q1Xo55J2E-eyiIzLsUO6gNyhR8IoQBc5P67HFEX8cMm38oAAAAA&shmds=v1_Ac3VAoxoUV1bcm1i7x9eP1cwO19LYa8jGVDOx9Cm7CvoOfx5pA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=qi3xgK8M1dDPqJuiAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b261cf707810648a200f4fb/images/waPGWgeL50aBkCa4Sp97z3plNy-ujSIilV9fNVIZ3bQ.png",
+      "extensions": [
+        "2 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "2 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183793EXTERNALENCA/Data-Analyst-Client-Intelligence",
+      "job_title": "Data Analyst – Client Intelligence",
+      "description": "Job Description\n\nEnsure client hierarchy data integrity by identifying and remediating issues that impact revenue reporting. Leverage CRM platforms such as Salesforce to manage client records, account hierarchies, and entity mappings. Analyze and cleanse datasets to produce actionable insights that inform client strategy and business decisions. Establish and maintain data quality controls and process governance frameworks to ensure consistency and accountability across remediation workflows.\n\n\n\n\n\nJob Skills\n\nAdaptability, Critical Thinking, Data Entry, Data Structures, Detail-Oriented, Personal Development, Personal Initiative, Teamwork\n\n\n\nAdditional Job Details\n\nAddress:\n\nPERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ONE:PUTRAJAYACity:\n\nPutrajayaCountry:\n\nMalaysiaWork hours/week:\n\n40Employment Type:\n\nFull timePlatform:\n\nCAPITAL MARKETSJob Type:\n\nRegularPay Type:\n\nSalariedPosted Date:\n\n2026-12-08Application Deadline:\n\n2027-02-28Note: Applications will be accepted until 11:59 PM on the day prior to the application deadline date above\n\n\n\n\n\nOur Employment Opportunities\n\n\n\nAt RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.\n\n\n\n\n\nJoin our Talent Community\n\nStay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.\n\nExpand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com.\n\n\n\nRBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail.",
+      "apply_options": [
+        {
+          "title": "RBC-Careers",
+          "link": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183793EXTERNALENCA/Data-Analyst-Client-Intelligence?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/view?id=603321434467278777&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/3182423450031489024?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-analyst-client-intelligence-royal-bank-of-canada-putrajaya--techmap_my_9bf2e9bc-d1b8-b318-bc62-52e833625a00?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Recruit.net",
+          "link": "https://www.recruit.net/job/data-analyst-client-intelligence-jobs/90C56BD8E69EC64B?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Notify",
+          "link": "https://notify.careers/postings/ab8a56e4-b5c8-480b-aa6f-d8c46b900a59?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobProMax",
+          "link": "https://jobpromax.com/jobs/data_analyst_client_intelligence_341761?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "RevOps Careers",
+          "link": "https://revopscareers.com/job/rbc-data-analyst-client-intelligence-putrajaya-malaysia-2/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3Qg4oCTIENsaWVudCBJbnRlbGxpZ2VuY2UiLCJjb21wYW55X25hbWUiOiJSb3lhbCBCYW5rIG9mIENhbmFkYSIsImh0aWRvY2lkIjoicWkzeGdLOE0xZERQcUp1aUFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsV2tkU2RFd3RRM1UzVW5aSFMwMXVOME4wUmtVdFpUSkxaVWxZUlUxMVpVSjRORTV0WkhSb09VdHRSSHB3WkdadVRGSkhTMEpXZFdsU1dIQjBkVGd5WkRNdGJGUnhPRWszYkV4RWExODFiRkZUZWpkcVdGUlVkM3BYTlRkSU5FZzRaVUpQVmpCMlNXdHZjRGxPWDJ4R1JtNU5OVTlyWDBjeWNVMDRORUZLYmtSMFJFNDNaVEVTRnpsNGQyMWhPRVJpU1hSWFpUQlFSVkF6T0dKaGNWRjNHaUpCU0U0d1JUZEZSMWhCYmxSV1JtRjVZakJKVDBWWmRuVjNRWGN5ZVV0WVJTMTMiLCJmY3YiOiIzIiwiZmNfaWQiOiJxaTN4Z0s4TTFkRFBxSnVpQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company_name": "Michael Page",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Michael Page",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=O5Ht7uvoS4kX-T9pAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKvQrCMBAAYFz7CE43F21EcNFBBFHwBwTdy7WeSSTNhbsU2lfyKcXR5Zu-4jMpyjtFzwJ7zAi7iGHUDHM4cQNKKK0DjnBktoGmG5dz0rUxqqGymjH7tmq5Mxyp4cG8udEftToUSgEz1cvVYqhStOX26luHFOCGlsBHOPcYEC59l3qZwYGeJBjgQSI-s4zAr7_yBV1GA3mtAAAA&shmds=v1_Ac3VAoxnsGgsVOoawfvT5cY9YDKbsNUoSMXA2Sx1LvhZFoVWzQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=O5Ht7uvoS4kX-T9pAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b261cf707810648a200f4fb/images/5o2HnNiUCTkl_JBEX8VgUImgCO93GtaxokhUcVqpudQ.jpg",
+      "extensions": [
+        "RM 180K–RM 216K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "salary": "RM 180K–RM 216K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.michaelpage.com.my/job-detail/senior-data-analyst/ref/jn-022026-6940382",
+      "job_title": "Senior Data Analyst",
+      "description": "Operate in a rapidly growing global organization with an international footprintUtilize advanced analytics to support and accelerate business growth at globally \nAbout Our Client\n\n The employer is a well-established large organization in the Retail industry, recognized for its commitment to innovation and customer satisfaction. The company operates in Kuala Lumpur and offers a professional environment with opportunities for career advancement. \n\n\nJob Description\n\n \n\nAnalyze large datasets to identify trends and provide actionable insights for business strategies.Develop and maintain technical dashboards and reports to support decision-making processes.Collaborate with cross-functional teams to understand business needs and translate them into data solutions.Ensure data accuracy and integrity through effective data governance practices.Monitor key performance metrics and provide regular updates to stakeholders.Support the implementation of advanced analytics tools and methodologies.Provide technical expertise in data extraction, transformation, and visualization processes.Identify opportunities for process improvement and recommend innovative solutions. \nThe Successful Applicant\n\n A successful Senior Data Analyst should have:\n\nA degree in Computer Science, Data Analytics, or a related field.Proficiency in data visualization tools such as Tableau or Power BI.Strong technical skills in SQL, Python, or other programming languages.Experience working with large datasets in a Retail or similar industry.Excellent analytical and problem-solving abilities.Strong communication skills to present data-driven insights effectively.A proactive approach to identifying and addressing business challenges \nWhat's on Offer\n\n \n\nCompetitive salary starting at MYR 216000 annually.Additional benefits including a performance bonus.Opportunities for professional development and career growth.A collaborative and supportive work environment in Kuala Lumpur.Engagement in innovative projects within the Retail industry.\n\nIf you are passionate about analytics and looking to make an impact as a Senior Data Analyst, we encourage you to apply today.",
+      "apply_options": [
+        {
+          "title": "Michael Page",
+          "link": "https://www.michaelpage.com.my/job-detail/senior-data-analyst/ref/jn-022026-6940382?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Maukerja",
+          "link": "https://www.maukerja.my/job/FIIMzVLbZG-senior-data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-data-analyst-new-abu-dhabi-uae-kuala-lumpur-malaysia--kuala-lumpur--ebc58e81fdf1f0b8615be1daee3a42cb4?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Built In",
+          "link": "https://builtin.com/job/senior-data-analyst/13765615?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/NielsenIQ/744000167819050-senior-data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Simplify",
+          "link": "https://simplify.jobs/p/56babcb7-de79-4687-996d-f1b7ef868509/Senior-Data-Analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/view?id=650778436197295830&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Startup Jobs",
+          "link": "https://startup.jobs/senior-data-analyst-nielseniq-11088352?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBBbmFseXN0IiwiY29tcGFueV9uYW1lIjoiTWljaGFlbCBQYWdlIiwiaHRpZG9jaWQiOiJPNUh0N3V2b1M0a1gtVDlwQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxZVmhzTXpCNFJFNVlWbXN6YkhkTFREbFBVazh6YTAxTFJHMVhRVkpuT0Voa2NGTm1VekpNV0RZM2VtRnNSVkY1WlZsc2FrVktOVFpaTmtGRFVHVXpiR3RoVVVOUGFVZE9aSFo1YkRZNWRWcHFjRzVMWTJadlZWaDZaVmhVVkdaNlgybGZabW8wVEVadFFURXlXblZ1VTJoRk1YUkViWEJ0Y0Rkc2R6QkxVWEoyYWtOdlREWVNGemw0ZDIxaE9FUmlTWFJYWlRCUVJWQXpPR0poY1ZGM0dpSkJTRTR3UlRkRlNYbHBlbFJmZUdaTWVrTkxRVzV0ZVVJemNVeHROSGhaYUhabiIsImZjdiI6IjMiLCJmY19pZCI6Ik81SHQ3dXZvUzRrWC1UOXBBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Data Analyst (Quick Commerce & Partnerships)",
+      "company_name": "Delivery Hero",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur (+1 other)",
+      "via": "Talent.com",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=upk3_6dpSaA5pkqcAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XKsa4BURAA0LzWJ6imEoRdkWhoCEFQkLxeZq-xe7l752ZmVvi_92EoX3Oq0_r7aS1XaAiLiOGlBt1T490dllzXJI6gA0cUiyRa-aQ9GMKOC1BCcRVwhA1zGag9q8ySTvNcNWSlGpp3meM650gFP_MbF_rlrBUKpYBG5_Fk9MxSLPvzFQX_IHnBloTBR9g3GBAOTZ0aGcCaLiQY4JdEvPHn8fVfeQOJd4XNxwAAAA&shmds=v1_Ac3VAoxsJsSFk-mX1C0ywWJMwtwdt-0qwAZsVzP9he1D8PBkFg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=upk3_6dpSaA5pkqcAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N__AABEIADgAOAMBIgACEQEDEQH_xAAZAAEAAwEBAAAAAAAAAAAAAAAAAwQFBgf_xAA0EAABAwIEAAkNAQAAAAAAAAABAAIDBBEFEhMhBhQxNlFxcoKyFiI0QVVjgZOhorHB0RX_xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQC_8QAGhEBAQEAAwEAAAAAAAAAAAAAAAERAxIhAv_aAAwDAQACEQMRAD8A9xREQES6yq_H6Gjqo6UyatQ97Wace-Uk236PymDVREQEREBVsRrYcPo5aqoJEcYF8oudzYfUqysThnzbrO542qybZBymLcKa_E38XogaeF2wDT57us-r4LKoYpIcVo2ysLXa8Zse0FBR6nGotHLqZhlzcl1ckNQMYpDU5NQPjtk5LZlr6yTI6erIuVqcf0MUjoHGYudlBeDsCeTZdDQPc-C73Em53KyWWOVlERQFicM-bdX3PG1bapYzQDE8Olo3SGMSZbuAvaxB_Ss8ujyeN7o3tew5XDcHoU9NLJNiNM6V5c7VYLntBdZ5CR-0H_KH9UkHAiOGeOXj7zkeHW0hvY9a03l-XWrz4InytmdEwyt2a8tGYdRWth3o_eKj_wA_3v2qzTw6MeTNfe91mt1KlREUQREQEREBERAREQf_2Q.jpg",
+      "extensions": [
+        "10 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "10 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.talent.com/en/view?id=638801413271135040",
+      "job_title": "Data Analyst (Quick Commerce & Partnerships)",
+      "description": "As a Data Analyst in the Quick Commerce & Partnerships Analytics team you will be part of our mission to drive impactful decisions and incremental value across our 16 markets. Youll support the team by conducting deep-dive analyses maintaining data consistency and providing high-quality strategic insights that drive decisions on key quick commerce levers from dark store expansion and assortment changes to delivery fee adjustments and discounting. This is a foundational role offering the opportunity to grow technical skills gain exposure to high-impact projects and learn from experienced data professionals who work on big problems at a global scale leveraging the latest AI tools and analytical techniques.\n\nQuick Commerce Analysis: Utilize analytical methodologies ranging from data modeling to descriptive/predictive/prescriptive analytics in order to measure incremental impact and make actionable recommendations on quick commerce investments (e.g. dark store expansion assortment changes delivery fee adjustments discounting) customer conversion funnel cost/margin optimization and tactical execution of quick commerce initiatives.Data Modeling & Measurement: Build and refine measurement frameworks and metric definitions for key quick commerce initiatives (e.g. Shops dark store performance fulfillment/delivery metrics); support the development of SQL models to implement frameworks and transform massive datasets into actionable insights using tools like BigQuery (SQL) Excel and dbt.Strategic Reporting & Visualization: Build compelling user-friendly data assets including both traditional dashboards (e.g. Looker Tableau) and agentic solutions (e.g. root-cause analysis agents for delivery delays or stockouts) that facilitate decision-making for business operators and leaders.Collaboration & Stakeholder Partnership: Collaborate with quick commerce operations and supply chain partners to understand strategic objectives recommend analytics solutions and present insights effectively. Also work closely with senior analysts and team leads learning from their approach to data modeling visualization and storytelling.Data Quality & Tracking: Monitor data quality and participate in QA processes to ensure consistency across all reporting metrics.AI-Driven Analytics & Automation: Evaluate and implement AI-powered solutions that transform how quick commerce analytics operates including agentic workflows (e.g. root-cause analysis agents automated anomaly detection on delivery/fulfillment metrics) LLM-assisted insight generation and prompt-engineered pipelines. Help translate repeatable analyst workflows into scalable AI tools and share knowledge across the team. \n\nFind out more about our Data Analytics folks here: \n\nTurn insights into impact!Looking for a career in data analytics This could be the opportunity for you!\nQualifications :  \n\n\n\nBachelors degree in Statistics Mathematics Economics Computer Science or a related field.Overall 2-4 years of experience in data analytics. Experience supporting Quick Commerce Operations Supply Chain or Commercial teams (online or offline retail) or similar is an advantage.2 years of proficiency in SQL and experience with at least one data visualization tool (e.g. Looker Tableau). Familiarity with dbt is a plus.Strong communication skills with an ability to present findings in a clear and concise way to various levels of business partners.A team-oriented mindset with a willingness to learn and take on new challenges.Solid background in statistical analysis and data modeling is an advantage.Interest in AI solutions and their applications in analytics is an advantage.\n\n\nAdditional Information :  \n\n\n\nWhat we offer:\n\nA dynamic and challenging work environment.A company committed to developing you personally and professionally.A great working atmosphere with regular company and team events.A vibrant and international team committed to diversity and inclusion.Responsibility from day one in a fast growing and global company.foodpanda is operated by Delivery Hero Group (DH Group) - the worlds leading local delivery platform operating in 70 markets across Asia Europe Latin America the Middle East and Africa. Delivery Hero started as a food delivery service in 2011 and now employs 40000 people globally. Additionally Delivery Hero is pioneering quick commerce the next generation of e-commerce aiming to bring groceries and household goods to customers in under one hour and often in 20 to 30 minutes. Headquartered in Berlin Germany Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017.\n\nIn July 2024 Delivery Hero SE merged three of its market-leading food delivery businesses foodora and Yemeksepeti in Europe and foodpanda in Asia. All three businesses now make up the second-largest organization within the Delivery Hero Group and leading food and QCommerce delivery in 16 markets in both regions.\n\n\n\n\nRemote Work :  \n\nNo\n\n\nEmployment Type :  \n\nFull-time\n\n\n  Experience:  years\n  Vacancy:  1",
+      "apply_options": [
+        {
+          "title": "Talent.com",
+          "link": "https://my.talent.com/en/view?id=638801413271135040&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/quick-commerce-data-analytics-intern--kuala-lumpur--e85c637ba6b37be9beadf7e62c0aa99de?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-192802386906cb1e867d09abe3740a5b?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-analyst-quick-commerce-partnerships-foodpanda-kuala-lumpur-federal-territory-of-kuala-lumpur--t7xk-933272125?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5c3QgKFF1aWNrIENvbW1lcmNlIFx1MDAyNiBQYXJ0bmVyc2hpcHMpIiwiY29tcGFueV9uYW1lIjoiRGVsaXZlcnkgSGVybyIsImh0aWRvY2lkIjoidXBrM182ZHBTYUE1cGtxY0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3dCQ293QlFVUkVZbGRsWVRKNlJ6aDNVVTVuVWpoT1dtOVhSSGxTV1hjNU4wUTNlRmx6VERaS1ZYZFBhVFJSVDAxWGRuZEtMVkprUkc1QlExUkVabVpXVkZkcVlWbFVkMFp3Y0RWSVUxVTNibTh5TjB0ZlJuRXpYM2x5UVUxclVVVTNaVmh4Ym14MFFrbGZSa0l4Y0U1SU0xQkhURUpsYUZaUWVFZGlVMHA2YkhwclZFaFRUM2N0VG1GWU5rcFJjRmdTRnpsNGQyMWhPRVJpU1hSWFpUQlFSVkF6T0dKaGNWRjNHaUpCU0U0d1JUZEhTRGxWV21KVE16UkViRnB1TFVneU9UVXlOazVsTW5neE4wMUIiLCJmY3YiOiIzIiwiZmNfaWQiOiJ1cGszXzZkcFNhQTVwa3FjQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company_name": "Carro Technology Sdn Bhd",
+      "location": "Subang Jaya, Selangor",
+      "via": "Maukerja",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=data+analyst&htidocid=3DyDC3yO3L0FOZ8wAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXHvQrCMBAAYFz7CE43F21UcNHJHxC6xr1c0iNpiXclF6F9Fx9WXT74qs-qqi3xIBnuWBAujGnRAltoxYESZh9BGB4iIdH6HEuZ9GSMamqCFiyDb7y8jDA5mc0oTv90GjHTlLBQdzju5mbiUO9vmLPAk3xkSRIWsD3DNfYwMNi3Qw7Q4oIbsJR-kfwF1ry9HJ8AAAA&shmds=v1_Ac3VAozU8UXSpUqoWwaf6QvgnLkE_C7lhUegFPg9_WPSSjfVyQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=data+analyst&htidocid=3DyDC3yO3L0FOZ8wAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAADgAAAArCAMAAAAaGrsZAAAAb1BMVEX____-MgD9yLr-NgD-QQD9mH3-9vL9r5r9SgD9RgD9iWr-_vv9PQD-LgD9fFj9knX-3dP9v67-6-T95t38XSP9cEb8p5D-8ez9gV_8wrT9dUz-eFL9Ugr9YCz9IAD90sT8Vxz9uaf8nIT9aj79ZjX4gtIrAAABDElEQVRIie2RyZLDIAxEW4CNicHgDW_JeEn-_xtH4zmOU5W58w5ClOiiJQGJROLf1Fmmmw_f5m1-np3m0FtFJBCLohdncXgnK0dyMuNkkjNH1SGoAosajZvQzOTu4lr4kJlYvlbgbhTQ0I1_lXmxoZFLqWzcO7de6QRFji2wy1G2WGkHCjNI1tMSiTW57a-EGbW_js0ruB1axmmmGCjmnnSlTk_mSnhQOE9NomSbN0PSauzKSjuisiWXiu5KuLqKdyBKpbbNbHiZRlMNb3XFxjUdQDyb-Yt3yriHd9lxPF0rnzwli5fE4DjtnVFuvp4qhL9xbzwThBh2nkbQ7c-1jrze2vs320gkEolP-QZlzQ1t0G9gkgAAAABJRU5ErkJggg.png",
+      "extensions": [
+        "11 days ago"
+      ],
+      "detected_extensions": {
+        "posted_at": "11 days ago"
+      },
+      "source_link": "https://www.maukerja.my/job/DHf6HIBLT6-senior-data-analyst",
+      "job_title": "Senior Data Analyst",
+      "description": "What You'll DoData Analysis & Engineering: Write, optimize, and maintain complex SQL queries across our cloud data warehouse (Google BigQuery), working with large, multi-source datasets.Business & Operational Insights: Investigate business performance, operational workflows, transaction lifecycles, and unit economics to identify trends, anomalies, root causes, and growth opportunities.Analytics & Visualization: Develop and evolve dashboards, performance scorecards, and analytical reporting that provide clarity on key commercial, operational, and financial KPIs.Business Partnership: Work closely with Operations, Product & Technology, Finance, and regional stakeholders to translate business challenges into analytical frameworks, meaningful metrics, and recommendations.Automation & Productivity: Use Python and modern AI-powered tools to streamline recurring analyses, automate data quality checks, and improve analytical workflows.Data Quality & Governance: Ensure data accuracy, consistency, and reliability by validating assumptions, identifying data gaps, and establishing robust analytical practices.Analytical Ownership: Independently manage analytical projects, communicate findings to stakeholders, and follow through on insights to measure business outcomes.\n      \n      What We're Looking ForMinimum 3 years of relevant experience in Data Analytics, Business Intelligence, or a similar analytical role.A degree in Data Science, Computer Science, Statistics, Mathematics, Engineering, Economics, or another quantitative discipline (or equivalent practical experience).Strong SQL proficiency — comfortable with complex joins, CTEs, aggregations, window functions, query optimization, and large-scale data transformations.Python proficiency — experience using pandas, NumPy, or similar libraries for data manipulation, analysis, and automation.Experience building dashboards and reporting solutions using BI / visualization tools.Strong analytical thinking with the ability to independently investigate ambiguous problems, validate hypotheses, and identify root causes.Experience partnering with business stakeholders and translating analytical findings into clear recommendations.A proactive mindset, strong attention to detail, and the ability to balance analytical rigor with business practicality.Interest in using AI tools and emerging technologies to improve analytical workflows and productivity.\n      \n      Annual LeaveMedical and Hospitalisation Leave5 Working DaysEPFPerformance Bonus",
+      "apply_options": [
+        {
+          "title": "Maukerja",
+          "link": "https://www.maukerja.my/job/DHf6HIBLT6-senior-data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-4112-1efed29bd1d72f0991e5701e04a36aaa?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-data-analyst--subang-jaya--e0f30ca5d3041fada90b1fd7520cc5ca2?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Ricebowl",
+          "link": "https://www.ricebowl.my/job/DHf6HIBLT6-senior-data-analyst?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Subang Jaya Jobs Expertini",
+          "link": "https://subangjaya.my.expertini.com/job/senior-data-analyst-subang-jaya-chubb-386-5069530/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgRGF0YSBBbmFseXN0IiwiY29tcGFueV9uYW1lIjoiQ2Fycm8gVGVjaG5vbG9neSBTZG4gQmhkIiwiaHRpZG9jaWQiOiIzRHlEQzN5TzNMMEZPWjh3QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzd0JDb3dCUVVSRVlsZGxXWEE0VFdoTVVrVTRZVzFxZFd3d09GSmxaMDA0YW0wMVpISjRWRWxTWTBwcVFpMWhhVFZ2WWpOTFpFaE9iVWxGTVVveGFsTkZNa0p5U25oM1luZGZUMFl5WDFSWVlVTlViall4T1VNMWR6ZDFVMVJ2VERWRmJUUndhWGxMY0ZGd1JGVkZYMWM0ZFdWMU5HWjFMV05rY1dGM2JFUlBZVnBLUVdkdVgybGlkRzlqTVRKYVptd1NGemw0ZDIxaE9FUmlTWFJYWlRCUVJWQXpPR0poY1ZGM0dpSkJTRTR3UlRkR2FXZFlkbEJLU2tKTU1GWkVWRFZGVVhodlN6SnJVVzVTV0V0QiIsImZjdiI6IjMiLCJmY19pZCI6IjNEeURDM3lPM0wwRk9aOHdBQUFBQUE9PSJ9"
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxXaTF6UTBwYVZWVkJMWEl6WTFkaldsZG5TQzFuTkRGRVNsQmtUbWQyVms1T1NWZDZUVWRIUkhkNVMwZENNRFJyYkdkMlUzQjViak5xUzIxUVVWcE9TM2RwTFZSSWVqaDRTakJ1VGpZNFdsTllZekJmTUVSNmRHb3laRTFLYUhndFptOVVVMVZFYlRsbVkySnZkek5oV1RaTFdESTJMV05VYVVGVE5qTXdUMVEwUkVZeVdrMUVWbEUzV0VaVVEwVjNkV2sxYzJGWFREaE5VVzUwVjI1UVZVdG9hRzh6V2tONWNWcExMWFJSYVd4dE0wOW9ha3hOTjJoUGQzTXhaVlU0YjNkMWVXVkROVm93VGtkdWNYQjFPV1ZqT1dZNE1IVkZjalJsTWxwWGRYbG5NemM1UTNkb2F6Tm1NalpEVFhSeGNtZEJWVkIyVTFselMzQkpiRWMxU0RSeU5EbFFRbFJwU25sTFpVbHFTbXRPWHpsdWFrRkNVbTgzVURnemRrNXljbVpNV25Bd2JWQkxUbTFGWmxSYWFVRVNGemw0ZDIxaE9FUmlTWFJYWlRCUVJWQXpPR0poY1ZGM0dpSkJTRTR3UlRkSVZGcGZjRjl6YVVKeE0wMUZOVGxpTW05dVdGbG1XWFptU1dkUiIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkV2Y0NDcmNDUVVSRVlsZGxXaTF6UTBwYVZWVkJMWEl6WTFkaldsZG5TQzFuTkRGRVNsQmtUbWQyVms1T1NWZDZUVWRIUkhkNVMwZENNRFJyYkdkMlUzQjViak5xUzIxUVVWcE9TM2RwTFZSSWVqaDRTakJ1VGpZNFdsTllZekJmTUVSNmRHb3laRTFLYUhndFptOVVVMVZFYlRsbVkySnZkek5oV1RaTFdESTJMV05VYVVGVE5qTXdUMVEwUkVZeVdrMUVWbEUzV0VaVVEwVjNkV2sxYzJGWFREaE5VVzUwVjI1UVZVdG9hRzh6V2tONWNWcExMWFJSYVd4dE0wOW9ha3hOTjJoUGQzTXhaVlU0YjNkMWVXVkROVm93VGtkdWNYQjFPV1ZqT1dZNE1IVkZjalJsTWxwWGRYbG5NemM1UTNkb2F6Tm1NalpEVFhSeGNtZEJWVkIyVTFselMzQkpiRWMxU0RSeU5EbFFRbFJwU25sTFpVbHFTbXRPWHpsdWFrRkNVbTgzVURnemRrNXljbVpNV25Bd2JWQkxUbTFGWmxSYWFVRVNGemw0ZDIxaE9FUmlTWFJYWlRCUVJWQXpPR0poY1ZGM0dpSkJTRTR3UlRkSVZGcGZjRjl6YVVKeE0wMUZOVGxpTW05dVdGbG1XWFptU1dkUiIsImZjdiI6IjMifQ%3D%3D&q=data+analyst"
+  }
+}

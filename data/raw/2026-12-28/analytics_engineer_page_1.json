@@ -1,0 +1,459 @@
+{
+  "search_metadata": {
+    "id": "6b3214c30257bbd322991135",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/qJHIESxwj1EMkUmTHDLaDwWlXMq7K0pAFpKKQ1YWMsU/6b3214c30257bbd322991135.json",
+    "markdown_endpoint": "https://serpapi.com/searches/qJHIESxwj1EMkUmTHDLaDwWlXMq7K0pAFpKKQ1YWMsU/6b3214c30257bbd322991135.md",
+    "created_at": "2026-12-28 07:50:27 UTC",
+    "processed_at": "2026-12-28 07:50:27 UTC",
+    "google_jobs_url": "https://www.google.com/search?q=analytics+engineer&hl=en&gl=my&udm=8&uule=w+CAIQICIITWFsYXlzaWE",
+    "raw_html_file": "https://serpapi.com/searches/qJHIESxwj1EMkUmTHDLaDwWlXMq7K0pAFpKKQ1YWMsU/6b3214c30257bbd322991135.html",
+    "total_time_taken": 1.35
+  },
+  "search_parameters": {
+    "q": "analytics engineer",
+    "engine": "google_jobs",
+    "location_requested": "Malaysia",
+    "location_used": "Malaysia",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "my"
+  },
+  "filters": [
+    {
+      "name": "Remote",
+      "parameters": {
+        "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXctbkLC__zCRTVp9N_I7pBQ0J4DrQ4E-Yrg62IrAqld9xHAmXUhOBgZr8axeTkB3gjVbP_9q2HCYbiSR_WXbfzjmz0Y_l68k7l8P37-_UE4Y_LmWd_wgJ3CupHmYE2Wgy2Ugz-mYusDax29dGwJ8x_1WkWdc",
+        "q": "analytics engineer remote"
+      },
+      "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXctbkLC__zCRTVp9N_I7pBQ0J4DrQ4E-Yrg62IrAqld9xHAmXUhOBgZr8axeTkB3gjVbP_9q2HCYbiSR_WXbfzjmz0Y_l68k7l8P37-_UE4Y_LmWd_wgJ3CupHmYE2Wgy2Ugz-mYusDax29dGwJ8x_1WkWdc&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQxKsJKAB6BAgYEAE&ictx=0",
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+remote&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXctbkLC__zCRTVp9N_I7pBQ0J4DrQ4E-Yrg62IrAqld9xHAmXUhOBgZr8axeTkB3gjVbP_9q2HCYbiSR_WXbfzjmz0Y_l68k7l8P37-_UE4Y_LmWd_wgJ3CupHmYE2Wgy2Ugz-mYusDax29dGwJ8x_1WkWdc"
+    },
+    {
+      "name": "Date posted",
+      "options": [
+        {
+          "name": "Yesterday",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXgHXqnaZTpFaI7oo8Tt3nltRtfcr8rxkLAG4DZHS9OcFyrYGDilceVfjYf-8Jvao84fu9uwIScBq8dlPZz6c5lqGPLdaox4f86T1ATIiRTf_PomJonq1NRJXXYfS9P-hIsbDJ4otUPjikjUHgMNPMWHKNfDoU-s_gQqA1ANluP6hxm3KJmBvYVejoqnUu2-0GQOhdg8LBIIUsJasN5czE9Z4WsGaPgVhtNIw4G68HQrxTcoe9dgGtFLT04zPq_HIN2DNzT1y98Qp6_PgeI5sTk3v6M7N-NZSoMJSJHm4pgjuWLGUaE3B64AzqGWJgO7Zp0bPk4uriRiFvGOKrxIc7Hz6182E",
+            "q": "analytics engineer since yesterday"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXgHXqnaZTpFaI7oo8Tt3nltRtfcr8rxkLAG4DZHS9OcFyrYGDilceVfjYf-8Jvao84fu9uwIScBq8dlPZz6c5lqGPLdaox4f86T1ATIiRTf_PomJonq1NRJXXYfS9P-hIsbDJ4otUPjikjUHgMNPMWHKNfDoU-s_gQqA1ANluP6hxm3KJmBvYVejoqnUu2-0GQOhdg8LBIIUsJasN5czE9Z4WsGaPgVhtNIw4G68HQrxTcoe9dgGtFLT04zPq_HIN2DNzT1y98Qp6_PgeI5sTk3v6M7N-NZSoMJSJHm4pgjuWLGUaE3B64AzqGWJgO7Zp0bPk4uriRiFvGOKrxIc7Hz6182E&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHBAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+since+yesterday&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXgHXqnaZTpFaI7oo8Tt3nltRtfcr8rxkLAG4DZHS9OcFyrYGDilceVfjYf-8Jvao84fu9uwIScBq8dlPZz6c5lqGPLdaox4f86T1ATIiRTf_PomJonq1NRJXXYfS9P-hIsbDJ4otUPjikjUHgMNPMWHKNfDoU-s_gQqA1ANluP6hxm3KJmBvYVejoqnUu2-0GQOhdg8LBIIUsJasN5czE9Z4WsGaPgVhtNIw4G68HQrxTcoe9dgGtFLT04zPq_HIN2DNzT1y98Qp6_PgeI5sTk3v6M7N-NZSoMJSJHm4pgjuWLGUaE3B64AzqGWJgO7Zp0bPk4uriRiFvGOKrxIc7Hz6182E"
+        },
+        {
+          "name": "Last 3 days",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXXMlVm-t1IfRQVlTPetOMF8JfoSHfxuxhBqpFIsCY-qTwO9geMyMXOnWjoLgMJE15VeQieoDTZxazqNATZUKyi0pltttkG8BPqMvZT51jcYjTZY7KnB3hTq7RkAMHksvOAgghK-jKI6r64lPkq_MYMWC_kXGEzK-ktQEtlqRCAueUfQfva4gO_pbk8qT1BsULYdxhNSM3xHTwtLGCK9d2dXuCoUqxy3KPBfYQoroflZF78q9HvEWTgSC4o8cLb3pvuHJ1YlWWbk_Y8806cvgWPr3M_WJulhzOKN7xMhnAquoi1awOn2cvJuBR_6bhzVmBqiSyie7HPBAtQdVEO5W6rBsqa8g",
+            "q": "analytics engineer in the last 3 days"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXMlVm-t1IfRQVlTPetOMF8JfoSHfxuxhBqpFIsCY-qTwO9geMyMXOnWjoLgMJE15VeQieoDTZxazqNATZUKyi0pltttkG8BPqMvZT51jcYjTZY7KnB3hTq7RkAMHksvOAgghK-jKI6r64lPkq_MYMWC_kXGEzK-ktQEtlqRCAueUfQfva4gO_pbk8qT1BsULYdxhNSM3xHTwtLGCK9d2dXuCoUqxy3KPBfYQoroflZF78q9HvEWTgSC4o8cLb3pvuHJ1YlWWbk_Y8806cvgWPr3M_WJulhzOKN7xMhnAquoi1awOn2cvJuBR_6bhzVmBqiSyie7HPBAtQdVEO5W6rBsqa8g&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHBAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+in+the+last+3+days&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXXMlVm-t1IfRQVlTPetOMF8JfoSHfxuxhBqpFIsCY-qTwO9geMyMXOnWjoLgMJE15VeQieoDTZxazqNATZUKyi0pltttkG8BPqMvZT51jcYjTZY7KnB3hTq7RkAMHksvOAgghK-jKI6r64lPkq_MYMWC_kXGEzK-ktQEtlqRCAueUfQfva4gO_pbk8qT1BsULYdxhNSM3xHTwtLGCK9d2dXuCoUqxy3KPBfYQoroflZF78q9HvEWTgSC4o8cLb3pvuHJ1YlWWbk_Y8806cvgWPr3M_WJulhzOKN7xMhnAquoi1awOn2cvJuBR_6bhzVmBqiSyie7HPBAtQdVEO5W6rBsqa8g"
+        },
+        {
+          "name": "Last week",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXJ-GEgFHeVDcK4a0dytvP_YICnVGfh2lu_bjKPjQiBCOaHHNdG128k2Ya0IiAXlhPsVnG_zoHZZiOM7ARp0tnKnhe2aY9he_MEqpZDT2xzkAYYCZDII85vAMVM9OKfd55BgkhAydXvlWJ8QfH-u3RCN1AwMd3oUck13BLuTD-KYIz94ba0FxxBUNYDbOxrSYAvX0RUUjz1RTZ7zQ-nchzfiZPMHJyXDItZJpV9LQ27It5c8S5FqoUHyRCvH5QstRaqdTqQyUEI2R_sbXw_mU7ikD3JBAK4Zhpu4RJC3x0yGmsdnq0SYD75na0xv46MW6f5sPMf44cQu_acAVod0wZypLHxTo",
+            "q": "analytics engineer in the last week"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXJ-GEgFHeVDcK4a0dytvP_YICnVGfh2lu_bjKPjQiBCOaHHNdG128k2Ya0IiAXlhPsVnG_zoHZZiOM7ARp0tnKnhe2aY9he_MEqpZDT2xzkAYYCZDII85vAMVM9OKfd55BgkhAydXvlWJ8QfH-u3RCN1AwMd3oUck13BLuTD-KYIz94ba0FxxBUNYDbOxrSYAvX0RUUjz1RTZ7zQ-nchzfiZPMHJyXDItZJpV9LQ27It5c8S5FqoUHyRCvH5QstRaqdTqQyUEI2R_sbXw_mU7ikD3JBAK4Zhpu4RJC3x0yGmsdnq0SYD75na0xv46MW6f5sPMf44cQu_acAVod0wZypLHxTo&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHBAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+in+the+last+week&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXJ-GEgFHeVDcK4a0dytvP_YICnVGfh2lu_bjKPjQiBCOaHHNdG128k2Ya0IiAXlhPsVnG_zoHZZiOM7ARp0tnKnhe2aY9he_MEqpZDT2xzkAYYCZDII85vAMVM9OKfd55BgkhAydXvlWJ8QfH-u3RCN1AwMd3oUck13BLuTD-KYIz94ba0FxxBUNYDbOxrSYAvX0RUUjz1RTZ7zQ-nchzfiZPMHJyXDItZJpV9LQ27It5c8S5FqoUHyRCvH5QstRaqdTqQyUEI2R_sbXw_mU7ikD3JBAK4Zhpu4RJC3x0yGmsdnq0SYD75na0xv46MW6f5sPMf44cQu_acAVod0wZypLHxTo"
+        },
+        {
+          "name": "Last month",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXm4wwxDH7esfZhwlccBKHfAlUsBhLmnGtsh5l60eFujR4nRmAwO-HrmkLBWXFv28JN6iFA7WqzBzzOIplpTaA8yeEROLhmJyh5KCCw1vPjU2AW15fTUHj8-cYVJaXKuCqEexnryhqiXJGHqqtv_qKNI5-p6dBY9gEoeHp9lpLME8PJRaXHZdZc6vL1OOsR85SobOv3AnXLVUWCw7362K3jjgMDGVNCeXUFPcCvKLucSUWn9LuX6Y5HUSOj_kOrv_3ix3D3gcZHTJfDy07Ou5zXmkU-VMsSgE0F6IOX55wYPLc5O2KlBCD2s0w0KiNc4-qrrNcjq8U9_jKRh8f3Yp2Ojg0wSE",
+            "q": "analytics engineer in the last month"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXm4wwxDH7esfZhwlccBKHfAlUsBhLmnGtsh5l60eFujR4nRmAwO-HrmkLBWXFv28JN6iFA7WqzBzzOIplpTaA8yeEROLhmJyh5KCCw1vPjU2AW15fTUHj8-cYVJaXKuCqEexnryhqiXJGHqqtv_qKNI5-p6dBY9gEoeHp9lpLME8PJRaXHZdZc6vL1OOsR85SobOv3AnXLVUWCw7362K3jjgMDGVNCeXUFPcCvKLucSUWn9LuX6Y5HUSOj_kOrv_3ix3D3gcZHTJfDy07Ou5zXmkU-VMsSgE0F6IOX55wYPLc5O2KlBCD2s0w0KiNc4-qrrNcjq8U9_jKRh8f3Yp2Ojg0wSE&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHBAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+in+the+last+month&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXm4wwxDH7esfZhwlccBKHfAlUsBhLmnGtsh5l60eFujR4nRmAwO-HrmkLBWXFv28JN6iFA7WqzBzzOIplpTaA8yeEROLhmJyh5KCCw1vPjU2AW15fTUHj8-cYVJaXKuCqEexnryhqiXJGHqqtv_qKNI5-p6dBY9gEoeHp9lpLME8PJRaXHZdZc6vL1OOsR85SobOv3AnXLVUWCw7362K3jjgMDGVNCeXUFPcCvKLucSUWn9LuX6Y5HUSOj_kOrv_3ix3D3gcZHTJfDy07Ou5zXmkU-VMsSgE0F6IOX55wYPLc5O2KlBCD2s0w0KiNc4-qrrNcjq8U9_jKRh8f3Yp2Ojg0wSE"
+        }
+      ]
+    },
+    {
+      "name": "Job type",
+      "options": [
+        {
+          "name": "Full time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6dGErlYnJSvx4cTwohxQY0MFWJVn0VmjH4xXZw5w0Ux0QY0gkHzc2dRaLDMPs6EWbcQXFWgmrhwRa9rpPwJoEtnOkCHQYIpJ7fEet1laQ6Lvb5dymXVUq_zYNsRji9o7kmvgNjvQy9zVBceHoZkHIGSZnLM6ZkJ0Lj_F9Rb38q7Rj_d7pJw3OKHkLI9EXia2suw_COas37DQr5Ezmn_WVpmxJUHSVUiBItKmXcuMmxG4GSObuKsrVqEUoGPK0r2EIGrsUDwbxA8irqS5-0QJMdCFcPDPQ",
+            "q": "analytics engineer full time"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6dGErlYnJSvx4cTwohxQY0MFWJVn0VmjH4xXZw5w0Ux0QY0gkHzc2dRaLDMPs6EWbcQXFWgmrhwRa9rpPwJoEtnOkCHQYIpJ7fEet1laQ6Lvb5dymXVUq_zYNsRji9o7kmvgNjvQy9zVBceHoZkHIGSZnLM6ZkJ0Lj_F9Rb38q7Rj_d7pJw3OKHkLI9EXia2suw_COas37DQr5Ezmn_WVpmxJUHSVUiBItKmXcuMmxG4GSObuKsrVqEUoGPK0r2EIGrsUDwbxA8irqS5-0QJMdCFcPDPQ&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHRAC",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+full+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6dGErlYnJSvx4cTwohxQY0MFWJVn0VmjH4xXZw5w0Ux0QY0gkHzc2dRaLDMPs6EWbcQXFWgmrhwRa9rpPwJoEtnOkCHQYIpJ7fEet1laQ6Lvb5dymXVUq_zYNsRji9o7kmvgNjvQy9zVBceHoZkHIGSZnLM6ZkJ0Lj_F9Rb38q7Rj_d7pJw3OKHkLI9EXia2suw_COas37DQr5Ezmn_WVpmxJUHSVUiBItKmXcuMmxG4GSObuKsrVqEUoGPK0r2EIGrsUDwbxA8irqS5-0QJMdCFcPDPQ"
+        },
+        {
+          "name": "Part time",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6fGXJmE-z2dga9jV61SGJmB1PFzTlE5dXHe5Q9N-E9cTtM0iXziq7O-aGdsw9klH1JvVfhtHeWG8wDrEAEEGI7X6B3slsNx8MvTcWTUdctCvIXMjtlr7NlW_b2hhOrGSJs-5qeNp4tB6B_77e52PAVY4TZwEtts23r7cWBXkl-12f3kb1bVtAzwUKPjcfoJPJQg1O5wooj_7umb0DfOjARIOkEqW5c65B4Y3Qy2yFY8drHbQkLNpNIcVcguDIyb7uTnWKGnBmU0f3z92j_xjEFiR2qINg",
+            "q": "analytics engineer part time"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6fGXJmE-z2dga9jV61SGJmB1PFzTlE5dXHe5Q9N-E9cTtM0iXziq7O-aGdsw9klH1JvVfhtHeWG8wDrEAEEGI7X6B3slsNx8MvTcWTUdctCvIXMjtlr7NlW_b2hhOrGSJs-5qeNp4tB6B_77e52PAVY4TZwEtts23r7cWBXkl-12f3kb1bVtAzwUKPjcfoJPJQg1O5wooj_7umb0DfOjARIOkEqW5c65B4Y3Qy2yFY8drHbQkLNpNIcVcguDIyb7uTnWKGnBmU0f3z92j_xjEFiR2qINg&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHRAD",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+part+time&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX_UzWDbaZcHsVOtjFdohIuXPNYy-Yq4cwGgFZyLyCt6fGXJmE-z2dga9jV61SGJmB1PFzTlE5dXHe5Q9N-E9cTtM0iXziq7O-aGdsw9klH1JvVfhtHeWG8wDrEAEEGI7X6B3slsNx8MvTcWTUdctCvIXMjtlr7NlW_b2hhOrGSJs-5qeNp4tB6B_77e52PAVY4TZwEtts23r7cWBXkl-12f3kb1bVtAzwUKPjcfoJPJQg1O5wooj_7umb0DfOjARIOkEqW5c65B4Y3Qy2yFY8drHbQkLNpNIcVcguDIyb7uTnWKGnBmU0f3z92j_xjEFiR2qINg"
+        },
+        {
+          "name": "Contract",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflXgUhNV6h-hDb3k6DGb99wIIYxio9ruNBW874nUjjvMPH2EERscQsvnC6NMXOI3faLWDX4i4IFlv8mgn_s8kYzI824SDaMGSessMKre0fXybkuH8eeEQ97H_D0UGDrSeJicA86sP76VRsDYntITwSD-f1_nFyyVWr1X-52Wwf_MBU2oCCZhraqyVimqSXWZef0wdkM6DGL_ZptVwkGNCWBQ_6TcOLYMm2ZQbaHz4vs9zz6mclCLsrjnZuh6LkGCojGz3T_e_htDn7IzGcsmGgwn3BK1p-E2x-mXpCOdIxSPmalyLbcwcJz1yDHFDpDWKxBfscyig",
+            "q": "analytics engineer contract"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXgUhNV6h-hDb3k6DGb99wIIYxio9ruNBW874nUjjvMPH2EERscQsvnC6NMXOI3faLWDX4i4IFlv8mgn_s8kYzI824SDaMGSessMKre0fXybkuH8eeEQ97H_D0UGDrSeJicA86sP76VRsDYntITwSD-f1_nFyyVWr1X-52Wwf_MBU2oCCZhraqyVimqSXWZef0wdkM6DGL_ZptVwkGNCWBQ_6TcOLYMm2ZQbaHz4vs9zz6mclCLsrjnZuh6LkGCojGz3T_e_htDn7IzGcsmGgwn3BK1p-E2x-mXpCOdIxSPmalyLbcwcJz1yDHFDpDWKxBfscyig&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHRAE",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+contract&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXgUhNV6h-hDb3k6DGb99wIIYxio9ruNBW874nUjjvMPH2EERscQsvnC6NMXOI3faLWDX4i4IFlv8mgn_s8kYzI824SDaMGSessMKre0fXybkuH8eeEQ97H_D0UGDrSeJicA86sP76VRsDYntITwSD-f1_nFyyVWr1X-52Wwf_MBU2oCCZhraqyVimqSXWZef0wdkM6DGL_ZptVwkGNCWBQ_6TcOLYMm2ZQbaHz4vs9zz6mclCLsrjnZuh6LkGCojGz3T_e_htDn7IzGcsmGgwn3BK1p-E2x-mXpCOdIxSPmalyLbcwcJz1yDHFDpDWKxBfscyig"
+        },
+        {
+          "name": "Internship",
+          "parameters": {
+            "uds": "AE2AFgbf06ZzDvczg9XBG5Z3qflX0GyRus0leM8j3CemqzKAR6tw4STEAwOZbCxqXsHQI5MmrCTblwid4Xy2ekfXzHkrtEy0z0NaKrPlnvPC39yJYatiueePhvypQZB3sIf_moVcpUgthjf94tBXj1OAGfRjfdsZss1y7S4BkmCMUomSbB_DNRddmiohIgoStx-zEXSlA46wPVrLQJFzVdzPaHpB1ZiyWcagNgXeh7CgrD-PuswXP_1zDu9CHmDRTJ94Lx4xpM9ERIayJRRy_y2zl4dwQFZHnSnbY8qcMSyZhthIVFzfqQEVuZDCh75CQUZLqQf5dcjsyejbw9ENXZKhqIRS8dz-YQ",
+            "q": "analytics engineer internship"
+          },
+          "link": "https://www.google.com/search?sca_esv=5b913a0d33019890&gl=my&hl=en&sxsrf=AKL5yDhTeqFydLIqSBMCUR4O_RYYSNJWhw:1798444228128&q=analytics+engineer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX0GyRus0leM8j3CemqzKAR6tw4STEAwOZbCxqXsHQI5MmrCTblwid4Xy2ekfXzHkrtEy0z0NaKrPlnvPC39yJYatiueePhvypQZB3sIf_moVcpUgthjf94tBXj1OAGfRjfdsZss1y7S4BkmCMUomSbB_DNRddmiohIgoStx-zEXSlA46wPVrLQJFzVdzPaHpB1ZiyWcagNgXeh7CgrD-PuswXP_1zDu9CHmDRTJ94Lx4xpM9ERIayJRRy_y2zl4dwQFZHnSnbY8qcMSyZhthIVFzfqQEVuZDCh75CQUZLqQf5dcjsyejbw9ENXZKhqIRS8dz-YQ&udm=8&sa=X&ved=2ahUKEwisovbqzvWYAxX11vACHcZCJggQkbEKegQIHRAF",
+          "serpapi_link": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&q=analytics+engineer+internship&uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX0GyRus0leM8j3CemqzKAR6tw4STEAwOZbCxqXsHQI5MmrCTblwid4Xy2ekfXzHkrtEy0z0NaKrPlnvPC39yJYatiueePhvypQZB3sIf_moVcpUgthjf94tBXj1OAGfRjfdsZss1y7S4BkmCMUomSbB_DNRddmiohIgoStx-zEXSlA46wPVrLQJFzVdzPaHpB1ZiyWcagNgXeh7CgrD-PuswXP_1zDu9CHmDRTJ94Lx4xpM9ERIayJRRy_y2zl4dwQFZHnSnbY8qcMSyZhthIVFzfqQEVuZDCh75CQUZLqQf5dcjsyejbw9ENXZKhqIRS8dz-YQ"
+        }
+      ]
+    }
+  ],
+  "jobs_results": [
+    {
+      "title": "Data Analytics Engineer",
+      "company_name": "Coherent Corp.",
+      "location": "Ipoh, Perak",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=Rx13ee5LrGil1Ab4AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLsQoCMQwAUFzvEwQhs2grgotOcoro5B8caQntaU1Kk-H8Bz9aXd72us-scyc0hCNjedsYFc6cRiZqsIabBFDCFjMIw0UkFZofslnVvfeqxSU1_C0X5eWFKcjkHxL0z6AZG9WCRsN2t5lc5bRc9JKpERv00qqDkeFaJa_gTg2fX0D3PQuPAAAA&shmds=v1_Ac3VAoyk6Sudxj28Z4Sq7VXYxymm6Wj_BufzV00N-BKbbb-TfA&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=Rx13ee5LrGil1Ab4AAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214c30257bbd322991135/images/9m8Gk24Ts9z5ZOHtvDS8amHJV3HR4WAG0xFkyhKGCCk.jpg",
+      "extensions": [
+        "5 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=b913c637065ebf00",
+      "job_title": "Data Analytics Engineer",
+      "description": "Data Analytics Engineer\n\n\n\n \n\n\n Primary Duties & Responsibilities\n\n\n\n \n  Partner with business operations, engineering, quality, and other stakeholders to define reporting requirements, KPI definitions, business rules, and acceptance criteria. \n  \n\n  Extract, transform, validate, and integrate data from databases, files, APIs, and enterprise or manufacturing systems. \n  \n\n  Design and maintain ETL/ELT pipelines, SQL queries, Python scripts, data models, and scheduled data-processing workflows. \n  \n\n  Develop, publish, and support Power BI semantic models, reports, dashboards, DAX measures, Power Query transformations, row-level security, and refresh schedules. \n  \n\n  Automate recurring reporting and business processes using Python, SQL, Power Automate, and other approved technologies. \n  \n\n  Build and test proof-of-concepts and convert successful concepts into maintainable production solutions. \n  \n\n  Monitor data pipelines and dashboard refreshes; investigate failures, reconcile discrepancies, and perform root-cause analysis. \n  \n\n  Apply source control, peer review, testing, controlled deployment, and change-management practices. \n  \n\n  Communicate findings, recommendations, limitations, and business impact to technical and non-technical stakeholders. \n  \n\n  Maintain technical designs, data dictionaries, lineage, business rules, operating procedures, and user documentation. \n  \n\n  \n   \n\n  \n \n Education & Experience\n\n\n\n \n\n\n \n  A bachelor’s degree in  Bachelor’s or Master’s degree in Computer Science, Data Science, Software Engineering, or related fields.  or its equivalents with at least 2-5 years of relevant work experience in analytics engineering, BI, data engineering, or software development experience. Fresh graduates may be considered when they demonstrate strong SQL, Python, Power BI, and relevant project or internship experience. For fresh graduates, CGPA 3.0 or above is preferred; for experienced applicants, demonstrated professional outcomes may substitute for the academic threshold.\n\n\n \n Skills\n\n\n\n \n  Strong statistical/analytical and problem-solving skill, attention to detail and accuracy \n  \n\n  High degree of comfort with large data sets, finding insights into unstructured data, and rapidly evolving project focus \n  \n\n  Strong SQL and relational database skills. \n  \n\n  Proficiency in Python for data processing and automation. \n  \n\n  Hands-on Power BI experience, including Power Query, DAX, data modeling, and report development. \n  \n\n  Understanding of ETL/ELT, dimensional modeling, data validation, and production support. \n  \n\n  Experience with RPA tools like UiPath, Automation Anywhere, Power Automate and/or Power Apps is beneficial \n  \n\n  Knowledge of Microsoft Fabric, Azure Data Factory, Azure SQL, Databricks, or an equivalent data platform is beneficial. \n  \n\n  Knowledge of software programming patterns, paradigms & development methodologies \n  \n\n  Understand Web development, database design, and service-oriented architecture will be an advantage \n  \n\n  REST API, JSON, Git, and CI/CD exposure. C#/.NET or JavaScript for application integration. \n  \n\n  Manufacturing or semiconductor analytics; MES, ERP, quality, equipment, or engineering data. \n  \n\n  Working knowledge of statistics, R, or machine learning \n  \n\n  Strong communication skills, both written and verbal \n  \n\n  Good team player, self-motivated and capable of working independently with minimal supervision \n  \n\n  Self-started, Keen and willing to learn new knowledge \n  \n\n  \n \n \n\n\n Success Measures\n\n\n\n \n  Reliable and accurate data pipelines, semantic models, and dashboards. \n  \n\n  Reduced manual reporting effort and improved process cycle time through automation. \n  \n\n  Consistent KPI definitions, data-quality controls, and documented data lineage. \n  \n\n  Timely delivery, production stability, stakeholder adoption, and measurable business value. \n  \n\n  \n \n \n\n\n Core Behaviors\n\n\n\n \n  Acts with integrity and protects confidential or sensitive information. \n  \n\n  Works collaboratively, takes ownership, and communicates progress and risks early. \n  \n\n  Demonstrates curiosity, attention to detail, and willingness to learn new technologies and domain knowledge. \n  \n\n  \n   \n\n  \n \n Working Conditions\n\n\n\n \n\nThis role is 100% onsite \n \n\n \n  \n\n \n Culture Commitment\n\n\n\n Ensure adherence to company’s values (ICARE) in all aspects of your position at Coherent Corp.:\n\n\n\n I  ntegrity – Create an Environment of Trust\n\n\n\n C  ollaboration – Innovate Through the Sharing of Ideas\n\n\n\n A  ccountability – Own the Process and the Outcome\n\n\n\n R  espect – Recognize the Value in Everyone\n\n\n\n E  nthusiasm – Find a Sense of Purpose in Work\n\n\n\n \n\n\n Coherent Corp. is an equal opportunity/affirmative action employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law.",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=b913c637065ebf00&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/data-analytics-engineer-at-coherent-corp-4497136865?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/data-analytics-engineer--ipoh--ecaa7b932fde00f9ef16d338b4b90296d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jobstore",
+          "link": "https://www.jobstore.com/my/job/l42591775/data-analytics-engineer-job?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.fr/job-listing/data-analytics-engineer-coherent-corp-JV_IC2935097_KO0,23_KE24,37.htm?jl=1010361183127&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.co.in/job-listing/jv?jl=1010361183127&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.nl/job-listing/jv?jl=1010361183127&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Levels.fyi",
+          "link": "https://www.levels.fyi/jobs?jobId=1oqoclpqn96o0&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5dGljcyBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkNvaGVyZW50IENvcnAuIiwiaHRpZG9jaWQiOiJSeDEzZWU1THJHaWwxQWI0QUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxZbGhCYjI1T1ZVOTZiekJIVFZGMFUzTnFNazlYYjNKeGFISkZZbG8zVDJaVWNrMVZNbXhqWkRodlNFeHRja05sUWpOU2RUVlFNemxzV0U1TFJUUXdNV2RUVTJoMFVITjZSRkY2ZUUxQmJuRTBlVmh3WWtzNGVETk5aMnRRT1dwclZqTnZRbXQ2YzBWSVgwMUNSbVYwTURaemQxQmllRWh2WmtKV2QybzVNRVUwWlc5alRGZ1NGbmhDVVhsaE5ubDNRbDlYZEhjNFkxQjRiMWRhVVZFYUlrRklUakJGTjBVNGVGQTFkM2hCUmpSeFpIbHNaa1pVV20xWk1EbHhRWEpwYVVFIiwiZmN2IjoiMyIsImZjX2lkIjoiUngxM2VlNUxyR2lsMUFiNEFBQUFBQT09In0="
+    },
+    {
+      "title": "Data & Analytics Engineer / BI Engineer / Data Scientist",
+      "company_name": "Scicom MSC Berhad",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=lliXXHiyb6xkDWCBAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1XMvWoCURDFcdL6CKlOlSLo3iCkiZUfiZgPLEwvs-u4e-V6Z5mZBX1PHygbK20OHPjxH1weBusFOeEJ00zp7LEyvOc6ZmZFwGx1-65yU0XOHs0xwqeUMCatGkjGUqRO_Dhp3Ft7C8EsFbU59dGikmOQzKWcwkFK-5-tNaTcJnLejl9fTkWb6-dFn-8tfjZzzFgb2iFmfHWUCN_dse10iA_esVLCL6tGFz1D9nfkDzMF8KPXAAAA&shmds=v1_Ac3VAoxZCSY5JQuzd-VSbMLcBBUAx8wQ6ueHr_jOnmZKlP0pjg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=lliXXHiyb6xkDWCBAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214c30257bbd322991135/images/DcAvMTaEq8RHOd8FqgQQvlL9uZpYbyDwKRpPxdX9YvM.jpg",
+      "extensions": [
+        "RM 4.3K–RM 10K a month",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "salary": "RM 4.3K–RM 10K a month",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=5b29b39e2f7ac140",
+      "job_title": "Data & Analytics Engineer / BI Engineer / Data Scientist",
+      "description": "Responsibilities\n\n\n \n  Design, develop, and maintain data integration, data modelling, and analytics solutions\n  Build and optimize ETL/ELT pipelines and data processing workflows\n  Develop dashboards, reports, and visualization solutions for business stakeholders\n  Support big data platforms and distributed systems\n  Perform data analysis to support business decision-making\n  (Optional) Train and optimize algorithms/models for specific business problems\n  Collaborate with business, IT, and platform teams to ensure data quality and availability\n \n Requirements\n\n\n \n  Bachelor’s degree or above in Computer Science, Software Engineering, or related field\n  Solid experience with SQL and relational databases (Oracle, SQL Server, MySQL, etc.)\n  Experience in data modelling, data processing, and analytics\n  Familiar with BI or analytics platforms and visualization development\n  Understanding of big data or distributed systems concepts\n  Good problem-solving skills and attention to detail\n  Working proficiency in English; Chinese is a plus\n \n Nice to Have\n\n\n \n  Azure big data stack (Databricks, Data Lake, Synapse)\n  Experience with stored procedures and performance monitoring\n  \n   Data science or machine learning experience\n\n\n   \n\n\n   \n\n      The Package:\n\n\n  Attractive Basic Salary - From RM4300 up to RM 10000, based on experience)\n  Performance related bonus for confirmed staff.\n  Annual Leave 15 days.\n  Medical Leave 14 days.\n  Medical and hospitalization coverage.",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=5b29b39e2f7ac140&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.com.br/job-listing/data-analytics-engineer-bi-engineer-data-scientist-scicom-msc-berhad-JV_IC2986682_KO0,50_KE51,68.htm?jl=1009974726542&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://www.glassdoor.it/job-listing/data-analytics-engineer-bi-engineer-data-scientist-scicom-msc-berhad-JV_IC2986682_KO0,50_KE51,68.htm?jl=1009974726542&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://nl.glassdoor.be/job-listing/data-analytics-engineer-bi-engineer-data-scientist-scicom-msc-berhad-JV_IC2986682_KO0,50_KE51,68.htm?jl=1009974726542&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/data-analytics-engineer-bi-engineer-data-scientist-scicom-msc-berhad-kuala-lumpur--t7xk-1066277192?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIFx1MDAyNiBBbmFseXRpY3MgRW5naW5lZXIgLyBCSSBFbmdpbmVlciAvIERhdGEgU2NpZW50aXN0IiwiY29tcGFueV9uYW1lIjoiU2NpY29tIE1TQyBCZXJoYWQiLCJodGlkb2NpZCI6ImxsaVhYSGl5YjZ4a0RXQ0JBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFlpMVpPSEV5UWxBd05qbGhNVE5HZFdNd1VrMXRSelpYYkdkdFEyZGZkRTg1WVRFMVdHVldiVEJVVVhZNE0xOHRTRU5QZFhKUFpYaDJXRXR2WHpZeU9XcHpWbmhLVGxOZldqQjNlVE13WVcwME9IZzFYMk5CZW1aNWJVZGZYMnRKVFVKUFZETnVORE5IYkZoNFIwczFRbmhQV1V4cGRGOUdOMFZmWDJKM09VSkRibWhGWWpBU0ZuaENVWGxoTm5sM1FsOVhkSGM0WTFCNGIxZGFVVkVhSWtGSVRqQkZOMFpqU2xWVmFGaHdiMVUyWlVodmVUQjRWbWhqY2xoaFUxTnpjVUUiLCJmY3YiOiIzIiwiZmNfaWQiOiJsbGlYWEhpeWI2eGtEV0NCQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Data Analytics Engineer",
+      "company_name": "Fuku",
+      "location": "Johor Bahru, Johor",
+      "via": "Jobrapido.com",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=7tGwahLq2od9IGo7AAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_yWMOwoCMRBAsd0jbDW1aCKCjVaKH_ASyyQMyWqcCZkE1iN4a1dsHrzive6z6MwZK8KRMb3r6BUuHEYmKrCGuzhQwuIjCMNNJCTqD7HWrHtrVZMJWnGujJeXFSYnk32I0x8GjVgoJ6w0bHebyWQOy_7ang1GntdRCpwwlrb6yxcK8494jAAAAA&shmds=v1_Ac3VAoxp2GCGMtU13aqKSh_0N2wRXowd9wYWRKaIVggjPCRa3g&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=7tGwahLq2od9IGo7AAAAAA%3D%3D",
+      "extensions": [
+        "8 hours ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "8 hours ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jobrapido.com/jobpreview/703067953947475968",
+      "job_title": "Data Analytics Engineer",
+      "description": "Data Analytics Engineer (Remote) – Job Description \nLocation & Work Arrangement \nRemote / Work from home \nFlexible hours and schedule; set your own \nMust be based in Klang Valley to attend one team meeting per week \nWhy You Should Apply \nJoi",
+      "apply_options": [
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/703067953947475968?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Johor Bahru Jobs Expertini",
+          "link": "https://johorbahru.my.expertini.com/job/data-analytics-engineer-johor-bahru-fuku-386-5006380/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJEYXRhIEFuYWx5dGljcyBFbmdpbmVlciIsImNvbXBhbnlfbmFtZSI6IkZ1a3UiLCJodGlkb2NpZCI6Ijd0R3dhaExxMm9kOUlHbzdBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFdUUldObkZ4U0RCSVZtYzJMVzQyYjJab2RuSnJkbXBsWWxoSmVVUkJWRUp3VWxwcWVXMTRhMHBGT1VkbFJGUmpXR2x3VkRGQlpFbHlTUzFxUzJGVldXbEtVSHBrWDJvd1lVeHlSVmszWVVGVFkxcEJZemh2Vms5TVFsUmtkR2RWWjBONWNIRlRNR0ZFU0RGRWRFVlFNVzFtVlVGVGRVNUxSMEkyVWkxbExWUjFhakU0TkdnU0ZuaENVWGxoTm5sM1FsOVhkSGM0WTFCNGIxZGFVVkVhSWtGSVRqQkZOMFZCU1dScU1FZFZNazVNY1RoUlNVYzBWVEJWTFRWTU5XMVVURkUiLCJmY3YiOiIzIiwiZmNfaWQiOiI3dEd3YWhMcTJvZDlJR283QUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Analytics Engineer (Visualization Lead)",
+      "company_name": "Accenture Malaysia",
+      "location": "Puchong, Selangor",
+      "via": "Hiredly",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=JmKr77XtQNriTh_ZAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXLvwrCMBCAcVz7CE63-QdtRHBREDqIIAqC4Fqu8Ugi8a7kUmh9IJ9TXb7hB1_xGRX7ijEOOViFA7vARAmm96AdxvDGHIThTPiYwRJO0oASJuvhp0cRF2m88zm3ujVGNZZO82-xpZWXEaZGevOURv-p1WOiNmKmer1Z9WXLbj6prCXOXSK4YMRBA0JguHbWC7sF3CgiO0lfzJo-gqkAAAA&shmds=v1_Ac3VAowzo-XK-2j1kShyudac1mxQa51WOZmkhIBx1g6SHODNAQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=JmKr77XtQNriTh_ZAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214c30257bbd322991135/images/I9lLaJtk47tSWqgf5CgszqyGd2bW9R1lBP5nfT97JPw.jpg",
+      "extensions": [
+        "20 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "20 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.hiredly.com/jobs/jobs-malaysia-accenture-malaysia-job-analytics-engineer-visualization-lead",
+      "job_title": "Analytics Engineer (Visualization Lead)",
+      "description": "About Accenture \nAccenture is a leading global professional services company that helps the world’s leading organizations build their digital core, optimize their operations, accelerate revenue growth and enhance services—creating tangible value at speed and scale. We are a talent- and innovation-led company with 774,000 people serving clients in more than 120 countries. Technology is at the core of change today, and we are one of the world’s leaders in helping drive that change, with strong ...",
+      "apply_options": [
+        {
+          "title": "Hiredly",
+          "link": "https://my.hiredly.com/jobs/jobs-malaysia-accenture-malaysia-job-analytics-engineer-visualization-lead?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBbmFseXRpY3MgRW5naW5lZXIgKFZpc3VhbGl6YXRpb24gTGVhZCkiLCJjb21wYW55X25hbWUiOiJBY2NlbnR1cmUgTWFsYXlzaWEiLCJodGlkb2NpZCI6IkptS3I3N1h0UU5yaVRoX1pBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFluWlBiVXcwVDFkSlowOWlXa3hKTmxkdFpWRXpjVkJsUTFWdVJIRnJjSEF0VVRsVk1qbFRZbU5WWmxsRGRtRllSbkZ1WDJWb2FXeHJkRVJRYldKeU1VMWtNRFp4ZFdseVptZDNXVzVmWmtnd1NWbFdSRE54Y0ZKaE4wSnBjMWhsWDFSdk5UWk9aRTV5UjB4dFRXTjFieTFzV2xORWJVOXhRVzUyWDJOSk5rTnpSR3RSV0dnU0ZuaENVWGxoTm5sM1FsOVhkSGM0WTFCNGIxZGFVVkVhSWtGSVRqQkZOMFpaVEhoaGFXRnVjVkI0YVRKWWJXdFpjbUZxYjNaQlgwSXhSbWMiLCJmY3YiOiIzIiwiZmNfaWQiOiJKbUtyNzdYdFFOcmlUaF9aQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Remote Lead Analytics Engineer, AI Data Foundations",
+      "company_name": "Sumsub Inc.",
+      "location": "Petaling Jaya, Selangor",
+      "via": "Petaling Jaya Jobs Expertini",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=9PaOmECcdfhJCxjcAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xXKOw6CQBAA0NhyBKupLAyCMbHRisRPIBZGDmCGZbKsWWYIMyRyLG-oNq96yWeRVA_qxQhuhC0UjHG24BTO7AMTjSkUJZzQEC4ycYsWhBU2UEkDSji6DoThKuIjLY-d2aCHPFeNmVf7bZc56XNhauSdv6TRP0_tcKQhotFzt9--s4H9elVPvU4NlOwyCAx3MoyBPVQ4Ywo1RWQv4xcKK3wEtAAAAA&shmds=v1_Ac3VAow-YHGr_8wrCDkMpEV4VoUwMx0MStc3ChzDznmR0Nf5Ug&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=9PaOmECcdfhJCxjcAAAAAA%3D%3D",
+      "thumbnail": "https://serpapi.com/searches/6b3214c30257bbd322991135/images/I1W8egl93dmpmyiUv86wtVZ4qzQdu4XVS-wS7EBbPRQ.jpg",
+      "extensions": [
+        "1 day ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "1 day ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://petalingjaya.my.expertini.com/job/remote-lead-analytics-engineer-ai-data-foundations-petaling-jaya-sumsub-inc-386-10043/",
+      "job_title": "Remote Lead Analytics Engineer, AI Data Foundations",
+      "description": "Sumsub is seeking a Lead Analytics Engineer to build reliable product analytics models and the data foundation for its AI analytics tools. You will develop core models in dbt and ClickHouse, define shared metrics and standards, and maintain a well-structured, tested, documented data project. \n\nThe role also owns data quality and lineage, supports data contracts and upstream changes, and develops semantic layers for AI and LLM-based analytics. \n\n #J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Petaling Jaya Jobs Expertini",
+          "link": "https://petalingjaya.my.expertini.com/job/remote-lead-analytics-engineer-ai-data-foundations-petaling-jaya-sumsub-inc-386-10043/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJSZW1vdGUgTGVhZCBBbmFseXRpY3MgRW5naW5lZXIsIEFJIERhdGEgRm91bmRhdGlvbnMiLCJjb21wYW55X25hbWUiOiJTdW1zdWIgSW5jLiIsImh0aWRvY2lkIjoiOVBhT21FQ2NkZmhKQ3hqY0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3NCQ293QlFVUkVZbGRsV2pSc1QweEJkbTVFU0ZNNVZFWTRjVTl0Y2tKRE5rOHpSVGczTlVGV2JXVnJiM1Z2TVhoQlYyZGFZbGRuYlV4Q1lqUjVSVUpOU0hOc1MwWmhUemhqZEVsVGRuZ3dkWFkzWkhGNmN6Z3ljakZLVnpSd1YwRmxVMlIxVEVwSGJraERkRVppV1ZwT1pDMDVkVzVCVjFkVlVIWnpPVGgyUms1YVNYWmFkRVJJVUhGbWFqRXhkbVFTRm5oQ1VYbGhObmwzUWw5WGRIYzRZMUI0YjFkYVVWRWFJa0ZJVGpCRk4wVm5lVTFuYVVoUk5GRXRlRTFXTTAxNFpYcFlVazFVVlZVMGJFRSIsImZjdiI6IjMiLCJmY19pZCI6IjlQYU9tRUNjZGZoSkN4amNBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Software Engineer (Data Analytics) - WFH",
+      "company_name": "5G-Starlink Pte",
+      "location": "Subang Jaya, Selangor",
+      "via": "Jobrapido.com",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=GJmQhtDbACQBcCXgAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWNMQrCQBAAsc0TrLaMYhIR0mghghpJJaSwDJuwXk7P3XC3YvIjn2lsBqYYJvrOon0ld_2gJzixsUzkIT6iIhwY3ai2DQtI4Ha-TCylgUDo2w6EoRAxjua7TrUP2ywLwaUmKE5N2sorE6ZGhuwhTfijDt106R0q1Zt8PaQ9m2WcF0ml6J3lJ1yVwDJU7wbZQIkjrqAiN4n4H05tyDyrAAAA&shmds=v1_Ac3VAoxRnjPsXxduLS2_S6D7_Aa5aDRw4lZcagbQ0iwmrM5ErQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=GJmQhtDbACQBcCXgAAAAAA%3D%3D",
+      "extensions": [
+        "8 hours ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "8 hours ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jobrapido.com/jobpreview/4691392452077027328",
+      "job_title": "Software Engineer (Data Analytics) - WFH",
+      "description": "Software Engineer (Data Analytics) - WFH \nAbout the job Software Engineer (Data Analytics) - WFH \nResponsibilities: \nDevelop and maintain applications for advanced data analytics for equipment performance optimization \nDefine and implement data ...",
+      "apply_options": [
+        {
+          "title": "Jobrapido.com",
+          "link": "https://my.jobrapido.com/jobpreview/4691392452077027328?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Subang Jaya Jobs Expertini",
+          "link": "https://subangjaya.my.expertini.com/job/software-engineer-data-analytics-wfh-subang-jaya-5g-starlink-pte-386-5015446/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTb2Z0d2FyZSBFbmdpbmVlciAoRGF0YSBBbmFseXRpY3MpIC0gV0ZIIiwiY29tcGFueV9uYW1lIjoiNUctU3RhcmxpbmsgUHRlIiwiaHRpZG9jaWQiOiJHSm1RaHREYkFDUUJjQ1hnQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxZbmRuYWxaVU1GcGpUa3RoVUROaFpYVnlRMHRYYnkxSFkyczFTbGx1TWt4T2NFZDBTWFpJZUVKcWVXWkNMVmQ2TTJOMGJsaE1OWFZhTldGVVEwUkdTVGMzV2xwS2NrRTNZVVpsUm1KdFZXbzNSbXhJVjNoblZVRjFkMVpaZG5RMFpGOXFYMWczVEdoNU5rcHdUbEpWYkdaSlZFUXRhM016YmxKeU9GVndaM1F6UzNab1lUTVNGbmhDVVhsaE5ubDNRbDlYZEhjNFkxQjRiMWRhVVZFYUlrRklUakJGTjBjM1JrdExTemc1VFZOMlJVMVNiREpYZEdwWWVGcG1PVXcyWldjIiwiZmN2IjoiMyIsImZjX2lkIjoiR0ptUWh0RGJBQ1FCY0NYZ0FBQUFBQT09In0="
+    },
+    {
+      "title": "Semantic Analytics Engineer — Looker",
+      "company_name": "Systems Limited - APAC",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "Trabajo.org",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=d788E-H81uJ2aHHTAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WNMQ6CQBBFY8sRrKY2CsbERmNBjBqVwgR7MsAIq7s7ZGdJoPMQ3sl7eBKxtHl5xcv_wXsUbFIyaL0qILao-0EEdrZSlsjB5_mChPkx6AxOnIMQuqIGtnBgrjSN17X3jayiSESHlXgcBsKCTcSWcu6iO-fyQyY1Omo0esoWy3kXNraaHNNePBmBRBnlqRxO4ku8BWXh3KJGSFrTtG4KeyrJoYYrOac8ux749pd8Aan-ks7KAAAA&shmds=v1_Ac3VAoy2fnlbq5od-ejDDH4Put4ciGAh1REpSTXQxg4cWynnig&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=d788E-H81uJ2aHHTAAAAAA%3D%3D",
+      "extensions": [
+        "5 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.trabajo.org/job-2267-b645a22ef597c5b8024433ecf8943dcd",
+      "job_title": "Semantic Analytics Engineer — Looker",
+      "description": "Systems Limited - APAC is seeking a BI and semantic data modeling professional to design scalable data models and serving layers with Looker Studio, LookML, and BigQuery. The role builds reusable metrics, KPIs, dimensions, and governed definitions that support consistent self-service analytics.\n\nYou will create interactive dashboards and reports, partner with engineering, analytics, and business teams, and improve query performance, data quality, security, and access controls.\nJ-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Trabajo.org",
+          "link": "https://my.trabajo.org/job-2267-b645a22ef597c5b8024433ecf8943dcd?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW1hbnRpYyBBbmFseXRpY3MgRW5naW5lZXIg4oCUIExvb2tlciIsImNvbXBhbnlfbmFtZSI6IlN5c3RlbXMgTGltaXRlZCAtIEFQQUMiLCJodGlkb2NpZCI6ImQ3ODhFLUg4MXVKMmFISFRBQUFBQUE9PSIsInV1bGUiOiJ3K0NBSVFJQ0lJVFdGc1lYbHphV0UiLCJnbCI6Im15IiwiaGwiOiJlbiIsImZjIjoiRXNzQkNvd0JRVVJFWWxkbFlqSTFTWGQyTTFJM2FuTnpXa2xDT0RKSFNFRkdhRzQwU1ZkWGJXcEpPV1JHUjNoRVZGUmlPRVpQTm1WUlJXRmFUMVJKYm1oZmVFeEZWMmhMWTFaRGMzcHBWbG94UzJsb2NIZElkMVJHVFhaeFFtWmZRVlF4U1VzNGJGSnlVbUpCVm1aaVZIcERZekl5VTBKV2VsTnBkMEZKY1RWNWFGWk9OVWRWV0drMlkybDFPVFV5V1ZZU0ZuaENVWGxoTm5sM1FsOVhkSGM0WTFCNGIxZGFVVkVhSWtGSVRqQkZOMGRFY0UxWlJFZGhNRVV5TUZSR1FtWnNTRTh6VFRsM1VXYzJlbWMiLCJmY3YiOiIzIiwiZmNfaWQiOiJkNzg4RS1IODF1SjJhSEhUQUFBQUFBPT0ifQ=="
+    },
+    {
+      "title": "Analytics Engineer [Remote] - up to RM 12k",
+      "company_name": "Randstad Malaysia",
+      "location": "Bayan Lepas, Penang",
+      "via": "Jooble",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=HbLubidlRL1cJTThAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWMMQrCQBAAsc0TrLYU0ZwGbLSKIIIYkLQiskmWy-ll98iekHzJVxqbgSlmku8syXNGP0ZXK5zYOibq4V5SJ5EesIZPgChQFrDN3pNepAIl7OsWhOEsYj3ND22MQffGqPrUasTpltbSGWGqZDAvqfSPp7bYU_AY6ZntNkMa2C4XJXIzNQ0U6HFUh-AYjjgiw5UC6gpuxMj2B7fJS56tAAAA&shmds=v1_Ac3VAoxMqcmOEn9afvQUx6rrHmzkwCFLZxNanYOKNyrTwVrwzg&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=HbLubidlRL1cJTThAAAAAA%3D%3D",
+      "extensions": [
+        "5 days ago",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "5 days ago",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://my.jooble.org/jdp/-4446630103568963292",
+      "job_title": "Analytics Engineer [Remote] - up to RM 12k",
+      "description": "Remote Working  Global Presence  Open Communication Culture  about the company  Randstad has partnered with a growing organisation within the Data, AI and software solutions space, on a global scale. Your future employers emphasize on utilizing modern technology in offering solutions that are scalable, secure and priotizes value creating for their users. \n\n key responsibilities: \n\n Pipeline & Model Development: Design, build, and maintain scalable data pipelines and data models using SQL, Python, and dbt. \n\n Large-Scale Data Management: Process, transform, and optimize massive datasets efficiently within a Databricks environment. \n\n Data Quality & Governance: Implement testing and validation frameworks within dbt to ensure data accuracy, reliability, and consistency across all reporting layers. \n\n Performance Optimization: Identify bottlenecks in existing data workflows and rewrite complex queries to improve compute efficiency and reduce costs. \n\n Cross-Functional Collaboration: Partner with data engineers, analysts, and business stakeholders to translate complex business requirements into well-defined data models. \n\n requirements:  Experience: 3+ years of professional experience in Analytics Engineering, Data Engineering, or a heavily technical Data Analyst role. \n\n SQL Mastery: Advanced proficiency in writing complex, highly optimized SQL queries. \n\n Modern Data Stack: Deep, hands-on experience using dbt for data modeling, testing, and deployment. \n\n Programming: Strong proficiency in Python for data manipulation and automation. \n\n Platform Expertise: Proven experience working with Databricks (Spark, Delta Lake) to handle large-scale data processing. \n\n nice to haves:  Previous experience working across regional markets or dealing with multi-regional datasets. \n\n A self-starter mentality with the ability to manage projects independently and proactively identify areas for improvement. \n\n Excellent verbal and written communication skills, with the ability to explain complex technical concepts to non-technical stakeholders. \n\n experience \n\n3 years \n\n skills \n\n SQL, Python, Snowflake \n\n qualifications \n\n no additional qualifications required \n\n education \n\n Vocational/Professional Qualification \n\n#J-18808-Ljbffr",
+      "apply_options": [
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/-4446630103568963292?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBbmFseXRpY3MgRW5naW5lZXIgW1JlbW90ZV0gLSB1cCB0byBSTSAxMmsiLCJjb21wYW55X25hbWUiOiJSYW5kc3RhZCBNYWxheXNpYSIsImh0aWRvY2lkIjoiSGJMdWJpZGxSTDFjSlRUaEFBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3NCQ293QlFVUkVZbGRsV1VSM2NqUlJRbFY0Vkd0SlFUSjZVMVV4WTNORFVFcElNMDg0VmtGU2VqUlZOMmhEYkVVMlkybzVPRjk0TWtwZlVXUTJRM2xzU0hWV1ZXRlphalp5YTNJM1VsSjJPVTFqZG5SaVVUUlBjbnBJYzJadFlUaHlXbmROTFZOVFFVbFFhalp4VVhCdFJqTlRaVGRQYVdGZlRqSTFTRkV6VldwcGJ6WldUazlWUzJWNGJGZG5ka01TRm5oQ1VYbGhObmwzUWw5WGRIYzRZMUI0YjFkYVVWRWFJa0ZJVGpCRk4wY3dWbEZ3UVVVeGNVOWxXakJIUTBOdVJDMHpZbFJEYlVoNWEwRSIsImZjdiI6IjMiLCJmY19pZCI6IkhiTHViaWRsUkwxY0pUVGhBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "Senior Staff/Principal Data Analytics Engineer",
+      "company_name": "Renesas Electronics",
+      "location": "George Town, Penang",
+      "via": "Indeed",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=BYlF2WRCmCCqTtXWAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_xWNMQrCQBAAsc0TrLYOmhPBRivBIFgFtQ-bY3M5OXfD7YLxVz7RpJluZorfqqgfxFEyPAz73jU5so8jJrigIZwZ09eiV6g5RCbKsIWbdKCE2Q8gDFeRkGh9GsxGPTqnmqqghrNVeXk7Yepkci_pdEGrA2YaExq1-8NuqkYOZXknJsX5kshbFl6OcW6T5EDwlA9voCFGDn8lDXdbswAAAA&shmds=v1_Ac3VAozVEmoA4Qvxr3goGl6YD7rqESA105Uxe5sNJECMgM2BlQ&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=BYlF2WRCmCCqTtXWAAAAAA%3D%3D",
+      "extensions": [
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://malaysia.indeed.com/viewjob?jk=7f3b7f3d1ff50397",
+      "job_title": "Senior Staff/Principal Data Analytics Engineer",
+      "description": "Job Description\n \n\n   We are seeking an experienced and highly motivated Senior Staff/Principal Data Analytics Engineer, Yield Analysis & Improvement to lead semiconductor manufacturing yield monitoring, analysis, and continuous improvement initiatives. We are looking for a hands-on technical leader who goes beyond yield monitoring and reporting. The successful candidate must independently drive complex yield investigations, challenge technical findings, engage cross-functional engineering teams and OSAT partners, and deliver measurable, sustainable yield improvements while proactively preventing future excursions.\n\n\n This role requires strong technical expertise in semiconductor assembly, OSAT manufacturing processes, product and test operations, combined with excellent analytical, problem-solving, and stakeholder-management capabilities. The ideal candidate must be capable of working independently, leading technical investigations, and collaborating effectively with Supplier Quality Engineering (SQE), Product Engineering (PE), Test Engineering (TE), and Outsourced Semiconductor Assembly and Test (OSAT) partners.\n\n\n The ultimate objective is to prevent recurring yield excursions, improve manufacturing yield, reduce quality risks, and drive sustainable process improvements.\n\n\n  Key Responsibilities \n\n\n \n  Yield Monitoring & Data Analysis\n \n \n  Proactively monitor ATE test yield performance and identify low-yield lots, abnormal yield trends, and potential manufacturing excursions.\n  Perform detailed yield-loss Pareto analysis to identify dominant failure modes, recurring issues, and improvement opportunities.\n  Analyze ATE test data, bin distributions, wafer/assembly lot histories, and manufacturing process information to identify potential root causes.\n  Establish effective yield-monitoring methodologies, alert thresholds, and escalation mechanisms for early detection of yield excursions.\n  Identify systematic yield-loss patterns across products, manufacturing sites, and OSAT partners\n \n  2. Root Cause Investigation & Yield Improvement\n\n\n \n  Take ownership of low-yield investigations from initial detection through root-cause identification, corrective action implementation, and effectiveness verification.\n  Lead cross-functional technical investigations involving SQE, PE, TE, OSAT partners, and other relevant engineering teams.\n  Apply structured problem-solving methodologies, including 8D, 5-Why, Fishbone Analysis, statistical analysis, and other appropriate root-cause investigation techniques.\n  Drive timely containment, corrective actions, and preventive actions to minimize yield loss and reduce the risk of recurring excursions.\n  Develop and execute yield-improvement initiatives with measurable results.\n  Ensure lessons learned are translated into sustainable manufacturing and quality improvements\n \n  3.OSAT & Cross-Functional Collaboration\n\n\n \n  Work closely with OSAT partners to investigate assembly- and test-related yield issues.\n  Demonstrate a strong understanding of semiconductor assembly processes, including die attach, wire bonding, molding, singulation, and other relevant packaging operations\n \n 4. Root Cause Investigation & Yield Improvement\n\n\n \n  Collaborate with OSAT process and quality engineers to identify manufacturing abnormalities and process improvement opportunities.\n  Lead technical meetings, investigation reviews, and yield-improvement discussions with internal and external stakeholders.\n  Challenge technical assumptions constructively, drive accountability, and ensure timely closure of investigation action items.\n  Effectively communicate investigation findings, technical risks, and improvement plans to engineer teams and management.\n \n  5. Yield Excursion Prevention & Continuous Improvement\n\n\n \n  Develop proactive strategies to prevent yield excursions rather than relying solely on reactive investigations.\n  Identify recurring yield-loss mechanisms and implement systematic preventive measures.\n  Partner with manufacturing and engineering teams to strengthen process controls, statistical process control (SPC), and early-warning indicators.\n  Track yield-improvement performance and verify the effectiveness of corrective and preventive actions.\n  Drive continuous improvement initiatives to enhance manufacturing yield, product quality, and operational efficiency.\n \n  6. Data Analytics, Automation & AI Adoption\n\n\n \n  Leverage advanced data analytics and automation tools to improve the efficiency and effectiveness of yield analysis.\n  Identify opportunities to automate ATE data extraction, yield monitoring, Pareto analysis, and investigation reporting.\n  Explore and adopt AI and Agentic AI technologies to accelerate data analysis, identify abnormal trends, and support root-cause investigations.\n  Develop or collaborate on intelligent workflows that improve engineering productivity and enable faster decision-making.\n \n \n Qualifications\n \n\n    Minimum Qualifications\n\n\n \n  Minimum 5 years of hands-on experience in semiconductor yield analysis, yield improvement, product engineering, test engineering, or manufacturing quality engineering.\n  Proven track record of driving yield-improvement initiatives and resolving complex manufacturing or test-related yield issues.\n  Strong understanding of semiconductor ATE testing, yield analysis, test bin distributions, and failure mechanisms.\n  Solid knowledge of semiconductor assembly and OSAT manufacturing processes.\n  Experience working directly with OSAT partners on technical investigations and manufacturing improvements.\n  Strong analytical capabilities, including statistical analysis, Pareto analysis, and structured problem-solving techniques.\n  Familiarity with 8D, CAPA, SPC, and other quality improvement methodologies.\n  Ability to independently manage multiple technical investigations and drive issues to closure.\n  Strong communication, presentation, and stakeholder-management skills.\n  Demonstrated ability to lead technical discussions, coordinate cross-functional teams, and drive results without direct reporting authority.\n \n  The following qualifications will be considered an advantage:\n\n\n \n  Experience with semiconductor power management products, power devices, or advanced packaging technologies.\n  Experience analyzing high-volume semiconductor manufacturing and ATE test data.\n  Proficiency in data analytics tools such as Spotfire, JMP, Minitab, Python, SQL, or equivalent platforms.\n  Familiarity with AI, Generative AI, and Agentic AI applications for engineering analysis and workflow automation.\n  Experience using AI-based tools to accelerate yield monitoring, failure-pattern recognition, root-cause analysis, and engineering reporting.\n  Experience working across multiple manufacturing sites and international OSAT partners.\n \n \n Additional Information\n \n \n\n   Renesas is an embedded semiconductor solution provider driven by its Purpose, To Make Our Lives Easier. With a global team of over 21,000 engineers and problem solvers in more than 30 countries, we offer the opportunity to work on world‑leading technology for Automotive, Industrial, Infrastructure, and IoT, shaping a safer, healthier, greener, and smarter future.\n\n\n At Renesas, TAGIE is our culture, grounded in being Transparent, Agile, Global, Innovative, and Entrepreneurial. It shapes how we work, grow and deliver on our purpose together. This collaborative spirit and mindset drive our semiconductor technology to transform industries and impact millions of lives.\n\n\n We believe in rewarding our employees with a competitive benefits package alongside their salary. More information will be provided during the hiring process.\n\n\n Are you ready to join our team and shape the future with us?\n\n\n Renesas Electronics is an equal opportunity and affirmative action employer, committed to supporting diversity and fostering a work environment free of discrimination on the basis of sex, race, religion, national origin, gender, gender identity, gender expression, age, sexual orientation, military status, veteran status, or any other basis protected by law. For more information, please read our Diversity & Inclusion Statement.",
+      "apply_options": [
+        {
+          "title": "Indeed",
+          "link": "https://malaysia.indeed.com/viewjob?jk=7f3b7f3d1ff50397&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Built In",
+          "link": "https://builtin.com/job/senior-staff-principal-data-analytics-engineer/13328989?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "LinkedIn",
+          "link": "https://my.linkedin.com/jobs/view/senior-staff-principal-data-analytics-engineer-at-renesas-electronics-4501933014?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Smart Recruiters Jobs",
+          "link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166876909-senior-staff-principal-data-analytics-engineer?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Www.foundit.my",
+          "link": "https://www.foundit.my/job/senior-staff-principal-data-analytics-engineer-renesas-electronics-penang-70302420?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Jooble",
+          "link": "https://my.jooble.org/jdp/530285565956505653?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/senior-data-analytics-engineer--penang--ed1948dc26c0752f077a664f38f464f76?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "Glassdoor",
+          "link": "https://fr.glassdoor.ca/job-listing/senior-staff-principal-data-analytics-engineer-renesas-JV_IC2964547_KO0,46_KE47,54.htm?jl=1010192177483&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJTZW5pb3IgU3RhZmYvUHJpbmNpcGFsIERhdGEgQW5hbHl0aWNzIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiUmVuZXNhcyBFbGVjdHJvbmljcyIsImh0aWRvY2lkIjoiQllsRjJXUkNtQ0NxVHRYV0FBQUFBQT09IiwidXVsZSI6IncrQ0FJUUlDSUlUV0ZzWVhsemFXRSIsImdsIjoibXkiLCJobCI6ImVuIiwiZmMiOiJFc3NCQ293QlFVUkVZbGRsWVRWWGFrSlFhVVZ1TUdjNFlucGFjbUZ2UjNodVpuZFhaRzkwZFdWWVpGRmlPVFZRTTJkQmFYTkVRVUV0TFRBMU5HUjJTak4yYzJ0Zlp6WTRWMFpxVldsdVoxb3pjMnh6VFZwaVlWcEplVVJ0VjB0ak9XSlJaV05wT0VoalEwa3pSWFp2YVcxNk9IUlFNMlI1UW5veWFTMVlUVVpUTWtWQ1VVMTVjRTFDUm5SUWJYSTNWRm9TRm5oQ1VYbGhObmwzUWw5WGRIYzRZMUI0YjFkYVVWRWFJa0ZJVGpCRk4wZHlNbVY0VHkxSWVHUnpUWGhsUlZweVVURTFaWEIxU0RWQk9VRSIsImZjdiI6IjMiLCJmY19pZCI6IkJZbEYyV1JDbUNDcVR0WFdBQUFBQUE9PSJ9"
+    },
+    {
+      "title": "AI-Powered Smart Factory Analytics Engineer",
+      "company_name": "NXP Semiconductors NV",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
+      "via": "JobLeads",
+      "share_link": "https://www.google.com/search?ibp=htl;jobs&q=analytics+engineer&htidocid=cL1myvp7yr5JZdkCAAAAAA%3D%3D&hl=en-MY&shem=epsd1,esd2e,rimspwouoe,sdpie&shndl=37&shmd=H4sIAAAAAAAA_1WOuwrCQBBFsc0nWE0tmohgo5WC8UkQFLGTyWZMVjY7YWaD-o3-lI_O5lbncG706kTz2Xqw5zsJFXCoUQKkaALLE2Ye3TNYo7DwpfVEAgPYcA5KKKYC9rBkLh11p1UIjU6SRNXFpQb8WLHhOmFPOT-SG-f6nYtWKNQ4DHQZjYePuPFlb5Wd93Cg2hr2RftNK2QnsB62LTqEXVs3rfQhpYIEHRxJxP4O8vUPeQPb8_7rzgAAAA&shmds=v1_Ac3VAoyhyinJSfLaYnsbIRv__SN9n4vSgMqb-EDvCdiliJpCLw&source=sh/x/job/li/m1/1#fpstate=tldetail&htivrt=jobs&htiq=analytics+engineer&htidocid=cL1myvp7yr5JZdkCAAAAAA%3D%3D",
+      "extensions": [
+        "11 days ago",
+        "RM 65K–RM 105K a year",
+        "Full-time"
+      ],
+      "detected_extensions": {
+        "posted_at": "11 days ago",
+        "salary": "RM 65K–RM 105K a year",
+        "schedule_type": "Full-time"
+      },
+      "source_link": "https://www.jobleads.com/my/job/ai-powered-smart-factory-analytics-engineer--kuala-lumpur--e8d8d67f34485f6e0c06a51dbc35b832a",
+      "job_title": "AI-Powered Smart Factory Analytics Engineer",
+      "description": "NXP Semiconductors NV is seeking an entry-level Business Intelligence Engineer (AI-Enabled) in Kuala Lumpur to build reporting and AI-assisted analytics for Assembly & Test manufacturing operations. The role supports site growth and smart factory initiatives, partnering with factory users and regional and enterprise data teams.\n\nYou will develop Power BI and Databricks dashboards, migrate legacy reports, and create AI agents and workflows that produce traceable insights.\n\nQualifications\n\nBachelor's degree with no more than 2 years of related BI or data development experience, or a related Master's degree; fresh graduates are welcome.Good working knowledge of Power BI, including DAX, Power Query, data modeling, and report design.Good working knowledge of SQL (Oracle and/or Databricks SQL) and working knowledge of Python.Hands-on experience building at least one generative AI or LLM solution, such as an agent, chatbot, or AI-assisted analytics.Good troubleshooting skills, ability to explain technical topics to non-technical users, and good command of English.Responsibilities\n\nDesign, develop, and maintain Power BI reports and semantic models for factory KPIs.Build Databricks SQL and AI/BI dashboards and migrate legacy reports to Databricks.Write and tune SQL, ensure data quality, and optimize dataset refreshes, workspaces, and gateways.Build reporting for smart factory systems, including reconciliation and inventory reports.Develop AI-assisted analytics, agents, and workflows that generate insights and recommendations from BI data.Design prompts and evaluation checks, follow AI governance and security processes, and document use cases.Gather stakeholder requirements, support BI users, create guides and training materials, and collaborate across APAC.",
+      "apply_options": [
+        {
+          "title": "JobLeads",
+          "link": "https://www.jobleads.com/my/job/ai-powered-smart-factory-analytics-engineer--kuala-lumpur--e8d8d67f34485f6e0c06a51dbc35b832a?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        },
+        {
+          "title": "BeBee",
+          "link": "https://bebee.com/my/jobs/ai-powered-smart-factory-analytics-engineer-nxp-semiconductors-nv-kuala-lumpur--techmap_my_56373033410?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+        }
+      ],
+      "job_id": "eyJqb2JfdGl0bGUiOiJBSS1Qb3dlcmVkIFNtYXJ0IEZhY3RvcnkgQW5hbHl0aWNzIEVuZ2luZWVyIiwiY29tcGFueV9uYW1lIjoiTlhQIFNlbWljb25kdWN0b3JzIE5WIiwiaHRpZG9jaWQiOiJjTDFteXZwN3lyNUpaZGtDQUFBQUFBPT0iLCJ1dWxlIjoidytDQUlRSUNJSVRXRnNZWGx6YVdFIiwiZ2wiOiJteSIsImhsIjoiZW4iLCJmYyI6IkVzc0JDb3dCUVVSRVlsZGxXWGd0VFVwZlNXUmhNMHhVUzBObWJFbzNiVVJ5YUVwdlNYWkRhMXBzTUd0VGRqbE1hM0EwTkdZNFpDMXdkVUl3ZVd0S2MyUnJRVVI1WTBWU01VOVpXV05GVFRKMldFdFdVVU5WYTNSb1EyVmZUSGs0T1ZGaWFqaE1kbE53TWxWSFR6QTVZalpmTVRWUk1uTlBObmcyTTNCV1ZHUXRXSE50VkdsQlh6WTJSM0pQVDJGZlVEa1NGbmhDVVhsaE5ubDNRbDlYZEhjNFkxQjRiMWRhVVZFYUlrRklUakJGTjBkME4ybzJZbGRMTkV4RlduTkRTRGxHU0RaM1MzQXRSM05OTTJjIiwiZmN2IjoiMyIsImZjX2lkIjoiY0wxbXl2cDd5cjVKWmRrQ0FBQUFBQT09In0="
+    }
+  ],
+  "serpapi_pagination": {
+    "next_page_token": "eyJmYyI6IkVvc0RDc3dDUVVSRVlsZGxXak4wV2sxS09HUkVjVGN5U2xkSk9HUmpPVXhpUm05RE1XUlVUVXQ1TVY5NGVrcFVhMWh6WjNOd1RXSklORGxtWTFsVlgwbExRbFI0VDNKdFdIQXdRelp0VmxWbWRtZFFlRXh5ZWpoSGJtWmFhVXBXU1VabWVrVlBNM2N4TXpkQk5qaHFaRXBSYVhGbVpVTTBWVWhNVlZwaFpEZHlUV3BrYkVaNmNEbFNUbkZ5TjNWVU5tbzVObmt0VGt0U01WWnNRWGw1UjNGT1NYQnBhVmxLTmpsWVNHUkpkRVpQVVRBdFdITm9jVkE1U200M1VGSmpiREpsWkZVelkzcGFSalZtWkRkWGJHWnJUVWN3TVhVM1dVZE9aMkZyWlVaVGFGSmxTeTFpYTJONGFFTkVRa2RaWmpKdlpsUmFZbFp6V0RWRGJHTkZXbFUzY1d3MFNrTkRiQzFmTkRGelpYTkpOemxqU1VkeFVHWmZjRko0V1dGdk5FVkJaMmhIWldSRVdtUjZSME5VWjI5T1drVkpSMVZpVVdWamRFaGpSMVJMVmtjdFZEZERVMms1ZUhadWRITmxPV0VTRm5oQ1VYbGhObmwzUWw5WGRIYzRZMUI0YjFkYVVWRWFJa0ZJVGpCRk4wZFVVRU5CWWtOaVpYaDNjbTFEVTIxTU0wUlBhbXBrUmpSRk0wRSIsImZjdiI6IjMifQ==",
+    "next": "https://serpapi.com/search.json?engine=google_jobs&gl=my&google_domain=google.com&hl=en&location=Malaysia&next_page_token=eyJmYyI6IkVvc0RDc3dDUVVSRVlsZGxXak4wV2sxS09HUkVjVGN5U2xkSk9HUmpPVXhpUm05RE1XUlVUVXQ1TVY5NGVrcFVhMWh6WjNOd1RXSklORGxtWTFsVlgwbExRbFI0VDNKdFdIQXdRelp0VmxWbWRtZFFlRXh5ZWpoSGJtWmFhVXBXU1VabWVrVlBNM2N4TXpkQk5qaHFaRXBSYVhGbVpVTTBWVWhNVlZwaFpEZHlUV3BrYkVaNmNEbFNUbkZ5TjNWVU5tbzVObmt0VGt0U01WWnNRWGw1UjNGT1NYQnBhVmxLTmpsWVNHUkpkRVpQVVRBdFdITm9jVkE1U200M1VGSmpiREpsWkZVelkzcGFSalZtWkRkWGJHWnJUVWN3TVhVM1dVZE9aMkZyWlVaVGFGSmxTeTFpYTJONGFFTkVRa2RaWmpKdlpsUmFZbFp6V0RWRGJHTkZXbFUzY1d3MFNrTkRiQzFmTkRGelpYTkpOemxqU1VkeFVHWmZjRko0V1dGdk5FVkJaMmhIWldSRVdtUjZSME5VWjI5T1drVkpSMVZpVVdWamRFaGpSMVJMVmtjdFZEZERVMms1ZUhadWRITmxPV0VTRm5oQ1VYbGhObmwzUWw5WGRIYzRZMUI0YjFkYVVWRWFJa0ZJVGpCRk4wZFVVRU5CWWtOaVpYaDNjbTFEVTIxTU0wUlBhbXBrUmpSRk0wRSIsImZjdiI6IjMifQ%3D%3D&q=analytics+engineer"
+  }
+}
